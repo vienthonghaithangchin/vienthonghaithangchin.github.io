@@ -24,28 +24,28 @@
     "priceSource": "https://www.sieuthivienthong.com/8-port-ge-unmanaged-non-poe-switch-ruijie-rg-es08g-l-84201.html"
   },
   "DS-2CD1021G2-LIU": {
-    "price": 900000,
-    "sourcePrice": 835000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-ip-2mp-hikvision-ds-2cd1021g2-liu-85263.html",
-    "priceSourceTitle": "Camera IP 2MP HIKVISION DS-2CD1021G2-LIU",
+    "price": 910000,
+    "sourcePrice": 840000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 900000,
+    "priceValidUntil": ""
   },
   "DS-2CD1T27G2H-LIUF": {
-    "price": 1680000,
-    "sourcePrice": 1555000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-ip-2mp-hikvision-ds-2cd1t27g2h-liuf-84586.html",
-    "priceSourceTitle": "Camera IP 2MP HIKVISION DS-2CD1T27G2H-LIUF",
+    "price": 1670000,
+    "sourcePrice": 1550000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 1680000,
+    "priceValidUntil": ""
   },
   "DS-2CD1023G2-LIUF": {
     "price": 1130000,
@@ -61,17 +61,16 @@
     "hidden": false
   },
   "DS-2CD1021G1-I": {
-    "price": 750000,
-    "sourcePrice": 690000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-ip-2mp-hikvision-ds-2cd1021g1-i-89787.html",
-    "priceSourceTitle": "Camera IP 2MP HIKVISION DS-2CD1021G1-I",
+    "price": 770000,
+    "sourcePrice": 710000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "previousPrice": 730000,
-    "hidden": false
+    "previousPrice": 750000,
+    "hidden": false,
+    "priceValidUntil": ""
   },
   "DS-2CD1023G2-LIUF/SL": {
     "price": "Vui lòng gọi",
@@ -98,17 +97,16 @@
     "hidden": true
   },
   "DS-2CD1T41G2-LIU": {
-    "price": 1440000,
-    "sourcePrice": 1330000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-ip-4mp-hikvision-ds-2cd1t41g2-liu-85265.html",
-    "priceSourceTitle": "Camera IP 4MP HIKVISION DS-2CD1T41G2-LIU",
+    "price": 1500000,
+    "sourcePrice": 1390000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 1470000
+    "previousPrice": 1440000,
+    "priceValidUntil": ""
   },
   "DS-2CD1043G2-LIUF": {
     "price": "Vui lòng gọi",
@@ -184,12 +182,10 @@
   },
   "DS-2CD1321G2-LIU": {
     "price": 890000,
-    "sourcePrice": 820000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-ip-2mp-hikvision-ds-2cd1321g2-liu-85269.html",
-    "priceSourceTitle": "Camera IP 2MP HIKVISION DS-2CD1321G2-LIU",
+    "sourcePrice": 825000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
@@ -246,16 +242,16 @@
     "hidden": true
   },
   "DS-2CD1147G2H-LIUF": {
-    "price": 1800000,
-    "sourcePrice": 1670000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-ip-4mp-hikvision-ds-2cd1147g2h-liuf-84607.html",
-    "priceSourceTitle": "Camera IP 4MP HIKVISION DS-2CD1147G2H-LIUF",
-    "priceMarkupPercent": 8,
-    "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
-    "vatIncluded": true,
-    "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "price": "Vui lòng gọi",
+    "sourcePrice": null,
+    "priceMarkupPercent": null,
+    "priceRounding": null,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "vatIncluded": false,
+    "priceVatNote": "",
+    "hidden": true,
+    "previousPrice": "Vui lòng gọi",
+    "priceValidUntil": ""
   },
   "DS-2CD1347G2H-LIUF": {
     "price": "Vui lòng gọi",
@@ -510,15 +506,15 @@
     "priceValidUntil": ""
   },
   "DH-IPC-B1E29-A-IL": {
-    "price": 800000,
-    "sourcePrice": 745000,
+    "price": 850000,
+    "sourcePrice": 785000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-27T08:14:44+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 790000,
+    "previousPrice": 800000,
     "priceValidUntil": ""
   },
   "DH-IPC-HDW2449T-S-IL": {
@@ -583,14 +579,14 @@
     "priceValidUntil": ""
   },
   "DH-IPC-HFW2449T-AS-IL": {
-    "price": "Vui lòng gọi",
-    "sourcePrice": null,
-    "priceMarkupPercent": null,
-    "priceRounding": null,
-    "priceUpdatedAt": "2026-11-27T08:14:44+07:00",
-    "vatIncluded": false,
-    "priceVatNote": "",
-    "hidden": true,
+    "price": 2140000,
+    "sourcePrice": 1980000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
     "previousPrice": "Vui lòng gọi",
     "priceValidUntil": ""
   },
@@ -619,15 +615,15 @@
     "priceValidUntil": ""
   },
   "DH-IPC-B1E29-A-IL-VN": {
-    "price": 800000,
-    "sourcePrice": 745000,
+    "price": 850000,
+    "sourcePrice": 785000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-27T08:14:44+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 790000,
+    "previousPrice": 800000,
     "priceValidUntil": ""
   },
   "DH-IPC-HDW1230T2-A": {
@@ -944,16 +940,16 @@
     "priceValidUntil": ""
   },
   "DH-H4AE": {
-    "price": 480000,
-    "sourcePrice": 445000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-ip-pt-wifi-40mp-dahua-dh-h4ae-82857.html",
-    "priceSourceTitle": "Camera IP PT WiFi 4MP DAHUA DH-H4AE",
+    "price": 500000,
+    "sourcePrice": 460000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 480000,
+    "priceValidUntil": ""
   },
   "DH-IPC-HFW2441S-S": {
     "price": "Vui lòng gọi",
@@ -992,14 +988,14 @@
     "hidden": true
   },
   "DH-P5AS-PV": {
-    "price": "Vui lòng gọi",
-    "sourcePrice": null,
-    "priceMarkupPercent": null,
-    "priceRounding": null,
-    "priceUpdatedAt": "2026-11-27T08:14:44+07:00",
-    "vatIncluded": false,
-    "priceVatNote": "",
-    "hidden": true,
+    "price": 1070000,
+    "sourcePrice": 990000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
     "previousPrice": "Vui lòng gọi",
     "priceValidUntil": ""
   },
@@ -1064,41 +1060,40 @@
     "priceValidUntil": ""
   },
   "DH-IPC-HFW1239TL1-PV": {
-    "price": "Vui lòng gọi",
-    "sourcePrice": null,
-    "priceMarkupPercent": null,
-    "priceRounding": null,
-    "priceUpdatedAt": "2026-11-27T08:14:44+07:00",
-    "vatIncluded": false,
-    "priceVatNote": "",
-    "hidden": true,
+    "price": 1180000,
+    "sourcePrice": 1095000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
     "previousPrice": "Vui lòng gọi",
     "priceValidUntil": ""
   },
   "DH-IPC-HDW1339DA-SAW-IL": {
-    "price": "Vui lòng gọi",
-    "sourcePrice": null,
-    "priceSource": "https://www.sieuthivienthong.com/camera-ip-wifi-30mp-dahua-dh-ipc-hdw1339da-saw-il-90140.html",
-    "priceSourceTitle": "Camera IP Wifi 3MP DAHUA DH-IPC-HDW1339DA-SAW-IL",
-    "priceMarkupPercent": null,
-    "priceRounding": null,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
-    "vatIncluded": false,
-    "priceVatNote": "",
-    "hidden": true
-  },
-  "DH-IPC-HDW1339DA-SW-PV": {
-    "price": 860000,
-    "sourcePrice": 795000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-ip-wifi-30mp-dahua-dh-ipc-hdw1339da-sw-pv-89641.html",
-    "priceSourceTitle": "Camera IP Wifi 3MP DAHUA DH-IPC-HDW1339DA-SW-PV",
+    "price": 720000,
+    "sourcePrice": 670000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 870000
+    "previousPrice": "Vui lòng gọi",
+    "priceValidUntil": ""
+  },
+  "DH-IPC-HDW1339DA-SW-PV": {
+    "price": 850000,
+    "sourcePrice": 790000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "previousPrice": 860000,
+    "priceValidUntil": ""
   },
   "DH-IPC-HDBW1239E1-A-IL": {
     "price": 930000,
@@ -1353,15 +1348,15 @@
     "hidden": true
   },
   "DH-IPC-T1E29-A-IL-VN": {
-    "price": 850000,
-    "sourcePrice": 785000,
+    "price": 930000,
+    "sourcePrice": 860000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-27T08:14:44+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 790000,
+    "previousPrice": 850000,
     "priceValidUntil": ""
   },
   "DH-IPC-HFW1230DS-SAW": {
@@ -1735,15 +1730,15 @@
     "hidden": true
   },
   "DHI-NVR4232-4KS3": {
-    "price": 4730000,
-    "sourcePrice": 4380000,
+    "price": 4720000,
+    "sourcePrice": 4370000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-27T08:14:44+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 4670000,
+    "previousPrice": 4730000,
     "priceValidUntil": ""
   },
   "DHI-NVR4116HS-4KS3": {
@@ -1783,17 +1778,16 @@
     "priceValidUntil": ""
   },
   "DHI-NVR1104HS-S3/H-VN": {
-    "price": 800000,
-    "sourcePrice": 740000,
-    "priceSource": "https://www.sieuthivienthong.com/dau-ghi-hinh-camera-ip-4-kenh-dahua-dhi-nvr1104hs-s3-h-vn-73971.html",
-    "priceSourceTitle": "Đầu ghi hình camera IP 4 kênh DAHUA DHI-NVR1104HS-S3/H-VN",
+    "price": 860000,
+    "sourcePrice": 799000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 790000
+    "previousPrice": 800000,
+    "priceValidUntil": ""
   },
   "DHI-NVR2108HS-4KS3": {
     "price": 2310000,
@@ -1820,15 +1814,15 @@
     "hidden": true
   },
   "DHI-NVR5232-EI": {
-    "price": 9340000,
-    "sourcePrice": 8650000,
+    "price": 9180000,
+    "sourcePrice": 8500000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-27T08:14:44+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 9100000,
+    "previousPrice": 9340000,
     "priceValidUntil": ""
   },
   "DHI-NVR5464-EI": {
@@ -1844,17 +1838,16 @@
     "hidden": true
   },
   "DHI-NVR2116HS-4KS3": {
-    "price": "Vui lòng gọi",
-    "sourcePrice": null,
-    "priceSource": "https://www.sieuthivienthong.com/dau-ghi-hinh-camera-ip-16-kenh-dahua-dhi-nvr2116hs-4ks3-84184.html",
-    "priceSourceTitle": "Đầu ghi hình camera IP 16 kênh DAHUA DHI-NVR2116HS-4KS3",
-    "priceMarkupPercent": null,
-    "priceRounding": null,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
-    "vatIncluded": false,
-    "priceVatNote": "",
-    "hidden": true,
-    "previousPrice": 2750000
+    "price": 2630000,
+    "sourcePrice": 2435000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "previousPrice": "Vui lòng gọi",
+    "priceValidUntil": ""
   },
   "DHI-NVR4216-4KS3": {
     "price": 4450000,
@@ -2412,17 +2405,16 @@
     "hidden": true
   },
   "DH-S3010-8ET2ET-60": {
-    "price": 720000,
-    "sourcePrice": 670000,
-    "priceSource": "https://www.sieuthivienthong.com/8-port-10100mbps-poe-unmanaged-switch-dahua-dh-s3010-8et2et-60-90434.html",
-    "priceSourceTitle": "8-Port 10/100Mbps PoE Unmanaged Switch DAHUA DH-S3010-8ET2ET-60",
+    "price": 690000,
+    "sourcePrice": 640000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 790000
+    "previousPrice": 720000,
+    "priceValidUntil": ""
   },
   "DH-PFS3010-8ET-65": {
     "price": "Vui lòng gọi",
@@ -2713,17 +2705,16 @@
     "priceValidUntil": ""
   },
   "IPC-A32EP-L": {
-    "price": 470000,
-    "sourcePrice": 435000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-ip-pt-wifi-3mp-imou-ipc-a32ep-l-75881.html",
-    "priceSourceTitle": "Camera IP PT WiFi 3MP IMOU IPC-A32EP-L",
+    "price": 460000,
+    "sourcePrice": 425000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 450000
+    "previousPrice": 470000,
+    "priceValidUntil": ""
   },
   "IPC-K7FP-5H0TE": {
     "price": 1240000,
@@ -2762,16 +2753,16 @@
     "priceValidUntil": ""
   },
   "IPC-F52P": {
-    "price": 730000,
-    "sourcePrice": 680000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-ip-wifi-5mp-imou-ipc-f52p-88009.html",
-    "priceSourceTitle": "Camera IP WiFi 5MP IMOU IPC-F52P",
+    "price": 740000,
+    "sourcePrice": 685000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 730000,
+    "priceValidUntil": ""
   },
   "IPC-S2XP-6M0WED": {
     "price": "Vui lòng gọi",
@@ -2786,15 +2777,15 @@
     "hidden": true
   },
   "IPC-S3EP-5M0WE": {
-    "price": 960000,
-    "sourcePrice": 890000,
+    "price": 930000,
+    "sourcePrice": 865000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-27T08:14:44+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": "Vui lòng gọi",
+    "previousPrice": 960000,
     "priceValidUntil": ""
   },
   "IPC-A42P-L": {
@@ -2894,17 +2885,16 @@
     "hidden": false
   },
   "IPC-S3EP-3M0WE": {
-    "price": 830000,
-    "sourcePrice": 770000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-ip-wifi-full-color-3mp-imou-ipc-s3ep-3m0we-80228.html",
-    "priceSourceTitle": "Camera IP Wifi Full Color 3MP IMOU IPC-S3EP-3M0WE",
+    "price": 820000,
+    "sourcePrice": 759000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 850000
+    "previousPrice": 830000,
+    "priceValidUntil": ""
   },
   "IPC-S7XEP-10M0WED": {
     "price": 1610000,
@@ -2919,17 +2909,16 @@
     "priceValidUntil": ""
   },
   "IPC-S51FEP": {
-    "price": 1020000,
-    "sourcePrice": 940000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-ip-pt-wifi-full-color-5mp-imou-ipc-s51fep-85715.html",
-    "priceSourceTitle": "Camera IP PT WiFi Full Color 5MP IMOU IPC-S51FEP",
+    "price": 1000000,
+    "sourcePrice": 925000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 870000
+    "previousPrice": 1020000,
+    "priceValidUntil": ""
   },
   "IPC-C22SP": {
     "price": "Vui lòng gọi",
@@ -3209,17 +3198,16 @@
     "hidden": false
   },
   "IPC-S2XEP-6M0S": {
-    "price": 860000,
-    "sourcePrice": 800000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-ip-pt-wifi-3mp3mp-imou-ipc-s2xep-6m0s-90424.html",
-    "priceSourceTitle": "Camera IP PT WiFi 3MP+3MP IMOU IPC-S2XEP-6M0S",
+    "price": 850000,
+    "sourcePrice": 785000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 850000
+    "previousPrice": 860000,
+    "priceValidUntil": ""
   },
   "IPC-S6DP-5M0WEB": {
     "price": "Vui lòng gọi",
@@ -3474,25 +3462,23 @@
     "hidden": true
   },
   "H3C 2K": {
-    "price": 710000,
-    "sourcePrice": 655000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-ip-wifi-3mp-ezviz-h3c-2k-73504.html",
-    "priceSourceTitle": "Camera IP WiFi 3MP EZVIZ H3C 2K",
+    "price": 720000,
+    "sourcePrice": 665000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 710000,
+    "priceValidUntil": ""
   },
   "H3C 2K+": {
     "price": 1060000,
-    "sourcePrice": 980000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-ip-wifi-4mp-ezviz-h3c-2k-73506.html",
-    "priceSourceTitle": "Camera IP WiFi 4MP EZVIZ H3C 2K+",
+    "sourcePrice": 985000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false
@@ -4099,16 +4085,16 @@
     "hidden": true
   },
   "H6c G1 4K": {
-    "price": 720000,
-    "sourcePrice": 665000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-ip-wifi-quay-quet-8mp-ezviz-h6c-g1-4k-90273.html",
-    "priceSourceTitle": "Camera IP Wifi quay quét 8MP EZVIZ H6c G1 4K",
+    "price": 700000,
+    "sourcePrice": 650000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 720000,
+    "priceValidUntil": ""
   },
   "C6N G1 4K": {
     "price": 720000,
@@ -4196,17 +4182,16 @@
     "hidden": false
   },
   "HB8 + Tấm Pin": {
-    "price": 2890000,
-    "sourcePrice": 2680000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-ip-quay-quet-dung-pin-4mp-ezviz-hb8-tam-pin-66453.html",
-    "priceSourceTitle": "Camera IP quay quét dùng pin 4MP EZVIZ HB8 + Tấm Pin",
-    "priceMarkupPercent": 8,
-    "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
-    "vatIncluded": true,
-    "priceVatNote": "Đã gồm VAT",
-    "hidden": false,
-    "previousPrice": 2920000
+    "price": "Vui lòng gọi",
+    "sourcePrice": null,
+    "priceMarkupPercent": null,
+    "priceRounding": null,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "vatIncluded": false,
+    "priceVatNote": "",
+    "hidden": true,
+    "previousPrice": "Vui lòng gọi",
+    "priceValidUntil": ""
   },
   "H8C 4G": {
     "price": 1120000,
@@ -4536,17 +4521,16 @@
     "hidden": true
   },
   "iDS-7208HQHI-M1/E": {
-    "price": 2570000,
-    "sourcePrice": 2380000,
-    "priceSource": "https://www.sieuthivienthong.com/dau-ghi-hinh-8-kenh-5-in-1-hikvision-ids-7208hqhi-m1e-66204.html",
-    "priceSourceTitle": "Đầu ghi hình 8 kênh 5 in 1 HIKVISION iDS-7208HQHI-M1/E",
+    "price": 2560000,
+    "sourcePrice": 2370000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 2530000
+    "previousPrice": 2570000,
+    "priceValidUntil": ""
   },
   "iDS-7208HUHI-M1/E": {
     "price": "Vui lòng gọi",
@@ -4693,17 +4677,16 @@
     "hidden": true
   },
   "DS-7204HGHI-M1": {
-    "price": 1130000,
-    "sourcePrice": 1050000,
-    "priceSource": "https://www.sieuthivienthong.com/dau-ghi-hinh-hybrid-4-kenh-hikvision-ds-7204hghi-m1-83104.html",
-    "priceSourceTitle": "Đầu ghi hình Hybrid 4 kênh HIKVISION DS-7204HGHI-M1",
+    "price": 1160000,
+    "sourcePrice": 1070000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "previousPrice": 1060000,
-    "hidden": false
+    "previousPrice": 1130000,
+    "hidden": false,
+    "priceValidUntil": ""
   },
   "DS-E04HGHI-B": {
     "price": "Vui lòng gọi",
@@ -5219,12 +5202,10 @@
   },
   "DS-7104NI-Q1/M": {
     "price": 1110000,
-    "sourcePrice": 1025000,
-    "priceSource": "https://www.sieuthivienthong.com/dau-ghi-hinh-camera-ip-4-kenh-hikvision-ds-7104ni-q1m-25988.html",
-    "priceSourceTitle": "Đầu ghi hình camera IP 4 kênh HIKVISION DS-7104NI-Q1/M",
+    "sourcePrice": 1030000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false
@@ -5254,17 +5235,16 @@
     "hidden": false
   },
   "DS-7604NXI-K1": {
-    "price": 2270000,
-    "sourcePrice": 2100000,
-    "priceSource": "https://www.sieuthivienthong.com/dau-ghi-hinh-camera-ip-4-kenh-hikvision-ds-7604nxi-k1-71775.html",
-    "priceSourceTitle": "Đầu ghi hình camera IP 4 kênh HIKVISION DS-7604NXI-K1",
+    "price": 2260000,
+    "sourcePrice": 2090000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "previousPrice": 2260000,
-    "hidden": false
+    "previousPrice": 2270000,
+    "hidden": false,
+    "priceValidUntil": ""
   },
   "DS-9664NI-M16": {
     "price": 69820000,
@@ -5317,17 +5297,16 @@
     "hidden": true
   },
   "DS-7108NI-Q1/M": {
-    "price": 1240000,
-    "sourcePrice": 1150000,
-    "priceSource": "https://www.sieuthivienthong.com/dau-ghi-hinh-camera-ip-8-kenh-hikvision-ds-7108ni-q1m-25990.html",
-    "priceSourceTitle": "Đầu ghi hình camera IP 8 kênh HIKVISION DS-7108NI-Q1/M",
+    "price": 1250000,
+    "sourcePrice": 1160000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "previousPrice": 1230000,
-    "hidden": false
+    "previousPrice": 1240000,
+    "hidden": false,
+    "priceValidUntil": ""
   },
   "DS-7608NI-K2/8P": {
     "price": "Vui lòng gọi",
@@ -5442,30 +5421,28 @@
     "hidden": true
   },
   "DS-7608NXI-K1/8P": {
-    "price": 4590000,
-    "sourcePrice": 4250000,
-    "priceSource": "https://www.sieuthivienthong.com/dau-ghi-hinh-camera-ip-8-kenh-hikvision-ds-7608nxi-k1-8p-81134.html",
-    "priceSourceTitle": "Đầu ghi hình camera IP 8 kênh Hikvision DS-7608NXI-K1/8P",
+    "price": 4580000,
+    "sourcePrice": 4240000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 4550000
+    "previousPrice": 4590000,
+    "priceValidUntil": ""
   },
   "DS-3E1318P-EI/M": {
-    "price": 3260000,
-    "sourcePrice": 3020000,
-    "priceSource": "https://www.sieuthivienthong.com/16-port-fe-smart-poe-switch-hikvision-ds-3e1318p-eim-77328.html",
-    "priceSourceTitle": "16-Port FE Smart PoE Switch HIKVISION DS-3E1318P-EI/M",
+    "price": 3270000,
+    "sourcePrice": 3030000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "previousPrice": 3220000,
-    "hidden": false
+    "previousPrice": 3260000,
+    "hidden": false,
+    "priceValidUntil": ""
   },
   "DS-3E0520HP-E": {
     "price": "Vui lòng gọi",
@@ -5601,16 +5578,16 @@
     "hidden": true
   },
   "DS-3E1518P-EI/M": {
-    "price": 4210000,
-    "sourcePrice": 3900000,
-    "priceSource": "https://www.sieuthivienthong.com/16-port-ge-smart-poe-switch-hikvision-ds-3e1518p-eim-82747.html",
-    "priceSourceTitle": "16-Port GE Smart PoE Switch HIKVISION DS-3E1518P-EI/M",
+    "price": 4180000,
+    "sourcePrice": 3870000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 4210000,
+    "priceValidUntil": ""
   },
   "DS-3E2528P(B)": {
     "price": "Vui lòng gọi",
@@ -5662,17 +5639,16 @@
     "hidden": true
   },
   "DS-3E1526P-EI/M": {
-    "price": 5780000,
-    "sourcePrice": 5350000,
-    "priceSource": "https://www.sieuthivienthong.com/24-port-ge-poe-switch-hikvision-ds-3e1526p-eim-82748.html",
-    "priceSourceTitle": "24-Port GE PoE Switch HIKVISION DS-3E1526P-EI/M",
+    "price": 5660000,
+    "sourcePrice": 5240000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "previousPrice": 5920000,
-    "hidden": false
+    "previousPrice": 5780000,
+    "hidden": false,
+    "priceValidUntil": ""
   },
   "DS-3E1526P-SI": {
     "price": "Vui lòng gọi",
@@ -5807,16 +5783,16 @@
     "hidden": true
   },
   "DS-3T0506HP-E/HS": {
-    "price": 2180000,
-    "sourcePrice": 2020000,
-    "priceSource": "https://www.sieuthivienthong.com/4-port-ge-hi-poe-switch-hikvision-ds-3t0506hp-ehs-58923.html",
-    "priceSourceTitle": "4-Port GE Hi-PoE Switch HIKVISION DS-3T0506HP-E/HS",
+    "price": 2210000,
+    "sourcePrice": 2050000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 2180000,
+    "priceValidUntil": ""
   },
   "DS-3E0505HP-E": {
     "price": "Vui lòng gọi",
@@ -5867,16 +5843,16 @@
     "hidden": true
   },
   "DS-3E1505P-EI/M": {
-    "price": 740000,
-    "sourcePrice": 685000,
-    "priceSource": "https://www.sieuthivienthong.com/4-port-ge-smart-poe-switch-hikvision-ds-3e1505p-eim-82745.html",
-    "priceSourceTitle": "4-Port GE Smart PoE Switch HIKVISION DS-3E1505P-EI/M",
+    "price": 750000,
+    "sourcePrice": 690000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 740000,
+    "priceValidUntil": ""
   },
   "DS-3E1505P-EI": {
     "price": "Vui lòng gọi",
@@ -6023,41 +5999,40 @@
     "hidden": true
   },
   "DS-3E1309P-EI/M": {
-    "price": 1210000,
-    "sourcePrice": 1120000,
-    "priceSource": "https://www.sieuthivienthong.com/8-port-fe-smart-poe-switch-hikvision-ds-3e1309p-eim-77327.html",
-    "priceSourceTitle": "8-Port FE Smart PoE Switch HIKVISION DS-3E1309P-EI/M",
+    "price": 1220000,
+    "sourcePrice": 1130000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 1210000,
+    "priceValidUntil": ""
   },
   "DS-3E1309P-EI": {
-    "price": 1410000,
-    "sourcePrice": 1310000,
-    "priceSource": "https://www.sieuthivienthong.com/8-port-fe-smart-poe-switch-hikvision-ds-3e1309p-ei-54491.html",
-    "priceSourceTitle": "8-Port FE Smart PoE Switch HIKVISION DS-3E1309P-EI",
+    "price": 1450000,
+    "sourcePrice": 1340000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "previousPrice": 1400000,
-    "hidden": false
+    "previousPrice": 1410000,
+    "hidden": false,
+    "priceValidUntil": ""
   },
   "DS-3E1310P-EI/M": {
-    "price": 1240000,
-    "sourcePrice": 1145000,
-    "priceSource": "https://www.sieuthivienthong.com/8-port-fe-smart-poe-switch-hikvision-ds-3e1310p-eim-82744.html",
-    "priceSourceTitle": "8-Port FE Smart PoE Switch HIKVISION DS-3E1310P-EI/M",
+    "price": 1250000,
+    "sourcePrice": 1160000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 1240000,
+    "priceValidUntil": ""
   },
   "DS-3E1310HP-EI": {
     "price": "Vui lòng gọi",
@@ -6121,16 +6096,16 @@
     "hidden": true
   },
   "DS-3E1510P-EI/M": {
-    "price": 1660000,
-    "sourcePrice": 1540000,
-    "priceSource": "https://www.sieuthivienthong.com/8-port-ge-smart-poe-switch-hikvision-ds-3e1510p-eim-82746.html",
-    "priceSourceTitle": "8-Port GE Smart PoE Switch HIKVISION DS-3E1510P-EI/M",
+    "price": 1650000,
+    "sourcePrice": 1525000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 1660000,
+    "priceValidUntil": ""
   },
   "DS-3E1510P-EI": {
     "price": "Vui lòng gọi",
@@ -6485,16 +6460,16 @@
     "hidden": true
   },
   "KX-CAiF4003N-DL-AB": {
-    "price": 1750000,
-    "sourcePrice": 1620000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-ip-4mp-kbvision-kx-caif4003n-dl-ab-73497.html",
-    "priceSourceTitle": "Camera IP 4.0MP KBVISION KX-CAiF4003N-DL-AB",
+    "price": 1760000,
+    "sourcePrice": 1630000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 1750000,
+    "priceValidUntil": ""
   },
   "KX-CAi8004MSN-A": {
     "price": "Vui lòng gọi",
@@ -6557,16 +6532,16 @@
     "hidden": true
   },
   "KX-CAiF4003SN-AB": {
-    "price": 1640000,
-    "sourcePrice": 1520000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-ip-full-color-4mp-kbvision-kx-caif4003sn-ab-80156.html",
-    "priceSourceTitle": "Camera IP Full color 4.0MP KBVISION KX-CAiF4003SN-AB",
+    "price": 1660000,
+    "sourcePrice": 1540000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 1640000,
+    "priceValidUntil": ""
   },
   "KX-CAi4003N-PRO": {
     "price": "Vui lòng gọi",
@@ -6678,16 +6653,16 @@
     "hidden": true
   },
   "KX-AD2114C-T": {
-    "price": 490000,
-    "sourcePrice": 455000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-hdcvi-2mp-kabe-vision-kx-ad2114c-t-90296.html",
-    "priceSourceTitle": "Camera HDCVI 2MP Kabe Vision KX-AD2114C-T",
+    "price": 480000,
+    "sourcePrice": 440000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 490000,
+    "priceValidUntil": ""
   },
   "KX-AD5111C-A": {
     "price": "Vui lòng gọi",
@@ -7005,16 +6980,16 @@
     "hidden": true
   },
   "KX-C52D-8": {
-    "price": 950000,
-    "sourcePrice": 880000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-ip-wifi-5mp-kabe-vision-kx-c52d-8-90337.html",
-    "priceSourceTitle": "Camera IP WiFi 5MP Kabe Vision KX-C52D-8",
-    "priceMarkupPercent": 8,
-    "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
-    "vatIncluded": true,
-    "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "price": "Vui lòng gọi",
+    "sourcePrice": null,
+    "priceMarkupPercent": null,
+    "priceRounding": null,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "vatIncluded": false,
+    "priceVatNote": "",
+    "hidden": true,
+    "previousPrice": "Vui lòng gọi",
+    "priceValidUntil": ""
   },
   "KX-C52D": {
     "price": "Vui lòng gọi",
@@ -7089,28 +7064,28 @@
     "hidden": true
   },
   "KX-S3L": {
-    "price": 910000,
-    "sourcePrice": 840000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-ip-pt-wifi-3mp-kabe-vision-kx-s3l-90338.html",
-    "priceSourceTitle": "Camera IP PT WiFi 3MP Kabe Vision KX-S3L",
+    "price": 930000,
+    "sourcePrice": 860000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 910000,
+    "priceValidUntil": ""
   },
   "KX-S5L": {
-    "price": 1020000,
-    "sourcePrice": 940000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-ip-pt-wifi-5mp-kabe-vision-kx-s5l-90339.html",
-    "priceSourceTitle": "Camera IP PT WiFi 5MP Kabe Vision KX-S5L",
+    "price": 1040000,
+    "sourcePrice": 960000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 1020000,
+    "priceValidUntil": ""
   },
   "KX-A3W": {
     "price": "Vui lòng gọi",
@@ -7368,16 +7343,16 @@
     "hidden": true
   },
   "KX-C4K8432SN3": {
-    "price": 7720000,
-    "sourcePrice": 7150000,
-    "priceSource": "https://www.sieuthivienthong.com/dau-ghi-hinh-camera-ip-32-kenh-kabe-vision-kx-c4k8432sn3-90312.html",
-    "priceSourceTitle": "Đầu ghi hình camera IP 32 kênh Kabe Vision KX-C4K8432SN3",
+    "price": 7700000,
+    "sourcePrice": 7130000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 7720000,
+    "priceValidUntil": ""
   },
   "KX-DAi4K8432EN3": {
     "price": "Vui lòng gọi",
@@ -7647,17 +7622,16 @@
     "hidden": true
   },
   "DS-2CE16D0T-EXLF": {
-    "price": 490000,
-    "sourcePrice": 455000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-4-in-1-2mp-hikvision-ds-2ce16d0t-exlf-81539.html",
-    "priceSourceTitle": "Camera 4 in 1 2MP HIKVISION DS-2CE16D0T-EXLF",
+    "price": 500000,
+    "sourcePrice": 465000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 450000
+    "previousPrice": 490000,
+    "priceValidUntil": ""
   },
   "DS-2CE17D0T-EXLF": {
     "price": 700000,
@@ -8061,17 +8035,16 @@
     "hidden": true
   },
   "DS-2CE16D0T-LTS": {
-    "price": 620000,
-    "sourcePrice": 575000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-hd-tvi-2mp-hikvision-ds-2ce16d0t-lts-86320.html",
-    "priceSourceTitle": "Camera HD-TVI 2MP HIKVISION DS-2CE16D0T-LTS",
+    "price": 630000,
+    "sourcePrice": 580000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 600000
+    "previousPrice": 620000,
+    "priceValidUntil": ""
   },
   "DS-2CE17D0T-LTS": {
     "price": 650000,
@@ -8160,17 +8133,16 @@
     "hidden": true
   },
   "DS-2CE78D0T-LTS": {
-    "price": 640000,
-    "sourcePrice": 595000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-hd-tvi-2mp-hikvision-ds-2ce78d0t-lts-86323.html",
-    "priceSourceTitle": "Camera HD-TVI 2MP HIKVISION DS-2CE78D0T-LTS",
+    "price": 650000,
+    "sourcePrice": 600000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "previousPrice": 620000,
-    "hidden": false
+    "previousPrice": 640000,
+    "hidden": false,
+    "priceValidUntil": ""
   },
   "DS-2CE72DF0T-F": {
     "price": 750000,
@@ -8522,42 +8494,40 @@
     "hidden": false
   },
   "DS-2CD1321G0-I": {
-    "price": 700000,
-    "sourcePrice": 650000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-ip-2mp-hikvision-ds-2cd1321g0-i-79763.html",
-    "priceSourceTitle": "Camera IP 2MP HIKVISION DS-2CD1321G0-I",
+    "price": 720000,
+    "sourcePrice": 670000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "previousPrice": 680000,
-    "hidden": false
+    "previousPrice": 700000,
+    "hidden": false,
+    "priceValidUntil": ""
   },
   "DS-2CD1323G2-LIUF": {
-    "price": 1100000,
-    "sourcePrice": 1020000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-ip-2mp-hikvision-ds-2cd1323g2-liuf-77263.html",
-    "priceSourceTitle": "Camera IP 2MP HIKVISION DS-2CD1323G2-LIUF",
+    "price": 1120000,
+    "sourcePrice": 1040000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "previousPrice": 1070000,
-    "hidden": false
+    "previousPrice": 1100000,
+    "hidden": false,
+    "priceValidUntil": ""
   },
   "DS-2CD1323G2-LIUF/SL": {
-    "price": 1160000,
-    "sourcePrice": 1070000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-ip-2mp-hikvision-ds-2cd1323g2-liufsl-84569.html",
-    "priceSourceTitle": "Camera IP 2MP HIKVISION DS-2CD1323G2-LIUF/SL",
-    "priceMarkupPercent": 8,
-    "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
-    "vatIncluded": true,
-    "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "price": "Vui lòng gọi",
+    "sourcePrice": null,
+    "priceMarkupPercent": null,
+    "priceRounding": null,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "vatIncluded": false,
+    "priceVatNote": "",
+    "hidden": true,
+    "previousPrice": "Vui lòng gọi",
+    "priceValidUntil": ""
   },
   "DS-2CD1P23G2-IUF": {
     "price": "Vui lòng gọi",
@@ -9016,16 +8986,16 @@
     "hidden": true
   },
   "DS-2CD2143G2-LIS2U": {
-    "price": 2880000,
-    "sourcePrice": 2670000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-ip-4mp-hikvision-ds-2cd2143g2-lis2u-87826.html",
-    "priceSourceTitle": "Camera IP 4MP HIKVISION DS-2CD2143G2-LIS2U",
+    "price": 3010000,
+    "sourcePrice": 2790000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 2880000,
+    "priceValidUntil": ""
   },
   "DS-2CD2347G2-LU(C)": {
     "price": "Vui lòng gọi",
@@ -9088,17 +9058,16 @@
     "hidden": false
   },
   "DS-2CD2T41G1-I (C)": {
-    "price": 2240000,
-    "sourcePrice": 2070000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-ip-4mp-hikvision-ds-2cd2t41g1-i-c-43275.html",
-    "priceSourceTitle": "Camera IP 4MP HIKVISION DS-2CD2T41G1-I (C)",
+    "price": 2260000,
+    "sourcePrice": 2090000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 2150000
+    "previousPrice": 2240000,
+    "priceValidUntil": ""
   },
   "DS-2CD2T46G2P-ISU/SL": {
     "price": "Vui lòng gọi",
@@ -9691,28 +9660,28 @@
     "hidden": true
   },
   "C1200-48T-4X": {
-    "price": "Vui lòng gọi",
-    "sourcePrice": null,
-    "priceSource": "https://www.sieuthivienthong.com/48-port-ge--4-port-10g-sfp-switch-cisco-c1200-48t-4x-86668.html",
-    "priceSourceTitle": "48-Port GE + 4-Port 10G SFP+ Switch CISCO C1200-48T-4X",
-    "priceMarkupPercent": null,
-    "priceRounding": null,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
-    "vatIncluded": false,
-    "priceVatNote": "",
-    "hidden": true
-  },
-  "C1200-48T-4G": {
-    "price": 17660000,
-    "sourcePrice": 16350000,
-    "priceSource": "https://www.sieuthivienthong.com/48-port-ge--4-port-sfp-switch-cisco-c1200-48t-4g-89802.html",
-    "priceSourceTitle": "48-Port GE + 4-Port SFP Switch CISCO C1200-48T-4G",
+    "price": 25870000,
+    "sourcePrice": 23950000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": "Vui lòng gọi",
+    "priceValidUntil": ""
+  },
+  "C1200-48T-4G": {
+    "price": 18950000,
+    "sourcePrice": 17550000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "previousPrice": 17660000,
+    "priceValidUntil": ""
   },
   "CBS220-16P-2G-EU": {
     "price": 10100000,
@@ -9727,16 +9696,16 @@
     "hidden": false
   },
   "CBS110-16T-EU": {
-    "price": 3890000,
-    "sourcePrice": 3600000,
-    "priceSource": "https://www.sieuthivienthong.com/16-port-ge-unmanaged-switch-cisco-cbs110-16t-eu-56927.html",
-    "priceSourceTitle": "16-Port GE Unmanaged Switch CISCO CBS110-16T-EU",
+    "price": 3940000,
+    "sourcePrice": 3650000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 3890000,
+    "priceValidUntil": ""
   },
   "CBS350-24T-4G-EU": {
     "price": "Vui lòng gọi",
@@ -9835,16 +9804,16 @@
     "hidden": true
   },
   "C9200L-24T-4G-E": {
-    "price": 35120000,
-    "sourcePrice": 32520000,
-    "priceSource": "https://www.sieuthivienthong.com/24-port-ge-data-switch-cisco-c9200l-24t-4g-e-42306.html",
-    "priceSourceTitle": "24-port GE Data Switch Cisco C9200L-24T-4G-E",
-    "priceMarkupPercent": 8,
-    "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
-    "vatIncluded": true,
-    "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "price": "Vui lòng gọi",
+    "sourcePrice": null,
+    "priceMarkupPercent": null,
+    "priceRounding": null,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "vatIncluded": false,
+    "priceVatNote": "",
+    "hidden": true,
+    "previousPrice": "Vui lòng gọi",
+    "priceValidUntil": ""
   },
   "C9300-24P-A": {
     "price": "Vui lòng gọi",
@@ -10411,17 +10380,16 @@
     "hidden": false
   },
   "CBS110-8T-D-EU": {
-    "price": 1380000,
-    "sourcePrice": 1280000,
-    "priceSource": "https://www.sieuthivienthong.com/8-port-ge-unmanaged-switch-cisco-cbs110-8t-d-eu-56825.html",
-    "priceSourceTitle": "8-port GE Unmanaged Switch CISCO CBS110-8T-D-EU",
+    "price": 1620000,
+    "sourcePrice": 1500000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 1480000
+    "previousPrice": 1380000,
+    "priceValidUntil": ""
   },
   "Catalyst 2960 WS-C2960X-24TS-L": {
     "price": "Vui lòng gọi",
@@ -10569,30 +10537,28 @@
     "hidden": false
   },
   "Vigor2962": {
-    "price": 10220000,
-    "sourcePrice": 9460000,
-    "priceSource": "https://www.sieuthivienthong.com/router-vpn-can-bang-tai-quad-wan-draytek-vigor2962-49717.html",
-    "priceSourceTitle": "Router VPN cân bằng tải Quad-WAN DrayTek Vigor2962",
-    "priceMarkupPercent": 8,
-    "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
-    "vatIncluded": true,
-    "priceVatNote": "Đã gồm VAT",
-    "previousPrice": 10050000,
-    "hidden": false
+    "price": "Vui lòng gọi",
+    "sourcePrice": null,
+    "priceMarkupPercent": null,
+    "priceRounding": null,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "vatIncluded": false,
+    "priceVatNote": "",
+    "previousPrice": "Vui lòng gọi",
+    "hidden": true,
+    "priceValidUntil": ""
   },
   "Vigor2927F": {
-    "price": 5310000,
-    "sourcePrice": 4920000,
-    "priceSource": "https://www.sieuthivienthong.com/dual-wan-load-balancing-fiber-router-draytek-vigor2927f-86409.html",
-    "priceSourceTitle": "Dual-Wan Load Balancing Fiber Router DrayTek Vigor2927F",
+    "price": 5040000,
+    "sourcePrice": 4670000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "previousPrice": 5220000,
-    "hidden": false
+    "previousPrice": 5310000,
+    "hidden": false,
+    "priceValidUntil": ""
   },
   "Vigor3912": {
     "price": 24170000,
@@ -10657,16 +10623,16 @@
     "hidden": false
   },
   "VigorSwitch G2282x": {
-    "price": 8400000,
-    "sourcePrice": 7780000,
-    "priceSource": "https://www.sieuthivienthong.com/24-port-ge-l2-managed-switch-draytek-vigorswitch-g2282x-83125.html",
-    "priceSourceTitle": "24-Port GE L2+ Managed Switch DrayTek VigorSwitch G2282x",
+    "price": 8120000,
+    "sourcePrice": 7520000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 8400000,
+    "priceValidUntil": ""
   },
   "VigorSwitch P2282x": {
     "price": 12820000,
@@ -10706,16 +10672,16 @@
     "hidden": true
   },
   "VigorSwitch G1282": {
-    "price": 6260000,
-    "sourcePrice": 5800000,
-    "priceSource": "https://www.sieuthivienthong.com/24-port-gigabit-smart-switch-draytek-vigorswitch-g1282-63013.html",
-    "priceSourceTitle": "24-Port Gigabit Smart Switch DrayTek VigorSwitch G1282",
+    "price": 5930000,
+    "sourcePrice": 5490000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 6260000,
+    "priceValidUntil": ""
   },
   "VigorSwitch G2542x": {
     "price": "Vui lòng gọi",
@@ -10742,16 +10708,16 @@
     "hidden": false
   },
   "GWN7660E": {
-    "price": 2830000,
-    "sourcePrice": 2620000,
-    "priceSource": "https://www.sieuthivienthong.com/ax3000-wi-fi-6-access-point-grandstream-gwn7660e-86214.html",
-    "priceSourceTitle": "AX3000 Wi-Fi 6 Access Point Grandstream GWN7660E",
+    "price": 2810000,
+    "sourcePrice": 2600000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 2830000,
+    "priceValidUntil": ""
   },
   "VigorSwitch P2100": {
     "price": 5210000,
@@ -10779,40 +10745,40 @@
     "hidden": false
   },
   "GWN7605LR": {
-    "price": 4360000,
-    "sourcePrice": 4035000,
-    "priceSource": "https://www.sieuthivienthong.com/outdoor-wifi-access-point-grandstream-gwn7605lr-45638.html",
-    "priceSourceTitle": "Outdoor WiFi Access Point Grandstream GWN7605LR",
+    "price": 4320000,
+    "sourcePrice": 4000000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 4360000,
+    "priceValidUntil": ""
   },
   "GWN7605": {
-    "price": 2110000,
-    "sourcePrice": 1950000,
-    "priceSource": "https://www.sieuthivienthong.com/wi-fi-access-point-grandstream-gwn7605-44645.html",
-    "priceSourceTitle": "Wi-Fi Access Point Grandstream GWN7605",
+    "price": 2020000,
+    "sourcePrice": 1870000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 2110000,
+    "priceValidUntil": ""
   },
   "GWN7615": {
-    "price": 3530000,
-    "sourcePrice": 3270000,
-    "priceSource": "https://www.sieuthivienthong.com/wifi-access-point-grandstream-gwn7615-45636.html",
-    "priceSourceTitle": "WiFi Access Point Grandstream GWN7615",
+    "price": 3510000,
+    "sourcePrice": 3250000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 3530000,
+    "priceValidUntil": ""
   },
   "GWN7624 (InWall)": {
     "price": 3070000,
@@ -11007,16 +10973,16 @@
     "hidden": false
   },
   "GWN7701M": {
-    "price": 2320000,
-    "sourcePrice": 2150000,
-    "priceSource": "https://www.sieuthivienthong.com/switch-8-cong-25g-grandstream-gwn7701m-77966.html",
-    "priceSourceTitle": "Switch 8 cổng 2.5G Grandstream GWN7701M",
+    "price": 2300000,
+    "sourcePrice": 2130000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 2320000,
+    "priceValidUntil": ""
   },
   "GWN7700P": {
     "price": 1050000,
@@ -11091,17 +11057,16 @@
     "hidden": false
   },
   "Instant On AP11 (RW) Access Point R2W96A": {
-    "price": 2720000,
-    "sourcePrice": 2520000,
-    "priceSource": "https://www.sieuthivienthong.com/aruba-instant-on-ap11-rw-access-point-r2w96a-42253.html",
-    "priceSourceTitle": "Aruba Instant On AP11 (RW) Access Point R2W96A",
+    "price": 2710000,
+    "sourcePrice": 2510000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 2570000
+    "previousPrice": 2720000,
+    "priceValidUntil": ""
   },
   "Instant On 12V/18W Power Adaptor RW R9M79A": {
     "price": "Vui lòng gọi",
@@ -11369,17 +11334,16 @@
     "hidden": false
   },
   "IO 1430 8G Class4 PoE 64W Switch (R8R46A)": {
-    "price": 4540000,
-    "sourcePrice": 4200000,
-    "priceSource": "https://www.sieuthivienthong.com/hpe-aruba-io-1430-8g-class4-poe-64w-switch-r8r46a-78878.html",
-    "priceSourceTitle": "HPE Aruba IO 1430 8G Class4 PoE 64W Switch (R8R46A)",
+    "price": 4510000,
+    "sourcePrice": 4180000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 3670000
+    "previousPrice": 4540000,
+    "priceValidUntil": ""
   },
   "1420-8G Switch JH329A": {
     "price": "Vui lòng gọi",
@@ -11599,17 +11563,16 @@
     "hidden": true
   },
   "RB4011iGS+RM": {
-    "price": 6460000,
-    "sourcePrice": 5980000,
-    "priceSource": "https://www.sieuthivienthong.com/router-mikrotik-rb4011igs-rm-36066.html",
-    "priceSourceTitle": "Router MIKROTIK RB4011iGS+RM",
+    "price": 6430000,
+    "sourcePrice": 5950000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "previousPrice": 7650000,
-    "hidden": false
+    "previousPrice": 6460000,
+    "hidden": false,
+    "priceValidUntil": ""
   },
   "RB760iGS": {
     "price": 3050000,
@@ -11709,30 +11672,28 @@
     "hidden": false
   },
   "hEX (E50UG)": {
-    "price": 1990000,
-    "sourcePrice": 1840000,
-    "priceSource": "https://www.sieuthivienthong.com/router-mikrotik-hex-e50ug-90164.html",
-    "priceSourceTitle": "Router Mikrotik hEX (E50UG)",
+    "price": 2110000,
+    "sourcePrice": 1950000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "previousPrice": 2000000,
-    "hidden": false
+    "previousPrice": 1990000,
+    "hidden": false,
+    "priceValidUntil": ""
   },
   "L009UiGS-RM": {
-    "price": 3620000,
-    "sourcePrice": 3350000,
-    "priceSource": "https://www.sieuthivienthong.com/router-can-bang-tai-mikrotik-l009uigs-rm-78958.html",
-    "priceSourceTitle": "Router cân bằng tải Mikrotik L009UiGS-RM",
+    "price": 3630000,
+    "sourcePrice": 3360000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "previousPrice": 4110000,
-    "hidden": false
+    "previousPrice": 3620000,
+    "hidden": false,
+    "priceValidUntil": ""
   },
   "XS+31LC10D": {
     "price": "Vui lòng gọi",
@@ -12000,24 +11961,20 @@
   },
   "RG-RAP6262(G)": {
     "price": 4080000,
-    "sourcePrice": 3775000,
-    "priceSource": "https://www.sieuthivienthong.com/omnidirectional-access-point-ruijie-rg-rap6262g-66730.html",
-    "priceSourceTitle": "Omnidirectional Access Point RUIJIE RG-RAP6262(G)",
+    "sourcePrice": 3780000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false
   },
   "RG-RAP2260(G)": {
     "price": 2800000,
-    "sourcePrice": 2596000,
-    "priceSource": "https://www.sieuthivienthong.com/ceiling-mount-access-point-ruijie-rg-rap2260g-58304.html",
-    "priceSourceTitle": "Ceiling Mount Access Point RUIJIE RG-RAP2260(G)",
+    "sourcePrice": 2595000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false
@@ -12036,12 +11993,10 @@
   },
   "RG-E-130(GE)": {
     "price": 680000,
-    "sourcePrice": 630000,
-    "priceSource": "https://www.sieuthivienthong.com/bo-cap-nguon-poe-ruijie-rg-e-130ge-36031.html",
-    "priceSourceTitle": "Bộ cấp nguồn PoE RUIJIE RG-E-130(GE)",
+    "sourcePrice": 625000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false
@@ -12119,17 +12074,16 @@
     "hidden": false
   },
   "RG-EW300N": {
-    "price": 340000,
-    "sourcePrice": 315000,
-    "priceSource": "https://www.sieuthivienthong.com/300mbps-wireless-smart-router-ruijie-rg-ew300n-85527.html",
-    "priceSourceTitle": "300Mbps Wireless Smart Router RUIJIE RG-EW300N",
+    "price": 330000,
+    "sourcePrice": 308000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "previousPrice": 320000,
-    "hidden": false
+    "previousPrice": 340000,
+    "hidden": false,
+    "priceValidUntil": ""
   },
   "RG-EW1200G Pro": {
     "price": 960000,
@@ -12145,17 +12099,16 @@
     "hidden": false
   },
   "RG-NBS3100-24GT4SFP-P-V2": {
-    "price": 7910000,
-    "sourcePrice": 7320000,
-    "priceSource": "https://www.sieuthivienthong.com/24-port-ge-poe-switch-ruijie-rg-nbs3100-24gt4sfp-p-v2-84210.html",
-    "priceSourceTitle": "24-Port GE PoE Switch RUIJIE RG-NBS3100-24GT4SFP-P-V2",
+    "price": 7850000,
+    "sourcePrice": 7270000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "previousPrice": 7710000,
-    "hidden": false
+    "previousPrice": 7910000,
+    "hidden": false,
+    "priceValidUntil": ""
   },
   "RG-NBS3200-24SFP/8GT4XS": {
     "price": 12840000,
@@ -12365,17 +12318,16 @@
     "priceValidUntil": ""
   },
   "EAP610": {
-    "price": 2170000,
-    "sourcePrice": 2010000,
-    "priceSource": "https://www.sieuthivienthong.com/ax1800-wireless-dual-band-access-point-tp-link-eap610-59936.html",
-    "priceSourceTitle": "AX1800 Wireless Dual Band Access Point TP-LINK EAP610",
+    "price": 2300000,
+    "sourcePrice": 2130000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 2180000
+    "previousPrice": 2170000,
+    "priceValidUntil": ""
   },
   "EAP650": {
     "price": 2480000,
@@ -12414,39 +12366,37 @@
     "hidden": true
   },
   "EAP115": {
-    "price": 730000,
-    "sourcePrice": 675000,
-    "priceSource": "https://www.sieuthivienthong.com/access-point-wifi-gan-tran-n300-tp-link-eap115-21456.html",
-    "priceSourceTitle": "Access Point WiFi gắn trần N300 TP-LINK EAP115",
+    "price": 690000,
+    "sourcePrice": 635000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 730000,
+    "priceValidUntil": ""
   },
   "M7200": {
     "price": 1170000,
-    "sourcePrice": 1085000,
-    "priceSource": "https://www.sieuthivienthong.com/bo-phat-wifi-di-dong-lte-4g-2000mah-tp-link-m7200-25789.html",
-    "priceSourceTitle": "Bộ phát WiFi di động LTE 4G 2000mAh TP-LINK M7200",
+    "sourcePrice": 1080000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false
   },
   "EAP225": {
-    "price": 1430000,
-    "sourcePrice": 1320000,
+    "price": 1490000,
+    "sourcePrice": 1380000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-23T08:24:03+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 1330000,
+    "previousPrice": 1430000,
     "priceValidUntil": ""
   },
   "Deco BE25 (2-pack)": {
@@ -12546,16 +12496,16 @@
     "hidden": true
   },
   "Deco S7 (3-pack)": {
-    "price": "Vui lòng gọi",
-    "sourcePrice": null,
-    "priceSource": "https://www.sieuthivienthong.com/he-thong-wi-fi-mesh-ac1900-tp-link-deco-s7-3-pack-70242.html",
-    "priceSourceTitle": "Hệ thống Wi-Fi Mesh AC1900 TP-LINK Deco S7 (3-pack)",
-    "priceMarkupPercent": null,
-    "priceRounding": null,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
-    "vatIncluded": false,
-    "priceVatNote": "",
-    "hidden": true
+    "price": 3010000,
+    "sourcePrice": 2790000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "previousPrice": "Vui lòng gọi",
+    "priceValidUntil": ""
   },
   "TL-WN823N": {
     "price": 210000,
@@ -12570,15 +12520,15 @@
     "priceValidUntil": ""
   },
   "Archer TX55E": {
-    "price": 690000,
-    "sourcePrice": 640000,
+    "price": 700000,
+    "sourcePrice": 645000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-23T08:24:03+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 640000,
+    "previousPrice": 690000,
     "priceValidUntil": ""
   },
   "TX401": {
@@ -12858,15 +12808,15 @@
     "hidden": true
   },
   "TL-WR846N": {
-    "price": 450000,
-    "sourcePrice": 420000,
+    "price": 480000,
+    "sourcePrice": 440000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-23T08:24:03+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 400000,
+    "previousPrice": 450000,
     "priceValidUntil": ""
   },
   "TL-ER7206": {
@@ -12930,16 +12880,16 @@
     "hidden": true
   },
   "Archer C50": {
-    "price": 520000,
-    "sourcePrice": 477000,
-    "priceSource": "https://www.sieuthivienthong.com/ac1200-wireless-dual-band-router-tp-link-archer-c50-15150.html",
-    "priceSourceTitle": "AC1200 Wireless Dual Band Router TP-LINK Archer C50",
+    "price": 620000,
+    "sourcePrice": 570000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 520000,
+    "priceValidUntil": ""
   },
   "Archer C6 V2.0": {
     "price": "Vui lòng gọi",
@@ -12978,40 +12928,40 @@
     "priceValidUntil": ""
   },
   "Archer AX23": {
-    "price": 1330000,
-    "sourcePrice": 1235000,
-    "priceSource": "https://www.sieuthivienthong.com/ax1800-dual-band-wi-fi-6-router-tp-link-archer-ax23-57986.html",
-    "priceSourceTitle": "AX1800 Dual-Band Wi-Fi 6 Router TP-LINK Archer AX23",
+    "price": 1440000,
+    "sourcePrice": 1330000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
-    "vatIncluded": true,
-    "priceVatNote": "Đã gồm VAT",
-    "hidden": false
-  },
-  "Archer AX53": {
-    "price": 1570000,
-    "sourcePrice": 1450000,
-    "priceMarkupPercent": 8,
-    "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-23T08:24:03+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 1420000,
+    "previousPrice": 1330000,
+    "priceValidUntil": ""
+  },
+  "Archer AX53": {
+    "price": 1590000,
+    "sourcePrice": 1470000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "previousPrice": 1570000,
     "priceValidUntil": ""
   },
   "Archer Air R5": {
-    "price": 3010000,
-    "sourcePrice": 2783000,
-    "priceSource": "https://www.sieuthivienthong.com/ax3000-dual-band-wi-fi-6-air-router-tp-link-archer-air-r5-81627.html",
-    "priceSourceTitle": "AX3000 Dual-Band Wi-Fi 6 Air Router TP-LINK Archer Air R5",
+    "price": 3000000,
+    "sourcePrice": 2780000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 3010000,
+    "priceValidUntil": ""
   },
   "Archer AX55": {
     "price": 2000000,
@@ -13062,15 +13012,15 @@
     "hidden": true
   },
   "Archer BE400": {
-    "price": 4270000,
-    "sourcePrice": 3950000,
+    "price": 3950000,
+    "sourcePrice": 3660000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-23T08:24:03+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 4100000,
+    "previousPrice": 4270000,
     "priceValidUntil": ""
   },
   "Archer AX55 Pro": {
@@ -13182,15 +13132,15 @@
     "priceValidUntil": ""
   },
   "LS1210GP": {
-    "price": 1230000,
-    "sourcePrice": 1140000,
+    "price": 1250000,
+    "sourcePrice": 1160000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-23T08:24:03+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": "Vui lòng gọi",
+    "previousPrice": 1230000,
     "priceValidUntil": ""
   },
   "TL-SM5110-SR": {
@@ -13242,15 +13192,15 @@
     "priceValidUntil": ""
   },
   "TL-SG1218MP": {
-    "price": 4010000,
-    "sourcePrice": 3710000,
+    "price": 4190000,
+    "sourcePrice": 3880000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-23T08:24:03+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 3820000,
+    "previousPrice": 4010000,
     "priceValidUntil": ""
   },
   "TL-SG1016PE": {
@@ -13290,17 +13240,16 @@
     "priceValidUntil": ""
   },
   "TL-SG1016D": {
-    "price": 1470000,
-    "sourcePrice": 1360000,
-    "priceSource": "https://www.sieuthivienthong.com/16-port-unmanaged-gigabi-switch-tp-link-tl-sg1016d-3441.html",
-    "priceSourceTitle": "16-Port Gigabit Switch TP-LINK TL-SG1016D",
+    "price": 1480000,
+    "sourcePrice": 1370000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 1380000
+    "previousPrice": 1470000,
+    "priceValidUntil": ""
   },
   "TL-SL1226P": {
     "price": 4700000,
@@ -13327,29 +13276,28 @@
     "priceValidUntil": ""
   },
   "TL-SF1024D": {
-    "price": 1170000,
-    "sourcePrice": 1080000,
+    "price": 1130000,
+    "sourcePrice": 1045000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-23T08:24:03+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 1070000,
+    "previousPrice": 1170000,
     "priceValidUntil": ""
   },
   "TL-SG1024D": {
-    "price": 1990000,
-    "sourcePrice": 1840000,
-    "priceSource": "https://www.sieuthivienthong.com/24-port-unmanaged-gigabi-switch-tp-link-tl-sg1024d-3442.html",
-    "priceSourceTitle": "24-Port Gigabit Switch TP-LINK TL-SG1024D",
+    "price": 2000000,
+    "sourcePrice": 1850000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 2000000
+    "previousPrice": 1990000,
+    "priceValidUntil": ""
   },
   "TL-SG1006PP": {
     "price": "Vui lòng gọi",
@@ -13412,16 +13360,16 @@
     "priceValidUntil": ""
   },
   "TL-SF1005D": {
-    "price": 160000,
-    "sourcePrice": 144000,
-    "priceSource": "https://www.sieuthivienthong.com/5-port-10100mbps-switch-tp-link-tl-sf1005d-3434.html",
-    "priceSourceTitle": "5-Port 10/100Mbps Switch TP-LINK TL-SF1005D",
+    "price": 170000,
+    "sourcePrice": 160000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 160000,
+    "priceValidUntil": ""
   },
   "TL-SF1005D (New version)": {
     "price": "Vui lòng gọi",
@@ -13630,16 +13578,16 @@
     "previousPrice": 1710000
   },
   "TL-SG108": {
-    "price": 510000,
-    "sourcePrice": 475000,
-    "priceSource": "https://www.sieuthivienthong.com/8-port-gigabit-desktop-switch-tp-link-tl-sg108-13174.html",
-    "priceSourceTitle": "8-Port Gigabit Desktop Switch TP-LINK TL-SG108",
+    "price": 550000,
+    "sourcePrice": 510000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 510000,
+    "priceValidUntil": ""
   },
   "TL-SG108E": {
     "price": 760000,
@@ -13748,17 +13696,16 @@
     "priceValidUntil": ""
   },
   "ES205G": {
-    "price": 550000,
-    "sourcePrice": 510000,
-    "priceSource": "https://www.sieuthivienthong.com/omada-5-port-gigabit-managed-switch-tp-link-es205g-88326.html",
-    "priceSourceTitle": "Omada 5-Port Gigabit Managed Switch TP-Link ES205G",
+    "price": 530000,
+    "sourcePrice": 495000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 560000
+    "previousPrice": 550000,
+    "priceValidUntil": ""
   },
   "ES205GP": {
     "price": 960000,
@@ -13785,28 +13732,28 @@
     "hidden": true
   },
   "ES210GMP": {
-    "price": 2610000,
-    "sourcePrice": 2420000,
+    "price": 2560000,
+    "sourcePrice": 2370000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-23T08:24:03+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 2550000,
+    "previousPrice": 2610000,
     "priceValidUntil": ""
   },
   "U7 Lite": {
-    "price": 4080000,
-    "sourcePrice": 3780000,
-    "priceSource": "https://www.sieuthivienthong.com/bo-phat-wifi-7-ubiquiti-unifi-u7-lite-90414.html",
-    "priceSourceTitle": "Bộ phát Wifi 7 Ubiquiti UniFi U7 Lite",
+    "price": 4190000,
+    "sourcePrice": 3880000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 4080000,
+    "priceValidUntil": ""
   },
   "U6-PRO": {
     "price": "Vui lòng gọi",
@@ -14258,17 +14205,16 @@
     "hidden": true
   },
   "UCM6300A": {
-    "price": 9090000,
-    "sourcePrice": 8420000,
-    "priceSource": "https://www.sieuthivienthong.com/tong-dai-ip-grandstream-ucm6300a-59669.html",
-    "priceSourceTitle": "Tổng đài IP Grandstream UCM6300A",
+    "price": 8290000,
+    "sourcePrice": 7680000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "previousPrice": 8080000,
-    "hidden": false
+    "previousPrice": 9090000,
+    "hidden": false,
+    "priceValidUntil": ""
   },
   "UCM6301": {
     "price": 10420000,
@@ -16329,15 +16275,16 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "RG-EG209GS": {
-    "price": 2350000,
-    "sourcePrice": 2175000,
-    "priceSource": "https://www.sieuthivienthong.com/9-port-gigabit-cloud-managed-sfp-router-ruijie-rg-eg209gs-68577.html",
-    "priceSourceTitle": "9-Port Gigabit Cloud Managed SFP Router RUIJIE RG-EG209GS",
+    "price": 3220000,
+    "sourcePrice": 2980000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-03T20:02:05+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
-    "priceVatNote": "Đã gồm VAT"
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "previousPrice": 2350000,
+    "priceValidUntil": ""
   },
   "RG-EG2100-P V2": {
     "price": "Vui lòng gọi",
@@ -17991,40 +17938,40 @@
     "hidden": false
   },
   "DHI-HY-1330": {
-    "price": 840000,
-    "sourcePrice": 780000,
-    "priceSource": "https://www.sieuthivienthong.com/bang-hien-thi-phu-dia-chi-dahua-dhi-hy-1330-87964.html",
-    "priceSourceTitle": "Bảng hiển thị phụ địa chỉ DAHUA DHI-HY-1330",
+    "price": 860000,
+    "sourcePrice": 795000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 840000,
+    "priceValidUntil": ""
   },
   "DHI-HY-1025": {
-    "price": 20200000,
-    "sourcePrice": 18700000,
-    "priceSource": "https://www.sieuthivienthong.com/bang-dieu-khien-bao-chay-dia-chi-2-loop-dahua-dhi-hy-1025-87955.html",
-    "priceSourceTitle": "Bảng điều khiển báo cháy địa chỉ 2 Loop DAHUA DHI-HY-1025",
+    "price": 18310000,
+    "sourcePrice": 16950000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 20200000,
+    "priceValidUntil": ""
   },
   "DH-HAC-HDW1249XP-A-PRO": {
-    "price": 910000,
-    "sourcePrice": 840000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-hdcvi-2mp-dahua-dh-hac-hdw1249xp-a-pro-90344.html",
-    "priceSourceTitle": "Camera HDCVI 2MP DAHUA DH-HAC-HDW1249XP-A-PRO",
+    "price": 850000,
+    "sourcePrice": 790000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 910000,
+    "priceValidUntil": ""
   },
   "DH-HAC-HDW1200TQP-IL-T": {
     "price": 520000,
@@ -18099,16 +18046,16 @@
     "priceValidUntil": ""
   },
   "DH-HAC-HFW1249XP-IL-A-PRO": {
-    "price": 940000,
-    "sourcePrice": 870000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-hdcvi-2mp-dahua-dh-hac-hfw1249xp-il-a-pro-90346.html",
-    "priceSourceTitle": "Camera HDCVI 2MP DAHUA DH-HAC-HFW1249XP-IL-A-PRO",
+    "price": 860000,
+    "sourcePrice": 800000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 940000,
+    "priceValidUntil": ""
   },
   "DH-HAC-HFW1249XP-A-PRO": {
     "price": 910000,
@@ -18159,16 +18106,16 @@
     "hidden": false
   },
   "DH-HAC-B1A51P-U-IL-A": {
-    "price": 590000,
-    "sourcePrice": 550000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-hdcvi-5mp-dahua-dh-hac-b1a51p-u-il-a-89045.html",
-    "priceSourceTitle": "Camera HDCVI 5MP DAHUA DH-HAC-B1A51P-U-IL-A",
+    "price": 570000,
+    "sourcePrice": 525000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 590000,
+    "priceValidUntil": ""
   },
   "DH-HAC-T1A21P-U-IL-A-VN": {
     "price": 350000,
@@ -18220,16 +18167,16 @@
     "hidden": false
   },
   "DH-HAC-T1A51P-U-IL-A": {
-    "price": 560000,
-    "sourcePrice": 515000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-hdcvi-5mp-dahua-dh-hac-t1a51p-u-il-a-89350.html",
-    "priceSourceTitle": "Camera HDCVI 5MP DAHUA DH-HAC-T1A51P-U-IL-A",
+    "price": 530000,
+    "sourcePrice": 490000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 560000,
+    "priceValidUntil": ""
   },
   "DH-IPC-HDBW2241E-S": {
     "price": 1360000,
@@ -18305,15 +18252,15 @@
     "hidden": false
   },
   "DH-P3F-PV": {
-    "price": 1600000,
-    "sourcePrice": 1480000,
+    "price": 1630000,
+    "sourcePrice": 1510000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-27T08:14:44+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 1610000,
+    "previousPrice": 1600000,
     "priceValidUntil": ""
   },
   "DH-IPC-HDBW2449F-AS-IL": {
@@ -18353,17 +18300,16 @@
     "priceValidUntil": ""
   },
   "DH-IPC-HDW2849T-S-PRO": {
-    "price": 2740000,
-    "sourcePrice": 2540000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-ip-8mp-dahua-dh-ipc-hdw2849t-s-pro-90375.html",
-    "priceSourceTitle": "Camera IP 8MP DAHUA DH-IPC-HDW2849T-S-PRO",
+    "price": 2830000,
+    "sourcePrice": 2620000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 2750000
+    "previousPrice": 2740000,
+    "priceValidUntil": ""
   },
   "DH-P5F-PV": {
     "price": 1660000,
@@ -18438,28 +18384,28 @@
     "priceValidUntil": ""
   },
   "DH-F4C-LED": {
-    "price": 770000,
-    "sourcePrice": 710000,
+    "price": 780000,
+    "sourcePrice": 720000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-27T08:14:44+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 720000,
+    "previousPrice": 770000,
     "priceValidUntil": ""
   },
   "DHI-VTO2311R-WP": {
-    "price": 2150000,
-    "sourcePrice": 1990000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-chuong-cua-ip-khong-day-dahua-dhi-vto2311r-wp-74048.html",
-    "priceSourceTitle": "Camera chuông cửa IP không dây DAHUA DHI-VTO2311R-WP",
+    "price": 2100000,
+    "sourcePrice": 1940000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 2150000,
+    "priceValidUntil": ""
   },
   "DH-PFM922I-5EUN-C": {
     "price": 1060000,
@@ -18511,16 +18457,16 @@
     "priceValidUntil": ""
   },
   "DH-PFM922I-6UN-C": {
-    "price": 1260000,
-    "sourcePrice": 1170000,
-    "priceSource": "https://www.sieuthivienthong.com/cap-mang-cat6-utp-dahua-dh-pfm922i-6un-c-66347.html",
-    "priceSourceTitle": "Cáp mạng CAT6 UTP DAHUA DH-PFM922I-6UN-C",
+    "price": 1350000,
+    "sourcePrice": 1250000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 1260000,
+    "priceValidUntil": ""
   },
   "DHI-HY-C151": {
     "price": "Vui lòng gọi",
@@ -18536,27 +18482,25 @@
   },
   "DHI-HY-1200": {
     "price": 390000,
-    "sourcePrice": 365000,
-    "priceSource": "https://www.sieuthivienthong.com/cong-tac-bao-chay-khan-cap-dia-chi-dahua-dhi-hy-1200-87961.html",
-    "priceSourceTitle": "Công tắc báo cháy khẩn cấp địa chỉ DAHUA DHI-HY-1200",
+    "sourcePrice": 360000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false
   },
   "DHI-HY-1431": {
-    "price": 410000,
-    "sourcePrice": 384000,
-    "priceSource": "https://www.sieuthivienthong.com/mo-dun-cach-ly-dahua-dhi-hy-1431-87976.html",
-    "priceSourceTitle": "Mô đun cách ly DAHUA DHI-HY-1431",
+    "price": 420000,
+    "sourcePrice": 390000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 410000,
+    "priceValidUntil": ""
   },
   "DHI-VTH2421FW-P": {
     "price": 2750000,
@@ -18595,16 +18539,16 @@
     "hidden": false
   },
   "DHI-HY-1410C": {
-    "price": 500000,
-    "sourcePrice": 465000,
-    "priceSource": "https://www.sieuthivienthong.com/mo-dun-vao-ra-dia-chi-dahua-dhi-hy-1410c-87972.html",
-    "priceSourceTitle": "Mô đun vào/ra địa chỉ DAHUA DHI-HY-1410C",
+    "price": 440000,
+    "sourcePrice": 410000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 500000,
+    "priceValidUntil": ""
   },
   "DHI-HY-1410E": {
     "price": 440000,
@@ -18691,16 +18635,16 @@
     "priceValidUntil": ""
   },
   "DHI-ASI3213A-W": {
-    "price": 3400000,
-    "sourcePrice": 3150000,
-    "priceSource": "https://www.sieuthivienthong.com/thiet-bi-kiem-soat-ra-vao-dahua-dhi-asi3213a-w-89400.html",
-    "priceSourceTitle": "Thiết bị kiểm soát ra vào DAHUA DHI-ASI3213A-W",
+    "price": 3380000,
+    "sourcePrice": 3130000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 3400000,
+    "priceValidUntil": ""
   },
   "DH-XVR1B08-I/T-VN": {
     "price": 1650000,
@@ -18749,16 +18693,16 @@
     "hidden": false
   },
   "DHI-HY-1310": {
-    "price": 300000,
-    "sourcePrice": 275000,
-    "priceSource": "https://www.sieuthivienthong.com/dau-bao-nhiet-dia-chi-dahua-dhi-hy-1310-87958.html",
-    "priceSourceTitle": "Đầu báo nhiệt địa chỉ DAHUA DHI-HY-1310",
+    "price": 270000,
+    "sourcePrice": 250000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 300000,
+    "priceValidUntil": ""
   },
   "DHI-HY-1301": {
     "price": 350000,
@@ -19369,16 +19313,16 @@
     "hidden": false
   },
   "SH-KV8116-WME1": {
-    "price": 3400000,
-    "sourcePrice": 3150000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-chuog-cua-ip-hikvision-sh-kv8116-wme1-87890.html",
-    "priceSourceTitle": "Camera chuông cửa IP HIKVISION SH-KV8116-WME1",
-    "priceMarkupPercent": 8,
-    "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
-    "vatIncluded": true,
-    "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "price": "Vui lòng gọi",
+    "sourcePrice": null,
+    "priceMarkupPercent": null,
+    "priceRounding": null,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "vatIncluded": false,
+    "priceVatNote": "",
+    "hidden": true,
+    "previousPrice": "Vui lòng gọi",
+    "priceValidUntil": ""
   },
   "SH-KV6116-WPE1": {
     "price": 2670000,
@@ -19833,16 +19777,16 @@
     "hidden": false
   },
   "SH-KH8522-WTE1": {
-    "price": 4080000,
-    "sourcePrice": 3780000,
-    "priceSource": "https://www.sieuthivienthong.com/man-hinh-mau-chuong-cua-ip-hikvision-sh-kh8522-wte1-89143.html",
-    "priceSourceTitle": "Màn hình màu chuông cửa IP HIKVISION SH-KH8522-WTE1",
-    "priceMarkupPercent": 8,
-    "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
-    "vatIncluded": true,
-    "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "price": "Vui lòng gọi",
+    "sourcePrice": null,
+    "priceMarkupPercent": null,
+    "priceRounding": null,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "vatIncluded": false,
+    "priceVatNote": "",
+    "hidden": true,
+    "previousPrice": "Vui lòng gọi",
+    "priceValidUntil": ""
   },
   "DS-KH6320-WTE1": {
     "price": 2680000,
@@ -20485,15 +20429,15 @@
     "priceValidUntil": ""
   },
   "TL-SL1218MP": {
-    "price": 4130000,
-    "sourcePrice": 3820000,
+    "price": 4080000,
+    "sourcePrice": 3780000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-23T08:24:03+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 3940000,
+    "previousPrice": 4130000,
     "priceValidUntil": ""
   },
   "TL-SG1218MPE": {
@@ -20570,10 +20514,10 @@
   },
   "TL-WR840N": {
     "price": 340000,
-    "sourcePrice": 315000,
+    "sourcePrice": 318000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-23T08:24:03+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
@@ -20605,16 +20549,16 @@
     "hidden": false
   },
   "Archer MR202": {
-    "price": 1780000,
-    "sourcePrice": 1650000,
-    "priceSource": "https://www.sieuthivienthong.com/4g-lte-router-tp-link-archer-mr202-90110.html",
-    "priceSourceTitle": "4G LTE Router TP-LINK Archer MR202",
+    "price": 1770000,
+    "sourcePrice": 1640000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 1780000,
+    "priceValidUntil": ""
   },
   "LS105G": {
     "price": 350000,
@@ -20759,15 +20703,15 @@
     "priceValidUntil": ""
   },
   "LS1008G": {
-    "price": 450000,
-    "sourcePrice": 420000,
+    "price": 460000,
+    "sourcePrice": 425000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-23T08:24:03+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 430000,
+    "previousPrice": 450000,
     "priceValidUntil": ""
   },
   "TL-SF1009P": {
@@ -20795,15 +20739,15 @@
     "priceValidUntil": ""
   },
   "RE315": {
-    "price": 580000,
-    "sourcePrice": 540000,
+    "price": 620000,
+    "sourcePrice": 575000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-23T08:24:03+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 570000,
+    "previousPrice": 580000,
     "priceValidUntil": ""
   },
   "EAP245": {
@@ -20892,10 +20836,10 @@
   },
   "Archer AX10": {
     "price": 1380000,
-    "sourcePrice": 1275000,
+    "sourcePrice": 1280000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-23T08:24:03+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
@@ -20951,27 +20895,27 @@
     "priceValidUntil": ""
   },
   "M7350": {
-    "price": 1590000,
-    "sourcePrice": 1470000,
+    "price": 1650000,
+    "sourcePrice": 1530000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-23T08:24:03+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 1540000,
+    "previousPrice": 1590000,
     "priceValidUntil": ""
   },
   "M7000": {
-    "price": 1270000,
-    "sourcePrice": 1180000,
-    "priceMarkupPercent": 8,
-    "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-23T08:24:03+07:00",
-    "vatIncluded": true,
-    "priceVatNote": "Đã gồm VAT",
-    "hidden": false,
-    "previousPrice": 1220000,
+    "price": "Vui lòng gọi",
+    "sourcePrice": null,
+    "priceMarkupPercent": null,
+    "priceRounding": null,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "vatIncluded": false,
+    "priceVatNote": "",
+    "hidden": true,
+    "previousPrice": "Vui lòng gọi",
     "priceValidUntil": ""
   },
   "Tapo C216": {
@@ -21208,17 +21152,16 @@
     "priceValidUntil": ""
   },
   "MC210CS": {
-    "price": 520000,
-    "sourcePrice": 485000,
-    "priceSource": "https://www.sieuthivienthong.com/gigabit-single-mode-media-converter-tp-link-mc210cs-6932.html",
-    "priceSourceTitle": "Gigabit Single-mode Media Converter TP-LINK MC210CS",
+    "price": 550000,
+    "sourcePrice": 505000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 560000
+    "previousPrice": 520000,
+    "priceValidUntil": ""
   },
   "MC220L": {
     "price": 410000,
@@ -21269,15 +21212,15 @@
     "priceValidUntil": ""
   },
   "Deco X20": {
-    "price": 1810000,
-    "sourcePrice": 1680000,
+    "price": 1840000,
+    "sourcePrice": 1700000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-23T08:24:03+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 1580000,
+    "previousPrice": 1810000,
     "priceValidUntil": ""
   },
   "ES220GMP": {
@@ -21445,17 +21388,16 @@
     "priceValidUntil": ""
   },
   "MC112CS": {
-    "price": 440000,
-    "sourcePrice": 410000,
-    "priceSource": "https://www.sieuthivienthong.com/single-mode-wdm-media-converter-tp-link-mc112cs-6930.html",
-    "priceSourceTitle": "Single-mode WDM Media Converter TP-LINK MC112CS",
+    "price": 430000,
+    "sourcePrice": 395000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 460000
+    "previousPrice": 440000,
+    "priceValidUntil": ""
   },
   "Tapo T315": {
     "price": 590000,
@@ -21471,10 +21413,10 @@
   },
   "TL-WN821N": {
     "price": 220000,
-    "sourcePrice": 200000,
+    "sourcePrice": 205000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-23T08:24:03+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
@@ -21506,15 +21448,15 @@
     "priceValidUntil": ""
   },
   "Archer T3U Plus": {
-    "price": 410000,
-    "sourcePrice": 380000,
+    "price": 420000,
+    "sourcePrice": 385000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-23T08:24:03+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 400000,
+    "previousPrice": 410000,
     "priceValidUntil": ""
   },
   "Archer BE220": {
@@ -21565,16 +21507,16 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "U7 Pro": {
-    "price": 7810000,
-    "sourcePrice": 7230000,
-    "priceSource": "https://www.sieuthivienthong.com/bo-phat-wifi-ubiquiti-unifi-u7-pro-89846.html",
-    "priceSourceTitle": "Bộ phát WiFi Ubiquiti UniFi U7 Pro",
+    "price": 7960000,
+    "sourcePrice": 7370000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 7810000,
+    "priceValidUntil": ""
   },
   "U-POE-AF": {
     "price": 490000,
@@ -21613,7 +21555,16 @@
     "hidden": true
   },
   "DS-2CD1B47G2H-LIU": {
-    "hidden": true
+    "hidden": false,
+    "price": 1920000,
+    "sourcePrice": 1780000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": "Vui lòng gọi",
+    "priceValidUntil": ""
   },
   "DS-2DE4425IWG1-EHUN": {
     "hidden": true
@@ -21646,7 +21597,16 @@
     "hidden": true
   },
   "IPC-PS7FP-3M0": {
-    "hidden": true
+    "hidden": false,
+    "price": 950000,
+    "sourcePrice": 880000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": "Vui lòng gọi",
+    "priceValidUntil": ""
   },
   "IPC-PS3EP-3M0": {
     "hidden": false,
@@ -21871,7 +21831,16 @@
     "hidden": true
   },
   "KX-C4K8232SN3-VN": {
-    "hidden": true
+    "hidden": false,
+    "price": 3620000,
+    "sourcePrice": 3350000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": "Vui lòng gọi",
+    "priceValidUntil": ""
   },
   "KX-DAi4K8864EN3-VN": {
     "hidden": true
@@ -23152,14 +23121,14 @@
     "priceValidUntil": ""
   },
   "STVT-87656": {
-    "hidden": false,
-    "price": 7830000,
-    "sourcePrice": 7250000,
-    "priceMarkupPercent": 8,
-    "priceRounding": 10000,
-    "vatIncluded": true,
-    "priceVatNote": "Đã gồm VAT",
-    "priceUpdatedAt": "2026-11-27T08:14:44+07:00",
+    "hidden": true,
+    "price": "Vui lòng gọi",
+    "sourcePrice": null,
+    "priceMarkupPercent": null,
+    "priceRounding": null,
+    "vatIncluded": false,
+    "priceVatNote": "",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
     "previousPrice": "Vui lòng gọi",
     "priceValidUntil": ""
   },
@@ -23347,7 +23316,16 @@
     "hidden": true
   },
   "STVT-68289": {
-    "hidden": true
+    "hidden": false,
+    "price": 100000,
+    "sourcePrice": 95000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": "Vui lòng gọi",
+    "priceValidUntil": ""
   },
   "STVT-37792": {
     "hidden": true
@@ -25570,15 +25548,15 @@
     "priceValidUntil": ""
   },
   "DH-CS4010-8ET2GT-60": {
-    "price": 1020000,
-    "sourcePrice": 940000,
+    "price": 910000,
+    "sourcePrice": 845000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "priceUpdatedAt": "2026-11-27T08:14:44+07:00",
-    "previousPrice": 960000,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 1020000,
     "priceValidUntil": ""
   },
   "DHI-VTH2421FB-P": {
@@ -25786,15 +25764,15 @@
     "priceValidUntil": ""
   },
   "KX-AD2003N-A-VN": {
-    "price": 940000,
-    "sourcePrice": 870000,
+    "price": 900000,
+    "sourcePrice": 830000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "priceUpdatedAt": "2026-11-27T08:14:44+07:00",
-    "previousPrice": 920000,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 940000,
     "priceValidUntil": ""
   },
   "MAT-19781": {
@@ -26882,5 +26860,1403 @@
     "priceUpdatedAt": "2026-11-27T08:14:44+07:00",
     "previousPrice": 4240000,
     "priceValidUntil": ""
+  },
+  "AP103FP Outdoor": {
+    "price": 380000,
+    "sourcePrice": 355000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "APC-57032": {
+    "price": 14670000,
+    "sourcePrice": 13580000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 13990000,
+    "priceValidUntil": ""
+  },
+  "C6N G1 2K": {
+    "price": 460000,
+    "sourcePrice": 428000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "C90 Dual 2K+": {
+    "price": 1860000,
+    "sourcePrice": 1725000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "C9c Dual 2K": {
+    "price": 1530000,
+    "sourcePrice": 1420000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "C9c Dual 3K": {
+    "price": 1640000,
+    "sourcePrice": 1520000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "DH-HAC-B1A51P-U-IL-A-VN": {
+    "price": 570000,
+    "sourcePrice": 525000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 590000,
+    "priceValidUntil": ""
+  },
+  "DH-HAC-HDW1249XP-A-PRO-VN": {
+    "price": 850000,
+    "sourcePrice": 790000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 910000,
+    "priceValidUntil": ""
+  },
+  "DH-HAC-HDW1249XP-IL-A-PRO-VN": {
+    "price": 860000,
+    "sourcePrice": 795000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 940000,
+    "priceValidUntil": ""
+  },
+  "DH-HAC-HDW1500TQP-IL-T": {
+    "price": 810000,
+    "sourcePrice": 750000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 800000,
+    "priceValidUntil": ""
+  },
+  "DH-HAC-HFW1249XP-A-PRO-VN": {
+    "price": 910000,
+    "sourcePrice": 840000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "DH-HAC-HFW1249XP-IL-A-PRO-VN": {
+    "price": 860000,
+    "sourcePrice": 800000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 940000,
+    "priceValidUntil": ""
+  },
+  "DH-HAC-HFW1500RLP-IL-T": {
+    "price": 590000,
+    "sourcePrice": 545000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "DH-HAC-T1A51P-U-IL-A-VN": {
+    "price": 530000,
+    "sourcePrice": 490000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 560000,
+    "priceValidUntil": ""
+  },
+  "DH-IPC-HFW2449M-AS-B-PRO": {
+    "price": 2140000,
+    "sourcePrice": 1980000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "DH-IPC-PT2449C1-S-PV-PRO": {
+    "price": 2210000,
+    "sourcePrice": 2050000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "DH-XVR5108HS-5M-I3/T": {
+    "price": 3210000,
+    "sourcePrice": 2970000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 3480000,
+    "priceValidUntil": ""
+  },
+  "DH-XVR5116HS-5M-I3/T": {
+    "price": 5670000,
+    "sourcePrice": 5250000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "DH-XVR5216AN-5M-I3/T": {
+    "price": 7310000,
+    "sourcePrice": 6770000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 7340000,
+    "priceValidUntil": ""
+  },
+  "DHI-NVR5208-EI2": {
+    "price": 8370000,
+    "sourcePrice": 7750000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "DHI-NVR5216-EI2": {
+    "price": 9450000,
+    "sourcePrice": 8750000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "DHI-NVR5232-EI2": {
+    "price": 10580000,
+    "sourcePrice": 9800000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "DHI-NVR5432-EI2": {
+    "price": 14930000,
+    "sourcePrice": 13820000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "DHI-NVR5464-EI2": {
+    "price": 19820000,
+    "sourcePrice": 18350000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "DHI-NVR5832-EI2": {
+    "price": 21790000,
+    "sourcePrice": 20180000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "DS-2CD1021G2H-LIU": {
+    "price": 830000,
+    "sourcePrice": 770000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 900000,
+    "priceValidUntil": ""
+  },
+  "DS-2CD1023G2-LIU": {
+    "price": 1120000,
+    "sourcePrice": 1040000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 1130000,
+    "priceValidUntil": ""
+  },
+  "DS-2CD1043G3-LIU": {
+    "price": 1560000,
+    "sourcePrice": 1440000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 1590000,
+    "priceValidUntil": ""
+  },
+  "DS-2CD1047G2H-LIU": {
+    "price": 1810000,
+    "sourcePrice": 1680000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "DS-2CD1123G2-LIU": {
+    "price": 1260000,
+    "sourcePrice": 1165000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 1200000,
+    "priceValidUntil": ""
+  },
+  "DS-2CD1123G3-LIU": {
+    "price": 1260000,
+    "sourcePrice": 1170000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 1290000,
+    "priceValidUntil": ""
+  },
+  "DS-2CD1143G2-LIU": {
+    "price": 1680000,
+    "sourcePrice": 1560000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "DS-2CD1143G3-LIU": {
+    "price": 1600000,
+    "sourcePrice": 1480000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 1660000,
+    "priceValidUntil": ""
+  },
+  "DS-2CD1147G3-LIUF": {
+    "price": 1810000,
+    "sourcePrice": 1680000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 1840000,
+    "priceValidUntil": ""
+  },
+  "DS-2CD1343G2-LIU": {
+    "price": 1470000,
+    "sourcePrice": 1365000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 1480000,
+    "priceValidUntil": ""
+  },
+  "DS-2CD1347G3H-LIU/SRB": {
+    "price": 2290000,
+    "sourcePrice": 2120000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "DS-2CD1B47G3H-LIU/SRB": {
+    "price": 2420000,
+    "sourcePrice": 2240000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "DS-2CD1T43G3-LIU": {
+    "price": 1630000,
+    "sourcePrice": 1510000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 1660000,
+    "priceValidUntil": ""
+  },
+  "DS-2CD1T47G2H-LIU": {
+    "price": 1840000,
+    "sourcePrice": 1700000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 1860000,
+    "priceValidUntil": ""
+  },
+  "DS-2CE10KF0T-LFS": {
+    "price": 1050000,
+    "sourcePrice": 970000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "DS-3E1520P-EI/M": {
+    "price": 4200000,
+    "sourcePrice": 3890000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 4180000,
+    "priceValidUntil": ""
+  },
+  "DS-3E1528P-EI": {
+    "price": 6910000,
+    "sourcePrice": 6400000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 6800000,
+    "priceValidUntil": ""
+  },
+  "DS-3E1528P-EI/M": {
+    "price": 5580000,
+    "sourcePrice": 5170000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 5700000,
+    "priceValidUntil": ""
+  },
+  "DS-3WR15X": {
+    "price": 960000,
+    "sourcePrice": 890000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "DS-3WR30X": {
+    "price": 1300000,
+    "sourcePrice": 1200000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "DS-7608NXI-K2/VPro": {
+    "price": 6430000,
+    "sourcePrice": 5950000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "DS-7632NXI-K2(D)": {
+    "price": 5920000,
+    "sourcePrice": 5480000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 5940000,
+    "priceValidUntil": ""
+  },
+  "DS-7632NXI-K2(E)": {
+    "price": 5920000,
+    "sourcePrice": 5480000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 5940000,
+    "priceValidUntil": ""
+  },
+  "DS-7632NXI-K2/VPro": {
+    "price": 10710000,
+    "sourcePrice": 9920000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "DS-7716NXI-K4(D)": {
+    "price": 8690000,
+    "sourcePrice": 8050000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 8750000,
+    "priceValidUntil": ""
+  },
+  "DS-7716NXI-K4/VPro": {
+    "price": 16690000,
+    "sourcePrice": 15455000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "DS-7732NXI-K4/VPro": {
+    "price": 20040000,
+    "sourcePrice": 18557000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "EB8 Pro 4G Kit": {
+    "price": 5020000,
+    "sourcePrice": 4650000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "GRANDSTREAM-19813": {
+    "price": 1810000,
+    "sourcePrice": 1680000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 1860000,
+    "priceValidUntil": ""
+  },
+  "GRANDSTREAM-19814": {
+    "price": 2950000,
+    "sourcePrice": 2730000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 2960000,
+    "priceValidUntil": ""
+  },
+  "GRANDSTREAM-47629": {
+    "price": 970000,
+    "sourcePrice": 899000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 990000,
+    "priceValidUntil": ""
+  },
+  "GRANDSTREAM-55693": {
+    "price": 1760000,
+    "sourcePrice": 1630000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 1780000,
+    "priceValidUntil": ""
+  },
+  "GRANDSTREAM-86247": {
+    "price": 1460000,
+    "sourcePrice": 1350000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 1570000,
+    "priceValidUntil": ""
+  },
+  "GRANDSTREAM-86252": {
+    "price": 2850000,
+    "sourcePrice": 2635000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 2860000,
+    "priceValidUntil": ""
+  },
+  "H6C G1 2K": {
+    "price": 470000,
+    "sourcePrice": 435000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "H6c G1 3K": {
+    "price": 620000,
+    "sourcePrice": 570000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 570000,
+    "priceValidUntil": ""
+  },
+  "H8c Pro 4G (3K)": {
+    "price": 1280000,
+    "sourcePrice": 1185000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 1340000,
+    "priceValidUntil": ""
+  },
+  "H9c Dual 4G": {
+    "price": 1850000,
+    "sourcePrice": 1715000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "HB8 Pro + Tấm Pin": {
+    "price": 3480000,
+    "sourcePrice": 3220000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "HB90x Dual 4G + Tấm Pin": {
+    "price": 4810000,
+    "sourcePrice": 4450000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "IPC-A52P-PRO": {
+    "price": 670000,
+    "sourcePrice": 620000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 610000,
+    "priceValidUntil": ""
+  },
+  "IPC-F32FP-PRO": {
+    "price": 730000,
+    "sourcePrice": 678000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 720000,
+    "priceValidUntil": ""
+  },
+  "IPC-F52FP-PRO": {
+    "price": 910000,
+    "sourcePrice": 840000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 870000,
+    "priceValidUntil": ""
+  },
+  "IPC-PS8D-5V0": {
+    "price": 740000,
+    "sourcePrice": 685000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 730000,
+    "priceValidUntil": ""
+  },
+  "KS-71BE": {
+    "price": 1480000,
+    "sourcePrice": 1370000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "KX-7108T-VN": {
+    "price": "Vui lòng gọi",
+    "sourcePrice": null,
+    "priceMarkupPercent": null,
+    "priceRounding": null,
+    "vatIncluded": false,
+    "priceVatNote": "",
+    "hidden": true,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": "Vui lòng gọi",
+    "priceValidUntil": ""
+  },
+  "KX-A2014N-VN": {
+    "price": "Vui lòng gọi",
+    "sourcePrice": null,
+    "priceMarkupPercent": null,
+    "priceRounding": null,
+    "vatIncluded": false,
+    "priceVatNote": "",
+    "hidden": true,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": "Vui lòng gọi",
+    "priceValidUntil": ""
+  },
+  "KX-A2111CN-A-VN": {
+    "price": "Vui lòng gọi",
+    "sourcePrice": null,
+    "priceMarkupPercent": null,
+    "priceRounding": null,
+    "vatIncluded": false,
+    "priceVatNote": "",
+    "hidden": true,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": "Vui lòng gọi",
+    "priceValidUntil": ""
+  },
+  "KX-AD2114C-T-VN": {
+    "price": 480000,
+    "sourcePrice": 440000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 490000,
+    "priceValidUntil": ""
+  },
+  "KX-AD4003N-A-VN": {
+    "price": "Vui lòng gọi",
+    "sourcePrice": null,
+    "priceMarkupPercent": null,
+    "priceRounding": null,
+    "vatIncluded": false,
+    "priceVatNote": "",
+    "hidden": true,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": "Vui lòng gọi",
+    "priceValidUntil": ""
+  },
+  "KX-AD5013-A": {
+    "price": 830000,
+    "sourcePrice": 765000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 820000,
+    "priceValidUntil": ""
+  },
+  "KX-CAi7116H1-VN": {
+    "price": 1910000,
+    "sourcePrice": 1770000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 1900000,
+    "priceValidUntil": ""
+  },
+  "KX-S3L-PRO": {
+    "price": "Vui lòng gọi",
+    "sourcePrice": null,
+    "priceMarkupPercent": null,
+    "priceRounding": null,
+    "vatIncluded": false,
+    "priceVatNote": "",
+    "hidden": true,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": "Vui lòng gọi",
+    "priceValidUntil": ""
+  },
+  "MAT-10686": {
+    "price": 2930000,
+    "sourcePrice": 2710000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 2950000,
+    "priceValidUntil": ""
+  },
+  "MAT-10689": {
+    "price": 390000,
+    "sourcePrice": 365000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 400000,
+    "priceValidUntil": ""
+  },
+  "MAT-19780": {
+    "price": 1340000,
+    "sourcePrice": 1240000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 1270000,
+    "priceValidUntil": ""
+  },
+  "MAT-19783": {
+    "price": 1480000,
+    "sourcePrice": 1370000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 1470000,
+    "priceValidUntil": ""
+  },
+  "MAT-19784": {
+    "price": 1650000,
+    "sourcePrice": 1525000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 1640000,
+    "priceValidUntil": ""
+  },
+  "MAT-22632": {
+    "price": 3650000,
+    "sourcePrice": 3380000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 3620000,
+    "priceValidUntil": ""
+  },
+  "MAT-22634": {
+    "price": 5020000,
+    "sourcePrice": 4650000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 4570000,
+    "priceValidUntil": ""
+  },
+  "MAT-22635": {
+    "price": 6250000,
+    "sourcePrice": 5790000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 6350000,
+    "priceValidUntil": ""
+  },
+  "MAT-39533": {
+    "price": 890000,
+    "sourcePrice": 820000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 830000,
+    "priceValidUntil": ""
+  },
+  "MAT-45179": {
+    "price": 4050000,
+    "sourcePrice": 3750000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 3980000,
+    "priceValidUntil": ""
+  },
+  "MAT-75712": {
+    "price": 480000,
+    "sourcePrice": 440000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 450000,
+    "priceValidUntil": ""
+  },
+  "MAT-79488": {
+    "price": 2570000,
+    "sourcePrice": 2380000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 2650000,
+    "priceValidUntil": ""
+  },
+  "MAT-83740": {
+    "price": 1730000,
+    "sourcePrice": 1600000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 1750000,
+    "priceValidUntil": ""
+  },
+  "MAT-86202": {
+    "price": 2640000,
+    "sourcePrice": 2440000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 2580000,
+    "priceValidUntil": ""
+  },
+  "MAT-86205": {
+    "price": 3660000,
+    "sourcePrice": 3390000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 3940000,
+    "priceValidUntil": ""
+  },
+  "NVR-N118-8A0E": {
+    "price": 1340000,
+    "sourcePrice": 1240000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "NVR-N118W-8A0E": {
+    "price": 1450000,
+    "sourcePrice": 1340000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "RG-ES205GC-V2": {
+    "price": 670000,
+    "sourcePrice": 620000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "RG-ES207GS-LP": {
+    "price": 1320000,
+    "sourcePrice": 1220000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "RG-ES207GS-P": {
+    "price": 1490000,
+    "sourcePrice": 1380000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "RG-ES208GC-V2": {
+    "price": 750000,
+    "sourcePrice": 690000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 780000,
+    "priceValidUntil": ""
+  },
+  "RG-ES211GS-LP": {
+    "price": 1890000,
+    "sourcePrice": 1750000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "RG-ES211GS-P": {
+    "price": 2510000,
+    "sourcePrice": 2320000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 2420000,
+    "priceValidUntil": ""
+  },
+  "RG-ES216GC2MS": {
+    "price": 2310000,
+    "sourcePrice": 2140000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "RG-ES220GS-P-V2": {
+    "price": 4980000,
+    "sourcePrice": 4610000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "RG-ES224GC2MS": {
+    "price": 2970000,
+    "sourcePrice": 2750000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "RG-ES228GS-P-V2": {
+    "price": 7180000,
+    "sourcePrice": 6650000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "SH1863P": {
+    "price": 2540000,
+    "sourcePrice": 2350000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "STVT-34381": {
+    "price": 1450000,
+    "sourcePrice": 1340000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 1560000,
+    "priceValidUntil": ""
+  },
+  "STVT-4292": {
+    "price": 3590000,
+    "sourcePrice": 3320000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 3480000,
+    "priceValidUntil": ""
+  },
+  "STVT-52060": {
+    "price": 1910000,
+    "sourcePrice": 1770000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 1990000,
+    "priceValidUntil": ""
+  },
+  "STVT-53983": {
+    "price": 90000,
+    "sourcePrice": 87000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 100000,
+    "priceValidUntil": ""
+  },
+  "STVT-62832": {
+    "price": 4190000,
+    "sourcePrice": 3880000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 4310000,
+    "priceValidUntil": ""
+  },
+  "STVT-66771": {
+    "price": 2350000,
+    "sourcePrice": 2180000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 2560000,
+    "priceValidUntil": ""
+  },
+  "STVT-72170": {
+    "price": 3940000,
+    "sourcePrice": 3650000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 3750000,
+    "priceValidUntil": ""
+  },
+  "STVT-73250": {
+    "price": 3120000,
+    "sourcePrice": 2890000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 3190000,
+    "priceValidUntil": ""
+  },
+  "STVT-77214": {
+    "price": 2740000,
+    "sourcePrice": 2540000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 2780000,
+    "priceValidUntil": ""
+  },
+  "STVT-83855": {
+    "price": 2820000,
+    "sourcePrice": 2610000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 3030000,
+    "priceValidUntil": ""
+  },
+  "STVT-946": {
+    "price": 260000,
+    "sourcePrice": 240000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "SenseFP M2": {
+    "price": 2650000,
+    "sourcePrice": 2450000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "SenseFace M2F-LR": {
+    "price": 2940000,
+    "sourcePrice": 2720000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "U7-LR": {
+    "price": 7150000,
+    "sourcePrice": 6620000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 6930000,
+    "priceValidUntil": ""
+  },
+  "UNVR": {
+    "price": 11610000,
+    "sourcePrice": 10747000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "UNVR-PRO": {
+    "price": 20410000,
+    "sourcePrice": 18893600,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "Vigor2136ax": {
+    "price": 3760000,
+    "sourcePrice": 3480000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "previousPrice": 4010000,
+    "priceValidUntil": ""
+  },
+  "VigorAP 1062C": {
+    "price": 5800000,
+    "sourcePrice": 5370000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "VigorSwitch Q1100x": {
+    "price": 3330000,
+    "sourcePrice": 3080000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
   }
 }

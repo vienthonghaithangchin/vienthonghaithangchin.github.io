@@ -278,16 +278,16 @@
     "hidden": true
   },
   "DS-2CD1347G3H-LIUF/SRB": {
-    "price": 2350000,
-    "sourcePrice": 2180000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-ip-4mp-hikvision-ds-2cd1347g3h-liufsrb-90479.html",
-    "priceSourceTitle": "Camera IP 4MP HIKVISION DS-2CD1347G3H-LIUF/SRB",
+    "price": 2240000,
+    "sourcePrice": 2070000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 2350000,
+    "priceValidUntil": ""
   },
   "DS-2DE2C400MWG-E": {
     "price": "Vui lòng gọi",
@@ -651,15 +651,15 @@
     "priceValidUntil": ""
   },
   "DH-IPC-HFW2449TL-S-PRO": {
-    "price": 1990000,
-    "sourcePrice": 1840000,
+    "price": 2030000,
+    "sourcePrice": 1880000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-27T08:14:44+07:00",
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 2010000,
+    "previousPrice": 1990000,
     "priceValidUntil": ""
   },
   "DH-SD2A500NB-GNY-A-PV": {
@@ -2897,14 +2897,14 @@
     "priceValidUntil": ""
   },
   "IPC-S7XEP-10M0WED": {
-    "price": 1610000,
-    "sourcePrice": 1490000,
+    "price": 1560000,
+    "sourcePrice": 1440000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-23T08:24:03+07:00",
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "previousPrice": 1590000,
+    "previousPrice": 1610000,
     "hidden": false,
     "priceValidUntil": ""
   },
@@ -4302,17 +4302,16 @@
     "hidden": true
   },
   "iDS-7216HQHI-M1/E": {
-    "price": 4670000,
-    "sourcePrice": 4320000,
-    "priceSource": "https://www.sieuthivienthong.com/dau-ghi-hinh-16-kenh-5-in-1-hikvision-ids-7216hqhi-m1e-66205.html",
-    "priceSourceTitle": "Đầu ghi hình 16 kênh 5 in 1 HIKVISION iDS-7216HQHI-M1/E",
+    "price": 4810000,
+    "sourcePrice": 4455000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 4560000
+    "previousPrice": 4670000,
+    "priceValidUntil": ""
   },
   "DS-AT1000S/320": {
     "price": "Vui lòng gọi",
@@ -4387,17 +4386,16 @@
     "hidden": true
   },
   "iDS-7216HQHI-M2/XT": {
-    "price": 7070000,
-    "sourcePrice": 6550000,
-    "priceSource": "https://www.sieuthivienthong.com/dau-ghi-hinh-16-kenh-turbo-acusense-hikvision-ids-7216hqhi-m2xt-86543.html",
-    "priceSourceTitle": "Đầu ghi hình 16 kênh HIKVISION iDS-7216HQHI-M2/XT",
+    "price": 6860000,
+    "sourcePrice": 6350000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 6800000
+    "previousPrice": 7070000,
+    "priceValidUntil": ""
   },
   "iDS-7232HQHI-M2/S(E)": {
     "price": "Vui lòng gọi",
@@ -4425,16 +4423,16 @@
     "hidden": false
   },
   "iDS-7332HQHI-M4/S": {
-    "price": "Vui lòng gọi",
-    "sourcePrice": null,
-    "priceSource": "https://www.sieuthivienthong.com/dau-ghi-hinh-32-kenh-hikvision-ids-7332hqhi-m4s-72192.html",
-    "priceSourceTitle": "Đầu ghi hình 32 kênh HIKVISION iDS-7332HQHI-M4/S",
-    "priceMarkupPercent": null,
-    "priceRounding": null,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
-    "vatIncluded": false,
-    "priceVatNote": "",
-    "hidden": true
+    "price": 16650000,
+    "sourcePrice": 15420000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "previousPrice": "Vui lòng gọi",
+    "priceValidUntil": ""
   },
   "iDS-7204HUHI-M1/FA": {
     "price": "Vui lòng gọi",
@@ -4569,16 +4567,16 @@
     "hidden": true
   },
   "iDS-7208HQHI-M1/XT": {
-    "price": "Vui lòng gọi",
-    "sourcePrice": null,
-    "priceSource": "https://www.sieuthivienthong.com/dau-ghi-hinh-hybrid-tvi-ip-8-kenh-hikvision-ids-7208hqhi-m1-xt-86328.html",
-    "priceSourceTitle": "Đầu ghi hình 8 kênh HIKVISION iDS-7208HQHI-M1/XT",
-    "priceMarkupPercent": null,
-    "priceRounding": null,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
-    "vatIncluded": false,
-    "priceVatNote": "",
-    "hidden": true
+    "price": 3010000,
+    "sourcePrice": 2790000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "previousPrice": "Vui lòng gọi",
+    "priceValidUntil": ""
   },
   "iDS-7208HTHI-M2/S(C)": {
     "price": "Vui lòng gọi",
@@ -4629,16 +4627,16 @@
     "hidden": true
   },
   "DS-7216HGHI-M1": {
-    "price": 2650000,
-    "sourcePrice": 2450000,
-    "priceSource": "https://www.sieuthivienthong.com/dau-ghi-hinh-hybrid-16-kenh-hikvision-ds-7216hghi-m1-83108.html",
-    "priceSourceTitle": "Đầu ghi hình Hybrid 16 kênh HIKVISION DS-7216HGHI-M1",
+    "price": 2690000,
+    "sourcePrice": 2490000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 2650000,
+    "priceValidUntil": ""
   },
   "iDS-9032HUHI-M8/S": {
     "price": "Vui lòng gọi",
@@ -4774,17 +4772,16 @@
     "hidden": true
   },
   "iDS-7216HQHI-M1/XT": {
-    "price": 5690000,
-    "sourcePrice": 5270000,
-    "priceSource": "https://www.sieuthivienthong.com/dau-ghi-hinh-hybrid-tvi-ip-16-kenh-hikvision-ids-7216hqhi-m1-xt-86330.html",
-    "priceSourceTitle": "Đầu ghi hình Hybrid TVI-IP 16 kênh HIKVISION iDS-7216HQHI-M1/XT",
+    "price": 5670000,
+    "sourcePrice": 5250000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 5530000
+    "previousPrice": 5690000,
+    "priceValidUntil": ""
   },
   "iDS-7216HUHI-M2/X": {
     "price": "Vui lòng gọi",
@@ -4799,17 +4796,16 @@
     "hidden": true
   },
   "iDS-7204HQHI-M1/XT": {
-    "price": 2180000,
-    "sourcePrice": 2020000,
-    "priceSource": "https://www.sieuthivienthong.com/dau-ghi-hinh-hybrid-tvi-ip-4-kenh-hikvision-ids-7204hqhi-m1-xt-86325.html",
-    "priceSourceTitle": "Đầu ghi hình Hybrid TVI-IP 4 kênh HIKVISION iDS-7204HQHI-M1/XT",
+    "price": 2150000,
+    "sourcePrice": 1990000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 2080000
+    "previousPrice": 2180000,
+    "priceValidUntil": ""
   },
   "DS-E08HGHI-D": {
     "price": "Vui lòng gọi",
@@ -4993,16 +4989,16 @@
     "hidden": true
   },
   "DS-7716NI-M4": {
-    "price": 13550000,
-    "sourcePrice": 12550000,
-    "priceSource": "https://www.sieuthivienthong.com/dau-ghi-hinh-camera-ip-16-kenh-hikvision-ds-7716ni-m4-72156.html",
-    "priceSourceTitle": "Đầu ghi hình camera IP 16 kênh Hikvision DS-7716NI-M4",
-    "priceMarkupPercent": 8,
-    "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
-    "vatIncluded": true,
-    "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "price": "Vui lòng gọi",
+    "sourcePrice": null,
+    "priceMarkupPercent": null,
+    "priceRounding": null,
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
+    "vatIncluded": false,
+    "priceVatNote": "",
+    "hidden": true,
+    "previousPrice": "Vui lòng gọi",
+    "priceValidUntil": ""
   },
   "DS-96256NI-I16": {
     "price": "Vui lòng gọi",
@@ -5188,17 +5184,16 @@
     "hidden": false
   },
   "DS-7104NI-Q1/4P/M": {
-    "price": "Vui lòng gọi",
-    "sourcePrice": null,
-    "priceSource": "https://www.sieuthivienthong.com/dau-ghi-hinh-camera-ip-4-kenh-hikvision-ds-7104ni-q14pm-25989.html",
-    "priceSourceTitle": "Đầu ghi hình camera IP 4 kênh HIKVISION DS-7104NI-Q1/4P/M",
-    "priceMarkupPercent": null,
-    "priceRounding": null,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
-    "vatIncluded": false,
-    "priceVatNote": "",
-    "hidden": true,
-    "previousPrice": 2410000
+    "price": 2400000,
+    "sourcePrice": 2220000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "previousPrice": "Vui lòng gọi",
+    "priceValidUntil": ""
   },
   "DS-7104NI-Q1/M": {
     "price": 1110000,
@@ -5223,16 +5218,16 @@
     "hidden": true
   },
   "DS-7604NXI-K1/4P": {
-    "price": 3730000,
-    "sourcePrice": 3450000,
-    "priceSource": "https://www.sieuthivienthong.com/dau-ghi-hinh-camera-ip-4-kenh-hikvision-ds-7604nxi-k14p-85232.html",
-    "priceSourceTitle": "Đầu ghi hình camera IP 4 kênh HIKVISION DS-7604NXI-K1/4P",
+    "price": 3700000,
+    "sourcePrice": 3430000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 3730000,
+    "priceValidUntil": ""
   },
   "DS-7604NXI-K1": {
     "price": 2260000,
@@ -5321,17 +5316,16 @@
     "hidden": true
   },
   "DS-7608NXI-K1": {
-    "price": 2570000,
-    "sourcePrice": 2380000,
-    "priceSource": "https://www.sieuthivienthong.com/dau-ghi-hinh-camera-ip-8-kenh-hikvision-ds-7608nxi-k1-71778.html",
-    "priceSourceTitle": "Đầu ghi hình camera IP 8 kênh HIKVISION DS-7608NXI-K1",
+    "price": 2540000,
+    "sourcePrice": 2350000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 2480000
+    "previousPrice": 2570000,
+    "priceValidUntil": ""
   },
   "DS-7608NXI-K2": {
     "price": "Vui lòng gọi",
@@ -5371,17 +5365,16 @@
     "hidden": true
   },
   "DS-7108NI-Q1/8P/M": {
-    "price": 3210000,
-    "sourcePrice": 2970000,
-    "priceSource": "https://www.sieuthivienthong.com/dau-ghi-hinh-camera-ip-8-kenh-hikvision-ds-7108ni-q18pm-25993.html",
-    "priceSourceTitle": "Đầu ghi hình camera IP 8 kênh Hikvision DS-7108NI-Q1/8P/M",
-    "priceMarkupPercent": 8,
-    "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
-    "vatIncluded": true,
-    "priceVatNote": "Đã gồm VAT",
-    "hidden": false,
-    "previousPrice": 3120000
+    "price": "Vui lòng gọi",
+    "sourcePrice": null,
+    "priceMarkupPercent": null,
+    "priceRounding": null,
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
+    "vatIncluded": false,
+    "priceVatNote": "",
+    "hidden": true,
+    "previousPrice": "Vui lòng gọi",
+    "priceValidUntil": ""
   },
   "DS-3E1318P-EI": {
     "price": 4070000,
@@ -5530,16 +5523,16 @@
     "hidden": true
   },
   "DS-3E1326P-EI/M": {
-    "price": 4140000,
-    "sourcePrice": 3830000,
-    "priceSource": "https://www.sieuthivienthong.com/24-port-fe-smart-poe-switch-hikvision-ds-3e1326p-eim-77329.html",
-    "priceSourceTitle": "24-Port FE Smart PoE Switch HIKVISION DS-3E1326P-EI/M",
+    "price": 4110000,
+    "sourcePrice": 3810000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 4140000,
+    "priceValidUntil": ""
   },
   "DS-3E0528HP-E": {
     "price": "Vui lòng gọi",
@@ -5867,16 +5860,16 @@
     "hidden": true
   },
   "DS-3E1105P-EI": {
-    "price": 770000,
-    "sourcePrice": 710000,
-    "priceSource": "https://www.sieuthivienthong.com/4-port-fe-smart-poe-switch-hikvision-ds-3e1105p-ei-54057.html",
-    "priceSourceTitle": "4-port FE Smart PoE Switch HIKVISION DS-3E1105P-EI",
+    "price": 720000,
+    "sourcePrice": 665000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 770000,
+    "priceValidUntil": ""
   },
   "DS-3E0105P-E/M": {
     "price": "Vui lòng gọi",
@@ -7673,24 +7666,20 @@
   },
   "DS-2CE70DF0T-PF": {
     "price": 630000,
-    "sourcePrice": 585000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-4-in-1-2mp-hikvision-ds-2ce70df0t-pf-59663.html",
-    "priceSourceTitle": "Camera 4 in 1 2MP HIKVISION DS-2CE70DF0T-PF",
+    "sourcePrice": 580000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false
   },
   "DS-2CE70DF0T-PFS": {
     "price": 630000,
-    "sourcePrice": 585000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-4-in-1-2mp-hikvision-ds-2ce70df0t-pfs-69955.html",
-    "priceSourceTitle": "Camera 4 in 1 2MP HIKVISION DS-2CE70DF0T-PFS",
+    "sourcePrice": 580000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false
@@ -7938,17 +7927,16 @@
     "hidden": true
   },
   "DS-2CE10DF0T-F": {
-    "price": 760000,
-    "sourcePrice": 700000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-hd-tvi-2mp-hikvision-ds-2ce10df0t-f-54477.html",
-    "priceSourceTitle": "Camera HD-TVI 2MP HIKVISION DS-2CE10DF0T-F",
+    "price": 750000,
+    "sourcePrice": 690000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "previousPrice": 670000,
-    "hidden": false
+    "previousPrice": 760000,
+    "hidden": false,
+    "priceValidUntil": ""
   },
   "DS-2AE7232TI-A": {
     "price": "Vui lòng gọi",
@@ -8084,29 +8072,28 @@
     "hidden": true
   },
   "DS-2CE70DF0T-MF": {
-    "price": 700000,
-    "sourcePrice": 650000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-hd-tvi-2mp-hikvision-ds-2ce70df0t-mf-54475.html",
-    "priceSourceTitle": "Camera HD-TVI 2MP Hikvision DS-2CE70DF0T-MF",
-    "priceMarkupPercent": 8,
-    "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
-    "vatIncluded": true,
-    "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "price": "Vui lòng gọi",
+    "sourcePrice": null,
+    "priceMarkupPercent": null,
+    "priceRounding": null,
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
+    "vatIncluded": false,
+    "priceVatNote": "",
+    "hidden": true,
+    "previousPrice": "Vui lòng gọi",
+    "priceValidUntil": ""
   },
   "DS-2CE70DF0T-MFS": {
-    "price": 720000,
-    "sourcePrice": 665000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-hd-tvi-2mp-hikvision-ds-2ce70df0t-mfs-70982.html",
-    "priceSourceTitle": "Camera HD-TVI 2MP Hikvision DS-2CE70DF0T-MFS",
+    "price": 630000,
+    "sourcePrice": 582000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 690000
+    "previousPrice": 720000,
+    "priceValidUntil": ""
   },
   "DS-2CE71D8T-PIRL": {
     "price": "Vui lòng gọi",
@@ -8181,15 +8168,15 @@
     "hidden": true
   },
   "DS-2CE10KF0T-FS": {
-    "price": 950000,
-    "sourcePrice": 875000,
+    "price": 890000,
+    "sourcePrice": 825000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-23T08:24:03+07:00",
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 940000,
+    "previousPrice": 950000,
     "priceValidUntil": ""
   },
   "DS-2CE70KF0T-MFS": {
@@ -8217,41 +8204,40 @@
     "hidden": true
   },
   "DS-2CE12H0T-PIRL": {
-    "price": "Vui lòng gọi",
-    "sourcePrice": null,
-    "priceSource": "https://www.sieuthivienthong.com/camera-hd-tvi-5mp-hikvision-ds-2ce12h0t-pirl-26888.html",
-    "priceSourceTitle": "Camera HD-TVI 5MP HIKVISION DS-2CE12H0T-PIRL",
-    "priceMarkupPercent": null,
-    "priceRounding": null,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
-    "vatIncluded": false,
-    "priceVatNote": "",
-    "hidden": true
-  },
-  "DS-2CE16H0T-ITFS": {
-    "price": 890000,
-    "sourcePrice": 820000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-hd-tvi-5mp-hikvision-ds-2ce16h0t-itfs-35573.html",
-    "priceSourceTitle": "Camera HD-TVI 5MP HIKVISION DS-2CE16H0T-ITFS",
+    "price": 820000,
+    "sourcePrice": 760000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 860000
+    "previousPrice": "Vui lòng gọi",
+    "priceValidUntil": ""
+  },
+  "DS-2CE16H0T-ITFS": {
+    "price": "Vui lòng gọi",
+    "sourcePrice": null,
+    "priceMarkupPercent": null,
+    "priceRounding": null,
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
+    "vatIncluded": false,
+    "priceVatNote": "",
+    "hidden": true,
+    "previousPrice": "Vui lòng gọi",
+    "priceValidUntil": ""
   },
   "DS-2CE16H0T-ITPFS": {
-    "price": 830000,
-    "sourcePrice": 770000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-hd-tvi-5mp-hikvision-ds-2ce16h0t-itpfs-35574.html",
-    "priceSourceTitle": "Camera HD-TVI 5MP HIKVISION DS-2CE16H0T-ITPFS",
+    "price": 820000,
+    "sourcePrice": 760000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 830000,
+    "priceValidUntil": ""
   },
   "DS-2CE16H8T-ITF": {
     "price": "Vui lòng gọi",
@@ -8290,16 +8276,16 @@
     "hidden": true
   },
   "DS-2CE76H0T-ITMFS": {
-    "price": 840000,
-    "sourcePrice": 775000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-hd-tvi-5mp-hikvision-ds-2ce76h0t-itmfs-35575.html",
-    "priceSourceTitle": "Camera HD-TVI 5MP HIKVISION DS-2CE76H0T-ITMFS",
-    "priceMarkupPercent": 8,
-    "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
-    "vatIncluded": true,
-    "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "price": "Vui lòng gọi",
+    "sourcePrice": null,
+    "priceMarkupPercent": null,
+    "priceRounding": null,
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
+    "vatIncluded": false,
+    "priceVatNote": "",
+    "hidden": true,
+    "previousPrice": "Vui lòng gọi",
+    "priceValidUntil": ""
   },
   "DS-2CE76H8T-ITMF": {
     "price": "Vui lòng gọi",
@@ -8410,16 +8396,16 @@
     "hidden": true
   },
   "DS-2CE70DF3T-MF": {
-    "price": 900000,
-    "sourcePrice": 835000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-hdtvi-2mp-hikvision-ds-2ce70df3t-mf-44276.html",
-    "priceSourceTitle": "Camera HDTVI 2MP Hikvision DS-2CE70DF3T-MF",
-    "priceMarkupPercent": 8,
-    "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
-    "vatIncluded": true,
-    "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "price": "Vui lòng gọi",
+    "sourcePrice": null,
+    "priceMarkupPercent": null,
+    "priceRounding": null,
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
+    "vatIncluded": false,
+    "priceVatNote": "",
+    "hidden": true,
+    "previousPrice": "Vui lòng gọi",
+    "priceValidUntil": ""
   },
   "DS-2CE70DF3T-PF": {
     "price": "Vui lòng gọi",
@@ -9491,16 +9477,16 @@
     "hidden": true
   },
   "RCKMNT-19-CMPCT": {
-    "price": 970000,
-    "sourcePrice": 900000,
-    "priceSource": "https://www.sieuthivienthong.com/rack-mount-kit-19-inch-cisco-rckmnt-19-cmpct-76205.html",
-    "priceSourceTitle": "Rack Mount Kit 19-inch CISCO RCKMNT-19-CMPCT",
-    "priceMarkupPercent": 8,
-    "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
-    "vatIncluded": true,
-    "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "price": "Vui lòng gọi",
+    "sourcePrice": null,
+    "priceMarkupPercent": null,
+    "priceRounding": null,
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
+    "vatIncluded": false,
+    "priceVatNote": "",
+    "hidden": true,
+    "previousPrice": "Vui lòng gọi",
+    "priceValidUntil": ""
   },
   "DS-2CE70DF3T-PTS": {
     "price": "Vui lòng gọi",
@@ -9600,16 +9586,16 @@
     "previousPrice": 9160000
   },
   "SFP-10G-SR-S=": {
-    "price": 6910000,
-    "sourcePrice": 6394000,
-    "priceSource": "https://www.sieuthivienthong.com/10gbase-sr-sfp-module-cisco-sfp-10g-sr-s-84520.html",
-    "priceSourceTitle": "10GBASE-SR SFP Module CISCO SFP-10G-SR-S=",
+    "price": 7510000,
+    "sourcePrice": 6950000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 6910000,
+    "priceValidUntil": ""
   },
   "ISR4431-SEC/K9": {
     "price": "Vui lòng gọi",
@@ -9684,16 +9670,16 @@
     "priceValidUntil": ""
   },
   "CBS220-16P-2G-EU": {
-    "price": 10100000,
-    "sourcePrice": 9350000,
-    "priceSource": "https://www.sieuthivienthong.com/16-port-ge-poe-smart-switch-cisco-cbs220-16p-2g-eu-62996.html",
-    "priceSourceTitle": "16-Port GE PoE Smart Switch CISCO CBS220-16P-2G-EU",
+    "price": 10420000,
+    "sourcePrice": 9650000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 10100000,
+    "priceValidUntil": ""
   },
   "CBS110-16T-EU": {
     "price": 3940000,
@@ -9720,28 +9706,28 @@
     "hidden": true
   },
   "CBS220-24P-4G-EU": {
-    "price": 13770000,
-    "sourcePrice": 12750000,
-    "priceSource": "https://www.sieuthivienthong.com/24-port-ge-poe-smart-switch-cisco-cbs220-24p-4g-eu-62994.html",
-    "priceSourceTitle": "24-Port GE PoE Smart Switch CISCO CBS220-24P-4G-EU",
+    "price": 13720000,
+    "sourcePrice": 12700000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 13770000,
+    "priceValidUntil": ""
   },
   "24-Port GE Unmanaged Switch CBS110-24T-EU": {
-    "price": 5660000,
-    "sourcePrice": 5241600,
-    "priceSource": "https://www.sieuthivienthong.com/24-port-ge-unmanaged-switch-cbs110-24t-eu-56929.html",
-    "priceSourceTitle": "24-Port GE Unmanaged Switch CBS110-24T-EU",
+    "price": 5810000,
+    "sourcePrice": 5380000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 5660000,
+    "priceValidUntil": ""
   },
   "C9200L-24P-4G-A": {
     "price": "Vui lòng gọi",
@@ -10404,16 +10390,16 @@
     "hidden": true
   },
   "CBS220-8T-E-2G": {
-    "price": 3730000,
-    "sourcePrice": 3450000,
-    "priceSource": "https://www.sieuthivienthong.com/8-port-gigabit-smart-switch-cisco-cbs220-8t-e-2g-63430.html",
-    "priceSourceTitle": "8-Port Gigabit Smart Switch CISCO CBS220-8T-E-2G",
+    "price": 3940000,
+    "sourcePrice": 3650000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 3730000,
+    "priceValidUntil": ""
   },
   "Catalyst 2960-Plus WS-C2960+24TC-L": {
     "price": "Vui lòng gọi",
@@ -10549,15 +10535,15 @@
     "priceValidUntil": ""
   },
   "Vigor2927F": {
-    "price": 5040000,
-    "sourcePrice": 4670000,
-    "priceMarkupPercent": 8,
-    "priceRounding": 10000,
-    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
-    "vatIncluded": true,
-    "priceVatNote": "Đã gồm VAT",
-    "previousPrice": 5310000,
-    "hidden": false,
+    "price": "Vui lòng gọi",
+    "sourcePrice": null,
+    "priceMarkupPercent": null,
+    "priceRounding": null,
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
+    "vatIncluded": false,
+    "priceVatNote": "",
+    "previousPrice": "Vui lòng gọi",
+    "hidden": true,
     "priceValidUntil": ""
   },
   "Vigor3912": {
@@ -11647,15 +11633,15 @@
     "hidden": true
   },
   "RB5009UG+S+IN": {
-    "price": 6290000,
-    "sourcePrice": 5820000,
+    "price": 6720000,
+    "sourcePrice": 6220000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-23T08:24:03+07:00",
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": "Vui lòng gọi",
+    "previousPrice": 6290000,
     "priceValidUntil": ""
   },
   "RB750-Gr3 hEX": {
@@ -13578,15 +13564,15 @@
     "previousPrice": 1710000
   },
   "TL-SG108": {
-    "price": 550000,
-    "sourcePrice": 510000,
+    "price": 590000,
+    "sourcePrice": 550000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 510000,
+    "previousPrice": 550000,
     "priceValidUntil": ""
   },
   "TL-SG108E": {
@@ -16275,15 +16261,15 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "RG-EG209GS": {
-    "price": 3220000,
-    "sourcePrice": 2980000,
+    "price": 2350000,
+    "sourcePrice": 2175000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "previousPrice": 2350000,
+    "previousPrice": 3220000,
     "priceValidUntil": ""
   },
   "RG-EG2100-P V2": {
@@ -18143,28 +18129,26 @@
   },
   "DH-HAC-T1A21P-VN": {
     "price": 340000,
-    "sourcePrice": 318000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-hdcvi-2mp-dahua-dh-hac-t1a21p-vn-73931.html",
-    "priceSourceTitle": "Camera HDCVI 2MP DAHUA DH-HAC-T1A21P-VN",
+    "sourcePrice": 316000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
     "previousPrice": 350000
   },
   "DH-HAC-HDW1249XP-IL-A-PRO": {
-    "price": 940000,
-    "sourcePrice": 870000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-hdcvi-2mp-dahua-dh-hac-hdw1249xp-il-a-pro-90343.html",
-    "priceSourceTitle": "Camera HDCVI 2MP Dahua DH-HAC-HDW1249XP-IL-A-PRO",
+    "price": 860000,
+    "sourcePrice": 795000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 940000,
+    "priceValidUntil": ""
   },
   "DH-HAC-T1A51P-U-IL-A": {
     "price": 530000,
@@ -18952,16 +18936,16 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "SH-KIS6601-WE": {
-    "price": 2440000,
-    "sourcePrice": 2255000,
-    "priceSource": "https://www.sieuthivienthong.com/bo-kit-chuong-cua-co-hinh-ip-hikvision-sh-kis6601-we-79817.html",
-    "priceSourceTitle": "Bộ Kit chuông của có hình IP HIKVISION SH-KIS6601-WE",
+    "price": 2420000,
+    "sourcePrice": 2245000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 2440000,
+    "priceValidUntil": ""
   },
   "DS-J142I/NKS422W0H": {
     "price": 1470000,
@@ -18989,76 +18973,76 @@
     "hidden": false
   },
   "SH-KIS9650-S": {
-    "price": 7650000,
-    "sourcePrice": 7080000,
-    "priceSource": "https://www.sieuthivienthong.com/bo-kit-chuong-cua-co-hinh-ip-hikvision-sh-kis9650-s-89145.html",
-    "priceSourceTitle": "Bộ Kit chuông cửa có hình IP HIKVISION SH-KIS9650-S",
+    "price": 7640000,
+    "sourcePrice": 7070000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 7650000,
+    "priceValidUntil": ""
   },
   "SH-KIS6603-LE": {
-    "price": 3770000,
-    "sourcePrice": 3495000,
-    "priceSource": "https://www.sieuthivienthong.com/bo-kit-chuong-cua-co-hinh-ip-hikvision-sh-kis6603-le-66466.html",
-    "priceSourceTitle": "Bộ Kit chuông cửa có hình IP HIKVISION SH-KIS6603-LE",
+    "price": 3760000,
+    "sourcePrice": 3485000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 3770000,
+    "priceValidUntil": ""
   },
   "SH-KIS6650-WTE": {
-    "price": 5560000,
-    "sourcePrice": 5150000,
-    "priceSource": "https://www.sieuthivienthong.com/bo-kit-chuong-cua-co-hinh-ip-hikvision-sh-kis6650-wte-87886.html",
-    "priceSourceTitle": "Bộ Kit chuông cửa có hình IP HIKVISION SH-KIS6650-WTE",
+    "price": 5530000,
+    "sourcePrice": 5120000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 5560000,
+    "priceValidUntil": ""
   },
   "SH-KIS6613-WTE": {
-    "price": 5110000,
-    "sourcePrice": 4730000,
-    "priceSource": "https://www.sieuthivienthong.com/bo-kit-chuong-cua-co-hinh-ip-khong-day-hikvision-sh-kis6613-wte-66467.html",
-    "priceSourceTitle": "Bộ Kit chuông cửa có hình IP không dây HIKVISION SH-KIS6613-WTE",
+    "price": 4900000,
+    "sourcePrice": 4535000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 5110000,
+    "priceValidUntil": ""
   },
   "SH-KIS6213-WTDE": {
-    "price": 3870000,
-    "sourcePrice": 3580000,
-    "priceSource": "https://www.sieuthivienthong.com/bo-chuong-cua-co-hinh-ip-hikvision-sh-kis6213-wtde-77187.html",
-    "priceSourceTitle": "Bộ chuông cửa có hình IP HIKVISION SH-KIS6213-WTDE",
-    "priceMarkupPercent": 8,
-    "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
-    "vatIncluded": true,
-    "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "price": "Vui lòng gọi",
+    "sourcePrice": null,
+    "priceMarkupPercent": null,
+    "priceRounding": null,
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
+    "vatIncluded": false,
+    "priceVatNote": "",
+    "hidden": true,
+    "previousPrice": "Vui lòng gọi",
+    "priceValidUntil": ""
   },
   "DS-KIS203T": {
-    "price": 2340000,
-    "sourcePrice": 2170000,
-    "priceSource": "https://www.sieuthivienthong.com/bo-chuong-cua-man-hinh-mau-analog-hikvision-ds-kis203t-66768.html",
-    "priceSourceTitle": "Bộ chuông cửa màn hình màu Analog HIKVISION DS-KIS203T",
-    "priceMarkupPercent": 8,
-    "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
-    "vatIncluded": true,
-    "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "price": "Vui lòng gọi",
+    "sourcePrice": null,
+    "priceMarkupPercent": null,
+    "priceRounding": null,
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
+    "vatIncluded": false,
+    "priceVatNote": "",
+    "hidden": true,
+    "previousPrice": "Vui lòng gọi",
+    "priceValidUntil": ""
   },
   "DS-PR1-WB": {
     "price": 1800000,
@@ -19084,16 +19068,16 @@
     "hidden": false
   },
   "DS-D5SC3B-B": {
-    "price": 4700000,
-    "sourcePrice": 4355000,
-    "priceSource": "https://www.sieuthivienthong.com/bo-thu-phat-khong-day-hikvision-ds-d5sc3b-b-87879.html",
-    "priceSourceTitle": "Bộ thu phát không dây HIKVISION DS-D5SC3B-B",
-    "priceMarkupPercent": 8,
-    "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
-    "vatIncluded": true,
-    "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "price": "Vui lòng gọi",
+    "sourcePrice": null,
+    "priceMarkupPercent": null,
+    "priceRounding": null,
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
+    "vatIncluded": false,
+    "priceVatNote": "",
+    "hidden": true,
+    "previousPrice": "Vui lòng gọi",
+    "priceValidUntil": ""
   },
   "DS-2CD1023G0-IUF": {
     "price": 1000000,
@@ -19289,28 +19273,28 @@
     "hidden": false
   },
   "DS-KV6113-PE1(C)": {
-    "price": 2350000,
-    "sourcePrice": 2175000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-chuong-cua-ip-hikvision-ds-kv6113-pe1c-86728.html",
-    "priceSourceTitle": "Camera chuông cửa IP HIKVISION DS-KV6113-PE1(C)",
+    "price": 2330000,
+    "sourcePrice": 2155000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 2350000,
+    "priceValidUntil": ""
   },
   "SH-KV6136-WME1": {
-    "price": 2890000,
-    "sourcePrice": 2680000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-chuong-cua-ip-hikvision-sh-kv6136-wme1-87889.html",
-    "priceSourceTitle": "Camera chuông cửa IP HIKVISION SH-KV6136-WME1",
-    "priceMarkupPercent": 8,
-    "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
-    "vatIncluded": true,
-    "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "price": "Vui lòng gọi",
+    "sourcePrice": null,
+    "priceMarkupPercent": null,
+    "priceRounding": null,
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
+    "vatIncluded": false,
+    "priceVatNote": "",
+    "hidden": true,
+    "previousPrice": "Vui lòng gọi",
+    "priceValidUntil": ""
   },
   "SH-KV8116-WME1": {
     "price": "Vui lòng gọi",
@@ -19337,28 +19321,28 @@
     "hidden": false
   },
   "DS-KV8113-WME1(C)": {
-    "price": 3360000,
-    "sourcePrice": 3110000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-chuong-cua-ip-khong-day-hikvision-ds-kv8113-wme1c-52054.html",
-    "priceSourceTitle": "Camera chuông cửa IP không dây HIKVISION DS-KV8113-WME1(C)",
+    "price": 3350000,
+    "sourcePrice": 3100000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 3360000,
+    "priceValidUntil": ""
   },
   "SH-VDP603-PE": {
-    "price": 2200000,
-    "sourcePrice": 2040000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-chuong-cua-ip-hikvision-sh-vdp603-pe-77190.html",
-    "priceSourceTitle": "Camera chuông cửa IP HIKVISION SH-VDP603-PE",
+    "price": 2140000,
+    "sourcePrice": 1985000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 2200000,
+    "priceValidUntil": ""
   },
   "DS-KV6113-WPE1(C)": {
     "price": 2650000,
@@ -19373,16 +19357,16 @@
     "hidden": false
   },
   "AE-DC2015-B1": {
-    "price": 810000,
-    "sourcePrice": 750000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-hanh-trinh-hikvision-ae-dc2015-b1-41011.html",
-    "priceSourceTitle": "Camera hành trình HIKVISION AE-DC2015-B1",
+    "price": 780000,
+    "sourcePrice": 720000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 810000,
+    "priceValidUntil": ""
   },
   "F3 Pro": {
     "price": "Vui lòng gọi",
@@ -19397,28 +19381,28 @@
     "priceValidUntil": ""
   },
   "AE-DC5322-G2": {
-    "price": 1460000,
-    "sourcePrice": 1350000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-hanh-trinh-hikvision-ae-dc5322-g2-41010.html",
-    "priceSourceTitle": "Camera hành trình HIKVISION AE-DC5322-G2",
+    "price": 1430000,
+    "sourcePrice": 1320000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 1460000,
+    "priceValidUntil": ""
   },
   "F6S": {
-    "price": 1070000,
-    "sourcePrice": 990000,
-    "priceSource": "https://www.sieuthivienthong.com/camera-hanh-trinh-hikvision-f6s-54469.html",
-    "priceSourceTitle": "Camera hành trình HIKVISION F6S",
+    "price": 1040000,
+    "sourcePrice": 960000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 1070000,
+    "priceValidUntil": ""
   },
   "SH-PS661-R": {
     "price": 560000,
@@ -19728,28 +19712,28 @@
     "hidden": false
   },
   "SH-KH620-LE": {
-    "price": 1980000,
-    "sourcePrice": 1836000,
-    "priceSource": "https://www.sieuthivienthong.com/man-hinh-chuong-cua-hikvision-sh-kh620-le-77189.html",
-    "priceSourceTitle": "Màn hình chuông cửa HIKVISION SH-KH620-LE",
+    "price": 1930000,
+    "sourcePrice": 1790000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 1980000,
+    "priceValidUntil": ""
   },
   "DS-KH6320-TE1": {
-    "price": 2580000,
-    "sourcePrice": 2390000,
-    "priceSource": "https://www.sieuthivienthong.com/man-hinh-mau-chuong-cua-ip-hikvision-ds-kh6320-te1-35623.html",
-    "priceSourceTitle": "Màn hình màu chuông cửa IP HIKVISION DS-KH6320-TE1",
+    "price": 2420000,
+    "sourcePrice": 2240000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 2580000,
+    "priceValidUntil": ""
   },
   "DS-KH6350-WTE1": {
     "price": 2860000,
@@ -19765,16 +19749,16 @@
     "previousPrice": 2760000
   },
   "SH-KH6352-WTE1": {
-    "price": 2850000,
-    "sourcePrice": 2640000,
-    "priceSource": "https://www.sieuthivienthong.com/man-hinh-mau-chuong-cua-ip-hikvision-sh-kh6352-wte1-89423.html",
-    "priceSourceTitle": "Màn hình màu chuông cửa IP HIKVISION SH-KH6352-WTE1",
+    "price": 2840000,
+    "sourcePrice": 2630000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 2850000,
+    "priceValidUntil": ""
   },
   "SH-KH8522-WTE1": {
     "price": "Vui lòng gọi",
@@ -19861,16 +19845,16 @@
     "priceVatNote": ""
   },
   "DS-PD1-EB": {
-    "price": 120000,
-    "sourcePrice": 115000,
-    "priceSource": "https://www.sieuthivienthong.com/nut-an-khan-cap-hikvision-ds-pd1-eb-61143.html",
-    "priceSourceTitle": "Nút ấn khấn cấp HIKVISION DS-PD1-EB",
+    "price": 110000,
+    "sourcePrice": 105000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "hidden": false,
+    "previousPrice": 120000,
+    "priceValidUntil": ""
   },
   "DS-PD1-EB-PF": {
     "price": 620000,
@@ -19921,28 +19905,28 @@
     "hidden": false
   },
   "DS-PM-RSI8": {
-    "price": 1330000,
-    "sourcePrice": 1230000,
-    "priceSource": "https://www.sieuthivienthong.com/rs485-inputs-expander-hikvision-ds-pm-rsi8-61102.html",
-    "priceSourceTitle": "RS485 Inputs Expander HIKVISION DS-PM-RSI8",
-    "priceMarkupPercent": 8,
-    "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
-    "vatIncluded": true,
-    "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "price": "Vui lòng gọi",
+    "sourcePrice": null,
+    "priceMarkupPercent": null,
+    "priceRounding": null,
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
+    "vatIncluded": false,
+    "priceVatNote": "",
+    "hidden": true,
+    "previousPrice": "Vui lòng gọi",
+    "priceValidUntil": ""
   },
   "DS-PM-RSO8": {
-    "price": 2030000,
-    "sourcePrice": 1880000,
-    "priceSource": "https://www.sieuthivienthong.com/rs485-output-expander-hikvision-ds-pm-rso8-61100.html",
-    "priceSourceTitle": "RS485 Output Expander HIKVISION DS-PM-RSO8",
-    "priceMarkupPercent": 8,
-    "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
-    "vatIncluded": true,
-    "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "price": "Vui lòng gọi",
+    "sourcePrice": null,
+    "priceMarkupPercent": null,
+    "priceRounding": null,
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
+    "vatIncluded": false,
+    "priceVatNote": "",
+    "hidden": true,
+    "previousPrice": "Vui lòng gọi",
+    "priceValidUntil": ""
   },
   "DS-PM-RSWR-433": {
     "price": 1040000,
@@ -20026,16 +20010,16 @@
     "hidden": false
   },
   "DS-KABV6133-G/Surface": {
-    "price": 270000,
-    "sourcePrice": 250000,
-    "priceSource": "https://www.sieuthivienthong.com/vo-nhua-bao-ve-cho-nut-an-hikvision-ds-kabv6133-gsurface-89144.html",
-    "priceSourceTitle": "Vỏ nhựa bảo vệ cho nút ấn HIKVISION DS-KABV6133-G/Surface",
-    "priceMarkupPercent": 8,
-    "priceRounding": 10000,
-    "priceUpdatedAt": "2026-11-15T12:06:50+07:00",
-    "vatIncluded": true,
-    "priceVatNote": "Đã gồm VAT",
-    "hidden": false
+    "price": "Vui lòng gọi",
+    "sourcePrice": null,
+    "priceMarkupPercent": null,
+    "priceRounding": null,
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
+    "vatIncluded": false,
+    "priceVatNote": "",
+    "hidden": true,
+    "previousPrice": "Vui lòng gọi",
+    "priceValidUntil": ""
   },
   "DS-U02P": {
     "price": 880000,
@@ -25620,15 +25604,15 @@
     "priceValidUntil": ""
   },
   "DS-7616NXI-K2/16P(D)": {
-    "price": 9740000,
-    "sourcePrice": 9020000,
-    "priceMarkupPercent": 8,
-    "priceRounding": 10000,
-    "vatIncluded": true,
-    "priceVatNote": "Đã gồm VAT",
-    "hidden": false,
-    "priceUpdatedAt": "2026-11-27T08:14:44+07:00",
-    "previousPrice": 9690000,
+    "price": "Vui lòng gọi",
+    "sourcePrice": null,
+    "priceMarkupPercent": null,
+    "priceRounding": null,
+    "vatIncluded": false,
+    "priceVatNote": "",
+    "hidden": true,
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
+    "previousPrice": "Vui lòng gọi",
     "priceValidUntil": ""
   },
   "DS-7616NXI-K2/VPro": {
@@ -27290,14 +27274,16 @@
     "priceValidUntil": ""
   },
   "DS-2CE10KF0T-LFS": {
-    "price": 1050000,
-    "sourcePrice": 970000,
+    "price": 1020000,
+    "sourcePrice": 940000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
+    "previousPrice": 1050000,
+    "priceValidUntil": ""
   },
   "DS-3E1520P-EI/M": {
     "price": 4200000,
@@ -27366,38 +27352,40 @@
     "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
   },
   "DS-7632NXI-K2(D)": {
-    "price": 5920000,
-    "sourcePrice": 5480000,
-    "priceMarkupPercent": 8,
-    "priceRounding": 10000,
-    "vatIncluded": true,
-    "priceVatNote": "Đã gồm VAT",
-    "hidden": false,
-    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
-    "previousPrice": 5940000,
+    "price": "Vui lòng gọi",
+    "sourcePrice": null,
+    "priceMarkupPercent": null,
+    "priceRounding": null,
+    "vatIncluded": false,
+    "priceVatNote": "",
+    "hidden": true,
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
+    "previousPrice": "Vui lòng gọi",
     "priceValidUntil": ""
   },
   "DS-7632NXI-K2(E)": {
-    "price": 5920000,
-    "sourcePrice": 5480000,
+    "price": 5820000,
+    "sourcePrice": 5390000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
-    "previousPrice": 5940000,
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
+    "previousPrice": 5920000,
     "priceValidUntil": ""
   },
   "DS-7632NXI-K2/VPro": {
-    "price": 10710000,
-    "sourcePrice": 9920000,
-    "priceMarkupPercent": 8,
-    "priceRounding": 10000,
-    "vatIncluded": true,
-    "priceVatNote": "Đã gồm VAT",
-    "hidden": false,
-    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+    "price": "Vui lòng gọi",
+    "sourcePrice": null,
+    "priceMarkupPercent": null,
+    "priceRounding": null,
+    "vatIncluded": false,
+    "priceVatNote": "",
+    "hidden": true,
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
+    "previousPrice": "Vui lòng gọi",
+    "priceValidUntil": ""
   },
   "DS-7716NXI-K4(D)": {
     "price": 8690000,
@@ -27412,24 +27400,28 @@
     "priceValidUntil": ""
   },
   "DS-7716NXI-K4/VPro": {
-    "price": 16690000,
-    "sourcePrice": 15455000,
-    "priceMarkupPercent": 8,
-    "priceRounding": 10000,
-    "vatIncluded": true,
-    "priceVatNote": "Đã gồm VAT",
-    "hidden": false,
-    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+    "price": "Vui lòng gọi",
+    "sourcePrice": null,
+    "priceMarkupPercent": null,
+    "priceRounding": null,
+    "vatIncluded": false,
+    "priceVatNote": "",
+    "hidden": true,
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
+    "previousPrice": "Vui lòng gọi",
+    "priceValidUntil": ""
   },
   "DS-7732NXI-K4/VPro": {
-    "price": 20040000,
-    "sourcePrice": 18557000,
+    "price": 15750000,
+    "sourcePrice": 14580000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
+    "previousPrice": 20040000,
+    "priceValidUntil": ""
   },
   "EB8 Pro 4G Kit": {
     "price": 5020000,
@@ -28154,15 +28146,15 @@
     "priceValidUntil": ""
   },
   "STVT-83855": {
-    "price": 2820000,
-    "sourcePrice": 2610000,
+    "price": 3010000,
+    "sourcePrice": 2790000,
     "priceMarkupPercent": 8,
     "priceRounding": 10000,
     "vatIncluded": true,
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
-    "priceUpdatedAt": "2026-12-05T12:51:34+07:00",
-    "previousPrice": 3030000,
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
+    "previousPrice": 2820000,
     "priceValidUntil": ""
   },
   "STVT-946": {
@@ -28258,5 +28250,209 @@
     "priceVatNote": "Đã gồm VAT",
     "hidden": false,
     "priceUpdatedAt": "2026-12-05T12:51:34+07:00"
+  },
+  "AE-DC5313-C6PRO": {
+    "price": 1040000,
+    "sourcePrice": 960000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
+    "previousPrice": 1070000,
+    "priceValidUntil": ""
+  },
+  "HIK-LOCK-19745": {
+    "price": 900000,
+    "sourcePrice": 830000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
+    "previousPrice": 950000,
+    "priceValidUntil": ""
+  },
+  "HIK-LOCK-19754": {
+    "price": "Vui lòng gọi",
+    "sourcePrice": null,
+    "priceMarkupPercent": null,
+    "priceRounding": null,
+    "vatIncluded": false,
+    "priceVatNote": "",
+    "hidden": true,
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
+    "previousPrice": "Vui lòng gọi",
+    "priceValidUntil": ""
+  },
+  "HIK-LOCK-35613": {
+    "price": 660000,
+    "sourcePrice": 615000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
+    "previousPrice": 670000,
+    "priceValidUntil": ""
+  },
+  "MAT-50177": {
+    "price": 9150000,
+    "sourcePrice": 8470000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
+    "previousPrice": 7880000,
+    "priceValidUntil": ""
+  },
+  "STVT-14384": {
+    "price": 3720000,
+    "sourcePrice": 3440000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
+    "previousPrice": 3760000,
+    "priceValidUntil": ""
+  },
+  "STVT-34306": {
+    "price": 4480000,
+    "sourcePrice": 4150000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
+    "previousPrice": 4540000,
+    "priceValidUntil": ""
+  },
+  "STVT-35596": {
+    "price": 1300000,
+    "sourcePrice": 1200000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
+    "previousPrice": 1310000,
+    "priceValidUntil": ""
+  },
+  "STVT-35607": {
+    "price": "Vui lòng gọi",
+    "sourcePrice": null,
+    "priceMarkupPercent": null,
+    "priceRounding": null,
+    "vatIncluded": false,
+    "priceVatNote": "",
+    "hidden": true,
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
+    "previousPrice": "Vui lòng gọi",
+    "priceValidUntil": ""
+  },
+  "STVT-4291": {
+    "price": 3480000,
+    "sourcePrice": 3220000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
+    "previousPrice": 3430000,
+    "priceValidUntil": ""
+  },
+  "STVT-66776": {
+    "price": 3380000,
+    "sourcePrice": 3130000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
+    "previousPrice": 3390000,
+    "priceValidUntil": ""
+  },
+  "STVT-83856": {
+    "price": 3860000,
+    "sourcePrice": 3570000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
+    "previousPrice": 4050000,
+    "priceValidUntil": ""
+  },
+  "STVT-87891": {
+    "price": 6310000,
+    "sourcePrice": 5840000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
+    "previousPrice": 6430000,
+    "priceValidUntil": ""
+  },
+  "STVT-89148": {
+    "price": 1310000,
+    "sourcePrice": 1210000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
+    "previousPrice": 1370000,
+    "priceValidUntil": ""
+  },
+  "STVT-89149": {
+    "price": 1300000,
+    "sourcePrice": 1200000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
+    "previousPrice": 1440000,
+    "priceValidUntil": ""
+  },
+  "STVT-9267": {
+    "price": 5670000,
+    "sourcePrice": 5250000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
+    "previousPrice": 5320000,
+    "priceValidUntil": ""
+  },
+  "hEX S (E60iUGS)": {
+    "price": 2320000,
+    "sourcePrice": 2150000,
+    "priceMarkupPercent": 8,
+    "priceRounding": 10000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "hidden": false,
+    "priceUpdatedAt": "2026-12-09T08:28:59+07:00",
+    "previousPrice": 2550000,
+    "priceValidUntil": ""
   }
 }

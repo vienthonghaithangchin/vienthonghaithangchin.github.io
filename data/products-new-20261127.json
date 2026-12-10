@@ -1,4 +1,210 @@
 {
+  "9602": {
+    "name": "Điện thoại bàn Excelltel 9602",
+    "model": "9602",
+    "code": "PBX-EXC-TEL-0013",
+    "brand": "Excelltel",
+    "category": "Phone",
+    "productType": "Điện thoại bàn",
+    "industry": "Tổng đài",
+    "price": 370000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại điện thoại",
+        "Analog"
+      ],
+      [
+        "Bàn phím",
+        "12 phím số lớn"
+      ],
+      [
+        "Chức năng",
+        "Redial, Flash"
+      ],
+      [
+        "Quay số",
+        "Tone / Pulse"
+      ],
+      [
+        "Điều chỉnh chuông",
+        "Bật / Tắt"
+      ],
+      [
+        "Flashtime",
+        "Có thể điều chỉnh"
+      ],
+      [
+        "Lắp đặt",
+        "Đặt bàn / Treo tường"
+      ]
+    ],
+    "description": [
+      "Loại điện thoại: Analog",
+      "Bàn phím: 12 phím số lớn",
+      "Chức năng: Redial, Flash",
+      "Quay số: Tone / Pulse",
+      "Điều chỉnh chuông: Bật / Tắt"
+    ],
+    "link": "/San-pham/tong-dai/Excelltel/phone/9602/9602.html",
+    "thumbnail": "/img/tong-dai/Excelltel/phone/9602/9602.jpg",
+    "image": "/img/tong-dai/Excelltel/phone/9602/9602.jpg"
+  },
+  "760242562": {
+    "name": "Patch Panel CommScope Cat6 24 port (760242562)",
+    "model": "760242562",
+    "code": "MAT-COM-PNL-0010",
+    "brand": "Commscope",
+    "category": "PatchPanel",
+    "productType": "Patch panel",
+    "industry": "Vật tư - phụ kiện",
+    "price": 3430000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "Đang cập nhật",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại sản phẩm",
+        "Patch Panel RJ45"
+      ],
+      [
+        "Chuẩn Category",
+        "Cat6"
+      ],
+      [
+        "Màu sắc",
+        "Đen"
+      ],
+      [
+        "Loại lõi dây tương thích",
+        "Lõi đặc và lõi mềm"
+      ],
+      [
+        "Kiểu bảng đấu nối",
+        "Dạng phẳng"
+      ],
+      [
+        "Chuẩn tủ rack",
+        "EIA 19 inch"
+      ],
+      [
+        "Chiều cao lắp đặt",
+        "1U"
+      ],
+      [
+        "Kiểu đấu nối",
+        "IDC"
+      ],
+      [
+        "Số lượng cổng",
+        "24 cổng RJ45"
+      ],
+      [
+        "Đầu cắm kiểm tra",
+        "Tương thích đầu cắm theo tiêu chuẩn IEC 60603-7"
+      ],
+      [
+        "Lực giữ đầu cắm tối thiểu",
+        "50 N (11.24 lbf)"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-10°C đến +60°C"
+      ],
+      [
+        "Độ ẩm tương đối",
+        "Lên đến 95%, không ngưng tụ"
+      ],
+      [
+        "Tiêu chuẩn chống cháy",
+        "UL 94 V-0"
+      ],
+      [
+        "Tiêu chuẩn an toàn",
+        "RCM, UL, cUL"
+      ]
+    ],
+    "description": [
+      "Loại sản phẩm: Patch Panel RJ45",
+      "Chuẩn Category: Cat6",
+      "Màu sắc: Đen",
+      "Loại lõi dây tương thích: Lõi đặc và lõi mềm",
+      "Kiểu bảng đấu nối: Dạng phẳng"
+    ],
+    "link": "/San-pham/vat-tu-phu-kien/patchpanel/commscope/760242562/760242562.html",
+    "thumbnail": "/img/vat-tu-phu-kien/patchpanel/commscope/760242562/760242562.jpg",
+    "image": "/img/vat-tu-phu-kien/patchpanel/commscope/760242562/760242562.jpg"
+  },
+  "760259386": {
+    "name": "Thanh quản lý cáp ngang 1U COMMSCOPE 760259386",
+    "model": "760259386",
+    "code": "MAT-COM-ACC-0029",
+    "brand": "Commscope",
+    "category": "Accessory",
+    "productType": "Phụ kiện",
+    "industry": "Vật tư - phụ kiện",
+    "price": 450000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "Đang cập nhật",
+    "hidden": false,
+    "specifications": [
+      [
+        "Dòng sản phẩm",
+        "CableGuide Essential"
+      ],
+      [
+        "Kiểu cấu hình",
+        "Một mặt (Single-sided)"
+      ],
+      [
+        "Hướng lắp đặt",
+        "Ngang (Horizontal)"
+      ],
+      [
+        "Chiều cao",
+        "1U (44.45 mm)"
+      ],
+      [
+        "Chiều rộng",
+        "482.6 mm"
+      ],
+      [
+        "Chiều sâu",
+        "106.426 mm"
+      ],
+      [
+        "Màu sắc",
+        "Đen"
+      ],
+      [
+        "Chất liệu",
+        "Thép (Steel)"
+      ],
+      [
+        "Bề mặt",
+        "Phủ sơn tĩnh điện nhẵn mịn"
+      ],
+      [
+        "Trọng lượng",
+        "0.798 kg"
+      ]
+    ],
+    "description": [
+      "Dòng sản phẩm: CableGuide Essential",
+      "Kiểu cấu hình: Một mặt (Single-sided)",
+      "Hướng lắp đặt: Ngang (Horizontal)",
+      "Chiều cao: 1U (44.45 mm)",
+      "Chiều rộng: 482.6 mm"
+    ],
+    "link": "/San-pham/vat-tu-phu-kien/accessory/commscope/760259386/760259386.html",
+    "thumbnail": "/img/vat-tu-phu-kien/accessory/commscope/760259386/760259386.jpg",
+    "image": "/img/vat-tu-phu-kien/accessory/commscope/760259386/760259386.jpg"
+  },
   "DS-7632NXI-K2(E)": {
     "name": "Đầu ghi hình IP 32 kênh Hikvision DS-7632NXI-K2(E)",
     "model": "DS-7632NXI-K2(E)",
@@ -16129,5 +16335,6356 @@
     "link": "/San-pham/tong-dai/Grandsteam/phone/gac2500/gac2500.html",
     "image": "/img/tong-dai/Grandsteam/phone/gac2500/gac2500.jpg",
     "thumbnail": "/img/tong-dai/Grandsteam/phone/gac2500/gac2500.jpg"
+  },
+  "1427070-6": {
+    "name": "Cáp mạng COMMSCOPE CAT-6 U/UTP (1427070-6)",
+    "model": "1427070-6",
+    "code": "MAT-COM-CAB-0018",
+    "brand": "Commscope",
+    "category": "NetworkCable",
+    "productType": "Cáp mạng",
+    "industry": "Vật tư - phụ kiện",
+    "price": 5510000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "Đang cập nhật",
+    "hidden": false,
+    "specifications": [
+      [
+        "Phân loại cáp",
+        "Category 6"
+      ],
+      [
+        "Tiêu chuẩn truyền dẫn",
+        "ANSI/TIA-568.2-D"
+      ],
+      [
+        "Loại cáp",
+        "U/UTP không chống nhiễu"
+      ],
+      [
+        "Ứng dụng cáp",
+        "Cáp mạng ngang (Horizontal)"
+      ],
+      [
+        "Số lượng lõi dẫn",
+        "8 lõi"
+      ],
+      [
+        "Số cặp dây",
+        "4 cặp"
+      ],
+      [
+        "Loại lõi dẫn",
+        "Lõi đồng đặc (Solid)"
+      ],
+      [
+        "Vật liệu lõi dẫn",
+        "Đồng nguyên chất"
+      ],
+      [
+        "Kích thước lõi dẫn",
+        "24 AWG"
+      ],
+      [
+        "Đường kính lõi dẫn",
+        "0.978 mm"
+      ],
+      [
+        "Vật liệu cách điện",
+        "Polyolefin"
+      ],
+      [
+        "Vật liệu lõi phân cách",
+        "Polyolefin"
+      ],
+      [
+        "Loại lõi phân cách",
+        "Isolator"
+      ],
+      [
+        "Trở kháng đặc tính",
+        "100 Ohm"
+      ],
+      [
+        "Dung sai trở kháng",
+        "±15 Ohm"
+      ],
+      [
+        "Điện áp hoạt động tối đa",
+        "80 V"
+      ],
+      [
+        "Hỗ trợ cấp nguồn",
+        "IEEE 802.3bt Type 4"
+      ],
+      [
+        "Vật liệu vỏ cáp",
+        "LSZH"
+      ],
+      [
+        "Màu sắc vỏ cáp",
+        "Xanh dương"
+      ],
+      [
+        "Đường kính ngoài vỏ cáp",
+        "5.588 mm"
+      ],
+      [
+        "Nhiệt độ lắp đặt",
+        "0°C đến +60°C"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-20°C đến +60°C"
+      ],
+      [
+        "Quy cách đóng gói",
+        "Cuộn trong hộp (Reel in box)"
+      ],
+      [
+        "Chiều dài cuộn",
+        "305 m"
+      ]
+    ],
+    "description": [
+      "Phân loại cáp: Category 6",
+      "Tiêu chuẩn truyền dẫn: ANSI/TIA-568.2-D",
+      "Loại cáp: U/UTP không chống nhiễu",
+      "Ứng dụng cáp: Cáp mạng ngang (Horizontal)",
+      "Số lượng lõi dẫn: 8 lõi"
+    ],
+    "link": "/San-pham/vat-tu-phu-kien/networkcable/commscope/1427070-6/1427070-6.html",
+    "thumbnail": "/img/vat-tu-phu-kien/networkcable/commscope/1427070-6/1427070-6.jpg",
+    "image": "/img/vat-tu-phu-kien/networkcable/commscope/1427070-6/1427070-6.jpg"
+  },
+  "630-1123-2": {
+    "name": "Cáp mạng APTEK CAT6 UTP CCA 23AWG (630-1123-2)",
+    "model": "630-1123-2",
+    "code": "MAT-APT-CAB-0022",
+    "brand": "APTEK",
+    "category": "NetworkCable",
+    "productType": "Cáp mạng",
+    "industry": "Vật tư - phụ kiện",
+    "price": 2460000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "60 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Chuẩn cáp",
+        "CAT.6"
+      ],
+      [
+        "Loại cáp",
+        "UTP Outdoor"
+      ],
+      [
+        "Chất liệu lõi dây",
+        "CCA (nhôm phủ đồng)"
+      ],
+      [
+        "Cấu trúc lõi dây",
+        "4 cặp dây xoắn đôi (8 sợi)"
+      ],
+      [
+        "Kích thước lõi dây",
+        "23AWG"
+      ],
+      [
+        "Đường kính lõi dây",
+        "0,56 mm"
+      ],
+      [
+        "Chất liệu vỏ ngoài",
+        "LDPE"
+      ],
+      [
+        "Chất liệu lớp vỏ bên trong",
+        "PVC"
+      ],
+      [
+        "Màu sắc",
+        "Đen"
+      ],
+      [
+        "Ứng dụng",
+        "Gigabit Ethernet, 10/100BASE-TX"
+      ],
+      [
+        "Hỗ trợ cấp nguồn",
+        "PoE"
+      ],
+      [
+        "Ứng dụng thực tế",
+        "Hệ thống mạng LAN, camera IP Full HD"
+      ],
+      [
+        "Quy cách đóng gói",
+        "305m/cuộn rulo"
+      ]
+    ],
+    "description": [
+      "Chuẩn cáp: CAT.6",
+      "Loại cáp: UTP Outdoor",
+      "Chất liệu lõi dây: CCA (nhôm phủ đồng)",
+      "Cấu trúc lõi dây: 4 cặp dây xoắn đôi (8 sợi)",
+      "Kích thước lõi dây: 23AWG"
+    ],
+    "link": "/San-pham/vat-tu-phu-kien/networkcable/aptek/630-1123-2/630-1123-2.html",
+    "thumbnail": "/img/vat-tu-phu-kien/networkcable/aptek/630-1123-2/630-1123-2.jpg",
+    "image": "/img/vat-tu-phu-kien/networkcable/aptek/630-1123-2/630-1123-2.jpg"
+  },
+  "DS-K7P04A": {
+    "name": "Nút nhấn Exit không chạm HIKVISION DS-K7P04A",
+    "model": "DS-K7P04A",
+    "code": "ACS-HIK-BUT-0012",
+    "brand": "Hikvision",
+    "category": "ExitButton",
+    "productType": "Nút nhấn",
+    "industry": "Kiểm soát cửa",
+    "price": 370000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Chức năng",
+        "Kích hoạt mở cửa"
+      ],
+      [
+        "Loại thao tác",
+        "Không chạm (Touchless)"
+      ],
+      [
+        "Vật liệu panel",
+        "Thép không gỉ (Stainless Steel)"
+      ],
+      [
+        "Đèn chỉ báo",
+        "LED"
+      ],
+      [
+        "Ngõ ra tín hiệu",
+        "Tiếp điểm NO/NC/COM"
+      ],
+      [
+        "Nguồn cấp",
+        "12–24 VDC"
+      ],
+      [
+        "Dòng điện",
+        "1A"
+      ],
+      [
+        "Loại cửa hỗ trợ",
+        "Các loại khung cửa hẹp"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-20°C đến 50°C"
+      ],
+      [
+        "Độ ẩm hoạt động",
+        "0–95%, không ngưng tụ"
+      ],
+      [
+        "Kích thước (D × R × C)",
+        "90 × 35 × 25 mm"
+      ],
+      [
+        "Khối lượng",
+        "0,054 kg"
+      ],
+      [
+        "Kiểm tra độ bền",
+        "Đã vượt qua 1 triệu lần thử nghiệm"
+      ]
+    ],
+    "description": [
+      "Chức năng: Kích hoạt mở cửa",
+      "Loại thao tác: Không chạm (Touchless)",
+      "Vật liệu panel: Thép không gỉ (Stainless Steel)",
+      "Đèn chỉ báo: LED",
+      "Ngõ ra tín hiệu: Tiếp điểm NO/NC/COM"
+    ],
+    "link": "/San-pham/kiem-soat-cua/Hikvision/exitbutton/ds-k7p04a/ds-k7p04a.html",
+    "thumbnail": "/img/kiem-soat-cua/Hikvision/exitbutton/ds-k7p04a/ds-k7p04a.jpg",
+    "image": "/img/kiem-soat-cua/Hikvision/exitbutton/ds-k7p04a/ds-k7p04a.jpg"
+  },
+  "DS-K7P03A": {
+    "name": "Nút nhấn Exit không chạm HIKVISION DS-K7P03A",
+    "model": "DS-K7P03A",
+    "code": "ACS-HIK-BUT-0013",
+    "brand": "Hikvision",
+    "category": "ExitButton",
+    "productType": "Nút nhấn",
+    "industry": "Kiểm soát cửa",
+    "price": 440000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Chức năng",
+        "Kích hoạt mở cửa"
+      ],
+      [
+        "Loại thao tác",
+        "Không chạm (Touchless)"
+      ],
+      [
+        "Vật liệu mặt nút",
+        "Thép không gỉ (Stainless Steel)"
+      ],
+      [
+        "Đèn chỉ báo",
+        "LED"
+      ],
+      [
+        "Ngõ ra tín hiệu",
+        "Tiếp điểm NO/NC/COM"
+      ],
+      [
+        "Nguồn cấp",
+        "12–24 VDC"
+      ],
+      [
+        "Dòng điện",
+        "1 A"
+      ],
+      [
+        "Loại cửa hỗ trợ",
+        "Các loại khung cửa hẹp"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-20°C đến 50°C"
+      ],
+      [
+        "Độ ẩm hoạt động",
+        "0–95%, không ngưng tụ"
+      ],
+      [
+        "Kích thước (D × R × C)",
+        "86 × 86 × 25 mm"
+      ],
+      [
+        "Khối lượng tịnh",
+        "0,108 kg"
+      ]
+    ],
+    "description": [
+      "Chức năng: Kích hoạt mở cửa",
+      "Loại thao tác: Không chạm (Touchless)",
+      "Vật liệu mặt nút: Thép không gỉ (Stainless Steel)",
+      "Đèn chỉ báo: LED",
+      "Ngõ ra tín hiệu: Tiếp điểm NO/NC/COM"
+    ],
+    "link": "/San-pham/kiem-soat-cua/Hikvision/exitbutton/ds-k7p03a/ds-k7p03a.html",
+    "thumbnail": "/img/kiem-soat-cua/Hikvision/exitbutton/ds-k7p03a/ds-k7p03a.jpg",
+    "image": "/img/kiem-soat-cua/Hikvision/exitbutton/ds-k7p03a/ds-k7p03a.jpg"
+  },
+  "InBio460 Pro Plus": {
+    "name": "Bộ điều khiển trung tâm ZKTeco InBio460 Pro Plus",
+    "model": "InBio460 Pro Plus",
+    "code": "ACS-ZKT-CON-0021",
+    "brand": "ZKTeco",
+    "category": "Controller",
+    "productType": "Bộ điều khiển trung tâm",
+    "industry": "Kiểm soát cửa",
+    "price": 9950000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Hệ điều hành",
+        "Linux OS"
+      ],
+      [
+        "Bộ xử lý",
+        "CPU Single Core 1.0GHz"
+      ],
+      [
+        "Bộ nhớ",
+        "RAM 128MB, ROM 256MB"
+      ],
+      [
+        "Phương thức xác thực",
+        "Thẻ / Mật khẩu / Vân tay / Khuôn mặt / Mã QR"
+      ],
+      [
+        "Số điểm kiểm soát cửa",
+        "4 điểm truy cập"
+      ],
+      [
+        "Số lượng đầu đọc hỗ trợ",
+        "8 đầu đọc RS-485 (ZKTeco RS-485 / OSDP), 8 đầu đọc Wiegand 26/34/66-bit"
+      ],
+      [
+        "Khả năng mở rộng I/O",
+        "Hỗ trợ 8 bộ EX0808 qua RS-485"
+      ],
+      [
+        "Dung lượng người dùng",
+        "100.000 người dùng"
+      ],
+      [
+        "Dung lượng thẻ",
+        "100.000 thẻ"
+      ],
+      [
+        "Dung lượng mẫu vân tay",
+        "20.000 mẫu"
+      ],
+      [
+        "Dung lượng mẫu khuôn mặt",
+        "3.000 mẫu"
+      ],
+      [
+        "Dung lượng mã QR",
+        "100.000 mã QR (mã tĩnh / mã động)"
+      ],
+      [
+        "Dung lượng giao dịch",
+        "500.000 bản ghi"
+      ],
+      [
+        "Đầu vào",
+        "4 nút thoát, 4 trạng thái cửa, 4 đầu vào AUX hoặc tối đa 64 đầu vào với 8 bộ EX0808"
+      ],
+      [
+        "Đầu ra",
+        "4 rơ-le Form C điều khiển khóa, 4 rơ-le Form C AUX hoặc tối đa 64 đầu ra với 8 bộ EX0808"
+      ],
+      [
+        "Độ dài thẻ hỗ trợ",
+        "Lên đến 66 bit"
+      ],
+      [
+        "Giao tiếp mạng",
+        "TCP/IP"
+      ],
+      [
+        "Giao tiếp RS-485",
+        "ZKTeco RS-485 / OSDP (tùy chọn)"
+      ],
+      [
+        "Ngõ vào Wiegand",
+        "4 cổng"
+      ],
+      [
+        "USB",
+        "USB Type A (chỉ hỗ trợ USB Drive)"
+      ],
+      [
+        "Phần mềm quản lý",
+        "ZKBio CVSecurity"
+      ],
+      [
+        "Giao diện kiểm soát truy cập",
+        "Wiegand (đầu đọc thẻ), RS-485 (đầu đọc thẻ, vân tay, khuôn mặt, mã QR)"
+      ],
+      [
+        "Nguồn cấp",
+        "9.6V - 14.4V DC"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "0°C - 45°C"
+      ],
+      [
+        "Độ ẩm hoạt động",
+        "20% - 80% RH (không ngưng tụ)"
+      ],
+      [
+        "Kích thước thiết bị",
+        "226 x 106 x 36.07 mm"
+      ],
+      [
+        "Trọng lượng",
+        "0.494 kg"
+      ],
+      [
+        "Phương án lắp đặt",
+        "Gắn DIN Rail / gắn tường / vỏ kim loại tùy chọn"
+      ],
+      [
+        "Vỏ kim loại tùy chọn",
+        "Thép SPCC"
+      ],
+      [
+        "Kích thước vỏ kim loại",
+        "350 x 90 x 300 mm"
+      ],
+      [
+        "Bộ nguồn vỏ kim loại",
+        "Đầu vào 10V~240V AC, đầu ra 12V 4A + 1A DC"
+      ],
+      [
+        "Pin dự phòng",
+        "Khoang lắp pin dự phòng, kích thước khuyến nghị 151 x 94 x 65 mm"
+      ],
+      [
+        "Trọng lượng bộ vỏ",
+        "3.77 kg"
+      ]
+    ],
+    "description": [
+      "Hệ điều hành: Linux OS",
+      "Bộ xử lý: CPU Single Core 1.0GHz",
+      "Bộ nhớ: RAM 128MB, ROM 256MB",
+      "Phương thức xác thực: Thẻ / Mật khẩu / Vân tay / Khuôn mặt / Mã QR",
+      "Số điểm kiểm soát cửa: 4 điểm truy cập"
+    ],
+    "link": "/San-pham/kiem-soat-cua/ZKTECO/controller/inbio460-pro-plus/inbio460-pro-plus.html",
+    "thumbnail": "/img/kiem-soat-cua/ZKTECO/controller/inbio460-pro-plus/inbio460-pro-plus.jpg",
+    "image": "/img/kiem-soat-cua/ZKTECO/controller/inbio460-pro-plus/inbio460-pro-plus.jpg"
+  },
+  "InBio260 Pro Plus": {
+    "name": "Bộ điều khiển trung tâm ZKTeco InBio260 Pro Plus",
+    "model": "InBio260 Pro Plus",
+    "code": "ACS-ZKT-CON-0022",
+    "brand": "ZKTeco",
+    "category": "Controller",
+    "productType": "Bộ điều khiển trung tâm",
+    "industry": "Kiểm soát cửa",
+    "price": 6210000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Hệ điều hành",
+        "Linux OS"
+      ],
+      [
+        "Bộ xử lý",
+        "CPU Single Core 1.0GHz"
+      ],
+      [
+        "Bộ nhớ",
+        "RAM 128MB, ROM 256MB"
+      ],
+      [
+        "Phương thức xác thực",
+        "Thẻ, mật khẩu, vân tay, khuôn mặt, mã QR"
+      ],
+      [
+        "Số điểm truy cập",
+        "2 cửa"
+      ],
+      [
+        "Dung lượng người dùng",
+        "100.000 người dùng"
+      ],
+      [
+        "Dung lượng thẻ",
+        "100.000 thẻ"
+      ],
+      [
+        "Dung lượng mẫu vân tay",
+        "20.000 mẫu"
+      ],
+      [
+        "Dung lượng mẫu khuôn mặt",
+        "3.000 mẫu"
+      ],
+      [
+        "Dung lượng mã QR",
+        "100.000 mã QR (tĩnh/động)"
+      ],
+      [
+        "Dung lượng giao dịch",
+        "500.000 bản ghi"
+      ],
+      [
+        "Đầu đọc RS-485",
+        "4 đầu đọc (ZKTeco RS-485 / OSDP)"
+      ],
+      [
+        "Đầu đọc Wiegand",
+        "4 đầu đọc (26/34/66-bit)"
+      ],
+      [
+        "Bộ mở rộng I/O",
+        "Hỗ trợ 8 bộ EX0808 qua RS-485"
+      ],
+      [
+        "Đầu vào",
+        "2 nút thoát, 2 trạng thái cửa, 2 AUX hoặc tối đa 64 đầu vào với EX0808"
+      ],
+      [
+        "Đầu ra",
+        "2 rơ-le Form C điều khiển khóa, 2 rơ-le Form C AUX hoặc tối đa 64 đầu ra với EX0808"
+      ],
+      [
+        "Độ dài thẻ tối đa",
+        "66 bit"
+      ],
+      [
+        "Giao tiếp mạng",
+        "TCP/IP x1"
+      ],
+      [
+        "Giao tiếp RS-485",
+        "ZKTeco RS-485 / OSDP (tùy chọn) x1"
+      ],
+      [
+        "Đầu vào Wiegand",
+        "2 cổng"
+      ],
+      [
+        "USB",
+        "USB Type A (chỉ dùng USB Drive) x1"
+      ],
+      [
+        "Giao diện kiểm soát truy cập",
+        "Wiegand, RS-485"
+      ],
+      [
+        "Phần mềm quản lý",
+        "ZKBio CVSecurity"
+      ],
+      [
+        "Chức năng tiêu chuẩn",
+        "Web Server, ID người dùng tối đa 14 chữ số, cấp độ truy cập, nhóm truy cập, lịch nghỉ lễ, chống quay vòng thẻ, chống bám đuôi, liên kết sự kiện, liên kết toàn cầu, xác thực đa phương thức"
+      ],
+      [
+        "Nguồn cấp",
+        "9.6V - 14.4V DC"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "0°C - 45°C"
+      ],
+      [
+        "Độ ẩm hoạt động",
+        "20% - 80% RH (không ngưng tụ)"
+      ],
+      [
+        "Kích thước thiết bị",
+        "185.12 x 106 x 36.07 mm (Dài x Rộng x Cao)"
+      ],
+      [
+        "Trọng lượng",
+        "0.422 kg"
+      ],
+      [
+        "Phương thức lắp đặt",
+        "Gắn DIN Rail, gắn tường, vỏ kim loại tùy chọn"
+      ],
+      [
+        "Vỏ bảo vệ tùy chọn",
+        "Thép SPCC, kích thước 350 x 90 x 300 mm"
+      ],
+      [
+        "Bộ nguồn vỏ tùy chọn",
+        "Đầu vào 10V~240V AC, đầu ra 12V 4A + 1A DC"
+      ],
+      [
+        "Pin dự phòng",
+        "Hỗ trợ lắp pin dự phòng, kích thước khuyến nghị 151 x 94 x 65 mm"
+      ],
+      [
+        "Trọng lượng vỏ tùy chọn",
+        "3.57 kg"
+      ]
+    ],
+    "description": [
+      "Hệ điều hành: Linux OS",
+      "Bộ xử lý: CPU Single Core 1.0GHz",
+      "Bộ nhớ: RAM 128MB, ROM 256MB",
+      "Phương thức xác thực: Thẻ, mật khẩu, vân tay, khuôn mặt, mã QR",
+      "Số điểm truy cập: 2 cửa"
+    ],
+    "link": "/San-pham/kiem-soat-cua/ZKTECO/controller/inbio260-pro-plus/inbio260-pro-plus.html",
+    "thumbnail": "/img/kiem-soat-cua/ZKTECO/controller/inbio260-pro-plus/inbio260-pro-plus.jpg",
+    "image": "/img/kiem-soat-cua/ZKTECO/controller/inbio260-pro-plus/inbio260-pro-plus.jpg"
+  },
+  "InBio160 Pro Plus": {
+    "name": "Bộ điều khiển trung tâm ZKTeco InBio160 Pro Plus",
+    "model": "InBio160 Pro Plus",
+    "code": "ACS-ZKT-CON-0023",
+    "brand": "ZKTeco",
+    "category": "Controller",
+    "productType": "Bộ điều khiển trung tâm",
+    "industry": "Kiểm soát cửa",
+    "price": 5270000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Hệ điều hành",
+        "Linux OS"
+      ],
+      [
+        "CPU",
+        "Single Core 1.0GHz"
+      ],
+      [
+        "RAM",
+        "128MB"
+      ],
+      [
+        "ROM",
+        "256MB"
+      ],
+      [
+        "Phương thức xác thực",
+        "Thẻ / Mật khẩu / Vân tay / Khuôn mặt / Mã QR"
+      ],
+      [
+        "Số điểm truy cập",
+        "1 điểm truy cập"
+      ],
+      [
+        "Số lượng đầu đọc RS-485",
+        "2 đầu đọc (ZKTeco RS-485 / OSDP)"
+      ],
+      [
+        "Số lượng đầu đọc Wiegand",
+        "2 đầu đọc (26/34/66 bit)"
+      ],
+      [
+        "Bộ mở rộng I/O",
+        "Hỗ trợ 8 bộ EX0808 qua RS-485"
+      ],
+      [
+        "Dung lượng người dùng",
+        "100.000 người dùng"
+      ],
+      [
+        "Dung lượng thẻ",
+        "100.000 thẻ (1)"
+      ],
+      [
+        "Dung lượng mẫu vân tay",
+        "20.000 mẫu (1)"
+      ],
+      [
+        "Dung lượng mẫu khuôn mặt",
+        "3.000 mẫu (1)"
+      ],
+      [
+        "Dung lượng mã QR",
+        "100.000 mã QR (tĩnh / động)"
+      ],
+      [
+        "Dung lượng giao dịch",
+        "500.000 bản ghi"
+      ],
+      [
+        "Đầu vào",
+        "1 nút thoát, 1 trạng thái cửa, 1 AUX hoặc tối đa 64 đầu vào khi kết nối EX0808"
+      ],
+      [
+        "Đầu ra",
+        "1 rơ-le Form C cho khóa, 1 rơ-le Form C AUX hoặc tối đa 64 đầu ra khi kết nối EX0808"
+      ],
+      [
+        "Độ dài thẻ hỗ trợ",
+        "Lên đến 66 bit"
+      ],
+      [
+        "Giao tiếp mạng",
+        "TCP/IP"
+      ],
+      [
+        "Giao tiếp RS-485",
+        "ZKTeco RS-485 / OSDP (tùy chọn)"
+      ],
+      [
+        "Wiegand",
+        "2 cổng đầu vào Wiegand"
+      ],
+      [
+        "USB",
+        "USB Type A (chỉ sử dụng USB Drive)"
+      ],
+      [
+        "Cổng kết nối thiết bị",
+        "AUX Input, AUX Output, khóa điện, cảm biến cửa, nút thoát, báo động"
+      ],
+      [
+        "Chức năng tiêu chuẩn",
+        "Web Server, ID người dùng tối đa 14 chữ số, cấp độ truy cập, nhóm truy cập, lịch nghỉ lễ, Anti-passback, Anti-tailgating, liên kết và xác thực đa phương thức"
+      ],
+      [
+        "Giao diện kiểm soát truy cập",
+        "Wiegand (đầu đọc thẻ), RS-485 (đầu đọc thẻ/vân tay/khuôn mặt/mã QR)"
+      ],
+      [
+        "Nguồn cấp",
+        "9.6V - 14.4V DC"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "0°C - 45°C"
+      ],
+      [
+        "Độ ẩm hoạt động",
+        "20% - 80% RH (không ngưng tụ)"
+      ],
+      [
+        "Kích thước thiết bị",
+        "185.12 × 106 × 36.07 mm"
+      ],
+      [
+        "Trọng lượng",
+        "0.390 kg"
+      ],
+      [
+        "Phần mềm quản lý",
+        "ZKBio CVSecurity"
+      ],
+      [
+        "Phương thức lắp đặt",
+        "DIN Rail / Gắn tường / Vỏ kim loại tùy chọn"
+      ],
+      [
+        "Vỏ kim loại tùy chọn",
+        "Thép SPCC"
+      ],
+      [
+        "Kích thước vỏ kim loại",
+        "350 × 90 × 300 mm"
+      ],
+      [
+        "Bộ nguồn vỏ tùy chọn",
+        "Đầu vào 100V-240V AC, đầu ra 12V 2A + 1A DC"
+      ],
+      [
+        "Pin dự phòng",
+        "Hỗ trợ không gian lắp pin dự phòng (khuyến nghị 151 × 94 × 65 mm)"
+      ]
+    ],
+    "description": [
+      "Hệ điều hành: Linux OS",
+      "CPU: Single Core 1.0GHz",
+      "RAM: 128MB",
+      "ROM: 256MB",
+      "Phương thức xác thực: Thẻ / Mật khẩu / Vân tay / Khuôn mặt / Mã QR"
+    ],
+    "link": "/San-pham/kiem-soat-cua/ZKTECO/controller/inbio160-pro-plus/inbio160-pro-plus.html",
+    "thumbnail": "/img/kiem-soat-cua/ZKTECO/controller/inbio160-pro-plus/inbio160-pro-plus.jpg",
+    "image": "/img/kiem-soat-cua/ZKTECO/controller/inbio160-pro-plus/inbio160-pro-plus.jpg"
+  },
+  "C3-200 Plus": {
+    "name": "Bộ điều khiển trung tâm ZKTeco C3-200 Plus",
+    "model": "C3-200 Plus",
+    "code": "ACS-ZKT-CON-0024",
+    "brand": "ZKTeco",
+    "category": "Controller",
+    "productType": "Bộ điều khiển trung tâm",
+    "industry": "Kiểm soát cửa",
+    "price": 2890000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "Đang cập nhật",
+    "hidden": false,
+    "specifications": [
+      [
+        "Hệ điều hành",
+        "Linux OS"
+      ],
+      [
+        "CPU",
+        "Single Core 1.0 GHz"
+      ],
+      [
+        "RAM",
+        "128 MB"
+      ],
+      [
+        "ROM",
+        "256 MB"
+      ],
+      [
+        "Phương thức xác thực",
+        "Thẻ RFID, Mật khẩu, Mã QR"
+      ],
+      [
+        "Số cửa quản lý",
+        "2 cửa"
+      ],
+      [
+        "Số đầu đọc RS-485",
+        "4 (ZKTeco RS-485 / OSDP 2.1.7)"
+      ],
+      [
+        "Số đầu đọc Wiegand",
+        "4 (W26/W34/W66)"
+      ],
+      [
+        "Bảng mở rộng I/O",
+        "Tối đa 8 bảng EX0808"
+      ],
+      [
+        "Dung lượng người dùng",
+        "100.000"
+      ],
+      [
+        "Dung lượng thẻ",
+        "100.000"
+      ],
+      [
+        "Dung lượng mã QR",
+        "100.000 (QR tĩnh và QR động)"
+      ],
+      [
+        "Dung lượng giao dịch",
+        "500.000 bản ghi"
+      ],
+      [
+        "Đầu vào",
+        "2 nút thoát, 2 cảm biến cửa, 2 đầu vào AUX (mở rộng tối đa 64 đầu vào)"
+      ],
+      [
+        "Đầu ra",
+        "2 rơ-le khóa Form C, 2 rơ-le AUX Form C (mở rộng tối đa 64 đầu ra)"
+      ],
+      [
+        "Độ dài thẻ hỗ trợ",
+        "Tối đa 66 bit"
+      ],
+      [
+        "Chuẩn mã QR hỗ trợ",
+        "QR Code, PDF417, Data Matrix, MicroPDF417, Aztec"
+      ],
+      [
+        "Mã QR động",
+        "Hỗ trợ trên ứng dụng ZKBio CVAccess"
+      ],
+      [
+        "Giao tiếp mạng",
+        "TCP/IP"
+      ],
+      [
+        "Giao tiếp đầu đọc",
+        "RS-485 (ZKTeco RS-485/OSDP), Wiegand"
+      ],
+      [
+        "Cổng USB",
+        "USB Type-A (hỗ trợ USB Drive)"
+      ],
+      [
+        "Nguồn cấp",
+        "9.6 – 14.4 VDC"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "0°C đến 45°C"
+      ],
+      [
+        "Độ ẩm hoạt động",
+        "20% – 80% RH (không ngưng tụ)"
+      ],
+      [
+        "Kích thước thiết bị",
+        "175 × 99 × 19.3 mm"
+      ],
+      [
+        "Trọng lượng",
+        "0.190 kg"
+      ],
+      [
+        "Phần mềm quản lý",
+        "ZKBio CVAccess"
+      ],
+      [
+        "Phương thức lắp đặt",
+        "Gắn tường (hỗ trợ hộp kim loại tùy chọn)"
+      ],
+      [
+        "Chất liệu hộp kim loại tùy chọn",
+        "Thép SPCC"
+      ],
+      [
+        "Kích thước hộp kim loại",
+        "350 × 90 × 300 mm"
+      ],
+      [
+        "Nguồn hộp kim loại",
+        "110–240 VAC đầu vào, 12 VDC 4A + 1A đầu ra"
+      ],
+      [
+        "Pin dự phòng",
+        "Hỗ trợ lắp pin dự phòng (khuyến nghị kích thước 151 × 94 × 65 mm)"
+      ],
+      [
+        "Trọng lượng hộp kim loại",
+        "3.35 kg"
+      ]
+    ],
+    "description": [
+      "Hệ điều hành: Linux OS",
+      "CPU: Single Core 1.0 GHz",
+      "RAM: 128 MB",
+      "ROM: 256 MB",
+      "Phương thức xác thực: Thẻ RFID, Mật khẩu, Mã QR"
+    ],
+    "link": "/San-pham/kiem-soat-cua/ZKTECO/controller/c3-200-plus/c3-200-plus.html",
+    "thumbnail": "/img/kiem-soat-cua/ZKTECO/controller/c3-200-plus/c3-200-plus.jpg",
+    "image": "/img/kiem-soat-cua/ZKTECO/controller/c3-200-plus/c3-200-plus.jpg"
+  },
+  "C3-100 Plus": {
+    "name": "Bộ điều khiển trung tâm ZKTeco C3-100 Plus",
+    "model": "C3-100 Plus",
+    "code": "ACS-ZKT-CON-0025",
+    "brand": "ZKTeco",
+    "category": "Controller",
+    "productType": "Bộ điều khiển trung tâm",
+    "industry": "Kiểm soát cửa",
+    "price": 2430000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại thiết bị",
+        "Bộ điều khiển kiểm soát ra vào IP"
+      ],
+      [
+        "Số cửa quản lý",
+        "1 cửa"
+      ],
+      [
+        "Hệ điều hành",
+        "Linux OS"
+      ],
+      [
+        "CPU",
+        "Single Core 1.0 GHz"
+      ],
+      [
+        "RAM",
+        "128 MB"
+      ],
+      [
+        "ROM",
+        "256 MB"
+      ],
+      [
+        "Phương thức xác thực",
+        "Thẻ RFID / Mật khẩu / Mã QR"
+      ],
+      [
+        "Dung lượng người dùng",
+        "100.000"
+      ],
+      [
+        "Dung lượng thẻ RFID",
+        "100.000"
+      ],
+      [
+        "Dung lượng mã QR",
+        "100.000 (QR tĩnh và QR động)"
+      ],
+      [
+        "Dung lượng giao dịch",
+        "500.000 bản ghi"
+      ],
+      [
+        "Đầu đọc RS-485",
+        "2 (ZKTeco RS-485 / OSDP 2.1.7)"
+      ],
+      [
+        "Đầu đọc Wiegand",
+        "2 cổng (26/34/66 bit)"
+      ],
+      [
+        "Bảng mở rộng I/O",
+        "Tối đa 8 bảng EX0808"
+      ],
+      [
+        "Đầu vào tiêu chuẩn",
+        "Nút thoát, cảm biến cửa, AUX"
+      ],
+      [
+        "Đầu ra tiêu chuẩn",
+        "Rơ-le khóa, rơ-le AUX"
+      ],
+      [
+        "Đầu vào/ra mở rộng",
+        "64 đầu vào và 64 đầu ra (qua EX0808)"
+      ],
+      [
+        "Chuẩn mã QR hỗ trợ",
+        "QR Code, PDF417, Data Matrix, MicroPDF417, Aztec"
+      ],
+      [
+        "Giao tiếp mạng",
+        "TCP/IP"
+      ],
+      [
+        "Giao tiếp ngoại vi",
+        "RS-485, Wiegand, USB Type-A"
+      ],
+      [
+        "Giao thức bảo mật",
+        "AES 256-bit, AES 128-bit, HTTPS, TLS 1.2"
+      ],
+      [
+        "Độ dài thẻ hỗ trợ",
+        "Tối đa 66 bit"
+      ],
+      [
+        "Phần mềm quản lý",
+        "ZKBio CVAccess"
+      ],
+      [
+        "Nguồn cấp",
+        "9.6 – 14.4V DC"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "0°C đến 45°C"
+      ],
+      [
+        "Độ ẩm hoạt động",
+        "20% – 80% RH (không ngưng tụ)"
+      ],
+      [
+        "Kích thước",
+        "175 × 99 × 19.3 mm"
+      ],
+      [
+        "Trọng lượng",
+        "0.158 kg"
+      ],
+      [
+        "Kiểu lắp đặt",
+        "Gắn tường (hỗ trợ hộp kim loại tùy chọn)"
+      ]
+    ],
+    "description": [
+      "Loại thiết bị: Bộ điều khiển kiểm soát ra vào IP",
+      "Số cửa quản lý: 1 cửa",
+      "Hệ điều hành: Linux OS",
+      "CPU: Single Core 1.0 GHz",
+      "RAM: 128 MB"
+    ],
+    "link": "/San-pham/kiem-soat-cua/ZKTECO/controller/c3-100-plus/c3-100-plus.html",
+    "thumbnail": "/img/kiem-soat-cua/ZKTECO/controller/c3-100-plus/c3-100-plus.jpg",
+    "image": "/img/kiem-soat-cua/ZKTECO/controller/c3-100-plus/c3-100-plus.jpg"
+  },
+  "F35": {
+    "name": "Máy chấm công vân tay và kiểm soát ra vào ZKTeco F35",
+    "model": "F35",
+    "code": "ATT-ZKT-FIN-0045",
+    "brand": "ZKTeco",
+    "category": "Fingerprint",
+    "productType": "Máy chấm công vân tay",
+    "industry": "Máy chấm công",
+    "price": 3870000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại thiết bị",
+        "Máy kiểm soát cửa độc lập tích hợp Video Intercom"
+      ],
+      [
+        "Màn hình",
+        "LCD màu TFT 2.4 inch (720 × 1280)"
+      ],
+      [
+        "Camera",
+        "2 MP"
+      ],
+      [
+        "Cảm biến vân tay",
+        "In-Glass Fingerprint (Z-ID)"
+      ],
+      [
+        "Phương thức xác thực",
+        "Vân tay / Thẻ từ / Mật khẩu"
+      ],
+      [
+        "Dung lượng người dùng",
+        "10.000"
+      ],
+      [
+        "Dung lượng vân tay",
+        "10.000 mẫu"
+      ],
+      [
+        "Dung lượng thẻ",
+        "10.000 thẻ"
+      ],
+      [
+        "Dung lượng giao dịch",
+        "500.000 bản ghi"
+      ],
+      [
+        "Tốc độ nhận dạng",
+        "< 0,3 giây"
+      ],
+      [
+        "Tỷ lệ nhận sai (FAR)",
+        "≤ 0,0001%"
+      ],
+      [
+        "Tỷ lệ từ chối sai (FRR)",
+        "≤ 0,01%"
+      ],
+      [
+        "Độ dài mật khẩu",
+        "6–8 ký tự"
+      ],
+      [
+        "Bộ xử lý",
+        "Dual-Core 1.2 GHz"
+      ],
+      [
+        "RAM",
+        "256 MB"
+      ],
+      [
+        "ROM",
+        "512 MB"
+      ],
+      [
+        "Micro",
+        "Tích hợp"
+      ],
+      [
+        "Loa",
+        "1 W"
+      ],
+      [
+        "Góc nhìn camera",
+        "145° (chéo), 118° (ngang), 62° (dọc)"
+      ],
+      [
+        "Hệ điều hành",
+        "Linux"
+      ],
+      [
+        "Chuẩn thẻ tiêu chuẩn",
+        "ID 125 kHz"
+      ],
+      [
+        "Chuẩn thẻ tùy chọn",
+        "IC 13.56 MHz, DESFire EV1/EV2, DESFire Encrypted, FeliCa, HID Prox, HID iClass, Legic"
+      ],
+      [
+        "Giao tiếp",
+        "TCP/IP, Wi-Fi (tùy chọn), RS485, Wiegand In/Out"
+      ],
+      [
+        "Giao thức hỗ trợ",
+        "SIP Client 2.0, ONVIF"
+      ],
+      [
+        "Nguồn cấp",
+        "DC 12V 3A"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-5°C đến 55°C"
+      ],
+      [
+        "Độ ẩm hoạt động",
+        "10%–90% RH (không ngưng tụ)"
+      ],
+      [
+        "Chuẩn bảo vệ",
+        "IP65 (chống bụi, nước), IK04 (chống va đập)"
+      ],
+      [
+        "Kích thước",
+        "195 × 75 × 25,35 mm"
+      ],
+      [
+        "Khối lượng tịnh",
+        "0,52 kg"
+      ],
+      [
+        "Khối lượng đóng gói",
+        "1,13 kg"
+      ],
+      [
+        "Vật liệu vỏ",
+        "Hợp kim nhôm"
+      ],
+      [
+        "Lắp đặt",
+        "Gắn tường"
+      ]
+    ],
+    "description": [
+      "Loại thiết bị: Máy kiểm soát cửa độc lập tích hợp Video Intercom",
+      "Màn hình: LCD màu TFT 2.4 inch (720 × 1280)",
+      "Camera: 2 MP",
+      "Cảm biến vân tay: In-Glass Fingerprint (Z-ID)",
+      "Phương thức xác thực: Vân tay / Thẻ từ / Mật khẩu"
+    ],
+    "link": "/San-pham/may-cham-cong/zkteco/fingerprint/f35/f35.html",
+    "thumbnail": "/img/may-cham-cong/zkteco/fingerprint/f35/f35.jpg",
+    "image": "/img/may-cham-cong/zkteco/fingerprint/f35/f35.jpg"
+  },
+  "C3-400 Plus": {
+    "name": "Bộ điều khiển trung tâm ZKTeco C3-400 Plus",
+    "model": "C3-400 Plus",
+    "code": "ACS-ZKT-CON-0026",
+    "brand": "ZKTeco",
+    "category": "Controller",
+    "productType": "Bộ điều khiển trung tâm",
+    "industry": "Kiểm soát cửa",
+    "price": 3400000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại thiết bị",
+        "Bộ điều khiển kiểm soát cửa IP"
+      ],
+      [
+        "Số cửa quản lý",
+        "4 cửa"
+      ],
+      [
+        "Hệ điều hành",
+        "Linux OS"
+      ],
+      [
+        "CPU",
+        "Single Core 1.0 GHz"
+      ],
+      [
+        "Bộ nhớ",
+        "RAM 128 MB, ROM 256 MB"
+      ],
+      [
+        "Phương thức xác thực",
+        "Thẻ RFID, Mật khẩu, QR Code"
+      ],
+      [
+        "Dung lượng người dùng",
+        "100.000"
+      ],
+      [
+        "Dung lượng thẻ",
+        "100.000"
+      ],
+      [
+        "Dung lượng mã QR",
+        "100.000"
+      ],
+      [
+        "Lưu trữ giao dịch",
+        "500.000 bản ghi"
+      ],
+      [
+        "Đầu đọc hỗ trợ",
+        "8 RS-485 (ZKTeco RS-485/OSDP), 4 Wiegand 26/34/66 bit"
+      ],
+      [
+        "Kết nối",
+        "TCP/IP, RS-485, Wiegand, USB Type-A"
+      ],
+      [
+        "I/O",
+        "4 khóa điện, 4 cảm biến cửa, 4 nút Exit, 4 AUX In, 4 AUX Out, 4 Alarm"
+      ],
+      [
+        "Mở rộng",
+        "Tối đa 8 bo EX0808 (64 Input/64 Output)"
+      ],
+      [
+        "Điện áp hoạt động",
+        "DC 9.6–14.4 V"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "0°C đến 45°C, 20%–80% RH (không ngưng tụ)"
+      ],
+      [
+        "Kích thước",
+        "215.88 × 99.14 × 19.3 mm"
+      ],
+      [
+        "Khối lượng tịnh",
+        "0.252 kg"
+      ],
+      [
+        "Phần mềm hỗ trợ",
+        "ZKBio CVAccess"
+      ],
+      [
+        "Lắp đặt",
+        "Treo tường (tùy chọn hộp kim loại)"
+      ]
+    ],
+    "description": [
+      "Loại thiết bị: Bộ điều khiển kiểm soát cửa IP",
+      "Số cửa quản lý: 4 cửa",
+      "Hệ điều hành: Linux OS",
+      "CPU: Single Core 1.0 GHz",
+      "Bộ nhớ: RAM 128 MB, ROM 256 MB"
+    ],
+    "link": "/San-pham/kiem-soat-cua/ZKTECO/controller/c3-400-plus/c3-400-plus.html",
+    "thumbnail": "/img/kiem-soat-cua/ZKTECO/controller/c3-400-plus/c3-400-plus.jpg",
+    "image": "/img/kiem-soat-cua/ZKTECO/controller/c3-400-plus/c3-400-plus.jpg"
+  },
+  "AM-280ZL": {
+    "name": "Giá đỡ ZL ZKTeco AM-280ZL",
+    "model": "AM-280ZL",
+    "code": "ACS-ZKT-ACC-0051",
+    "brand": "ZKTeco",
+    "category": "Accessory",
+    "productType": "Phụ kiện kiểm soát cửa",
+    "industry": "Kiểm soát cửa",
+    "price": 490000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại phụ kiện",
+        "Giá đỡ chữ Z+L cho khóa nam châm điện từ"
+      ],
+      [
+        "Loại giá đỡ",
+        "AM-280Z + AM-280L"
+      ],
+      [
+        "Tương thích",
+        "AC05-AM2805H, AC05-AM2802H"
+      ],
+      [
+        "Loại khóa hỗ trợ",
+        "Khóa nam châm điện từ 190kg"
+      ],
+      [
+        "Chất liệu",
+        "Nhôm cứng"
+      ],
+      [
+        "Bề mặt hoàn thiện",
+        "Sơn phủ axit hóa anốt (Anodized)"
+      ],
+      [
+        "Loại cửa phù hợp",
+        "Cửa gỗ, cửa kim loại"
+      ],
+      [
+        "Kiểu cửa",
+        "Cửa mở vào trong (Inward Opening Door)"
+      ],
+      [
+        "Kích thước",
+        "250 × 47 × 28,5 mm"
+      ],
+      [
+        "Trọng lượng",
+        "0,71 kg"
+      ],
+      [
+        "Mục đích sử dụng",
+        "Lắp đặt khóa điện từ trên cửa mở vào trong"
+      ]
+    ],
+    "description": [
+      "Loại phụ kiện: Giá đỡ chữ Z+L cho khóa nam châm điện từ",
+      "Loại giá đỡ: AM-280Z + AM-280L",
+      "Tương thích: AC05-AM2805H, AC05-AM2802H",
+      "Loại khóa hỗ trợ: Khóa nam châm điện từ 190kg",
+      "Chất liệu: Nhôm cứng"
+    ],
+    "link": "/San-pham/kiem-soat-cua/ZKTECO/accessory/am-280zl/am-280zl.html",
+    "thumbnail": "/img/kiem-soat-cua/ZKTECO/accessory/am-280zl/am-280zl.jpg",
+    "image": "/img/kiem-soat-cua/ZKTECO/accessory/am-280zl/am-280zl.jpg"
+  },
+  "AC05-AM2805H": {
+    "name": "Khóa nam châm điện từ ZKTeco AC05-AM2805H",
+    "model": "AC05-AM2805H",
+    "code": "ACS-ZKT-MAG-0021",
+    "brand": "ZKTeco",
+    "category": "Lock",
+    "productType": "Khóa cửa",
+    "industry": "Kiểm soát cửa",
+    "price": 860000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại khóa",
+        "Khóa nam châm điện từ (Electromagnetic Lock)"
+      ],
+      [
+        "Lực giữ",
+        "190kg ± 10kg"
+      ],
+      [
+        "Điện áp hoạt động",
+        "DC 12V ±5%"
+      ],
+      [
+        "Dòng điện hoạt động",
+        "380mA ±5%"
+      ],
+      [
+        "Kích thước thân khóa",
+        "250 × 48 × 27 mm (±2 mm)"
+      ],
+      [
+        "Kích thước tấm hút",
+        "180 × 38 × 12.5 mm (±2 mm)"
+      ],
+      [
+        "Đèn báo trạng thái",
+        "Có (LED)"
+      ],
+      [
+        "Cảm biến trạng thái cửa",
+        "NO / NC / COM"
+      ],
+      [
+        "Dây kết nối",
+        "5 dây: Nguồn (+/-), Door Sensor (NO/NC/COM)"
+      ],
+      [
+        "Xử lý bề mặt",
+        "Mạ kẽm xanh (Blue Zinc Plating)"
+      ],
+      [
+        "Nhiệt độ bề mặt",
+        "≤ +25°C"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-10°C đến +50°C"
+      ],
+      [
+        "Trọng lượng tịnh",
+        "1.64kg"
+      ]
+    ],
+    "description": [
+      "Loại khóa: Khóa nam châm điện từ (Electromagnetic Lock)",
+      "Lực giữ: 190kg ± 10kg",
+      "Điện áp hoạt động: DC 12V ±5%",
+      "Dòng điện hoạt động: 380mA ±5%",
+      "Kích thước thân khóa: 250 × 48 × 27 mm (±2 mm)"
+    ],
+    "link": "/San-pham/kiem-soat-cua/ZKTECO/lock/ac05-am2805h/ac05-am2805h.html",
+    "thumbnail": "/img/kiem-soat-cua/ZKTECO/lock/ac05-am2805h/ac05-am2805h.jpg",
+    "image": "/img/kiem-soat-cua/ZKTECO/lock/ac05-am2805h/ac05-am2805h.jpg"
+  },
+  "KR904": {
+    "name": "Đầu đọc thẻ RFID ZKTeco KR904",
+    "model": "KR904",
+    "code": "ACS-ZKT-REA-0066",
+    "brand": "ZKTeco",
+    "category": "Reader",
+    "productType": "Đầu đọc",
+    "industry": "Kiểm soát cửa",
+    "price": 810000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại thiết bị",
+        "Đầu đọc thẻ RFID có bàn phím"
+      ],
+      [
+        "Phương thức xác thực",
+        "Thẻ / Thẻ + Mật khẩu"
+      ],
+      [
+        "Bàn phím",
+        "12 phím"
+      ],
+      [
+        "Loại thẻ hỗ trợ",
+        "ID 125kHz, IC 13.56MHz"
+      ],
+      [
+        "Hỗ trợ thẻ bảo mật",
+        "DESFire EV1/EV2/EV3, NTAG"
+      ],
+      [
+        "Khoảng cách đọc",
+        "≤ 4 cm"
+      ],
+      [
+        "Tốc độ xác thực",
+        "< 0,3 giây"
+      ],
+      [
+        "Giao tiếp",
+        "Wiegand 34/66, RS485 (ZK-RS485)"
+      ],
+      [
+        "Cảnh báo chống tháo",
+        "Có (Tamper Switch)"
+      ],
+      [
+        "Chỉ báo",
+        "LED đa màu, Buzzer"
+      ],
+      [
+        "Nguồn cấp",
+        "DC 9 ~ 12V"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-20°C đến 60°C"
+      ],
+      [
+        "Độ ẩm hoạt động",
+        "10% ~ 90% RH (không ngưng tụ)"
+      ],
+      [
+        "Chuẩn bảo vệ",
+        "IP65"
+      ],
+      [
+        "Chất liệu vỏ",
+        "Nhựa ABS"
+      ],
+      [
+        "Kích thước",
+        "86 × 86 × 16.15 mm"
+      ],
+      [
+        "Khối lượng tịnh",
+        "0.14 kg"
+      ],
+      [
+        "Kiểu lắp đặt",
+        "Hộp âm tường chuẩn châu Á hoặc gắn nổi"
+      ]
+    ],
+    "description": [
+      "Loại thiết bị: Đầu đọc thẻ RFID có bàn phím",
+      "Phương thức xác thực: Thẻ / Thẻ + Mật khẩu",
+      "Bàn phím: 12 phím",
+      "Loại thẻ hỗ trợ: ID 125kHz, IC 13.56MHz",
+      "Hỗ trợ thẻ bảo mật: DESFire EV1/EV2/EV3, NTAG"
+    ],
+    "link": "/San-pham/kiem-soat-cua/ZKTECO/reader/kr904/kr904.html",
+    "thumbnail": "/img/kiem-soat-cua/ZKTECO/reader/kr904/kr904.jpg",
+    "image": "/img/kiem-soat-cua/ZKTECO/reader/kr904/kr904.jpg"
+  },
+  "EM900A-G": {
+    "name": "Nút nhấn khẩn cấp ZKTeco EM900A-G",
+    "model": "EM900A-G",
+    "code": "ACS-ZKT-BUT-0023",
+    "brand": "ZKTeco",
+    "category": "ExitButton",
+    "productType": "Nút nhấn",
+    "industry": "Kiểm soát cửa",
+    "price": 260000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Ứng dụng",
+        "Cửa thoát hiểm, cửa khẩn cấp"
+      ],
+      [
+        "Kích thước",
+        "86 × 86 × 52 mm (±1 mm)"
+      ],
+      [
+        "Điện áp / Dòng điện",
+        "AC 125–250V, 3A"
+      ],
+      [
+        "Vật liệu",
+        "Chống cháy (Fireproof Material)"
+      ],
+      [
+        "Ngõ ra",
+        "NO / NC / COM"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-10°C ~ 55°C"
+      ],
+      [
+        "Độ ẩm hoạt động",
+        "0% ~ 95% RH"
+      ],
+      [
+        "Cơ chế kích hoạt",
+        "Bẻ kính để kích hoạt"
+      ],
+      [
+        "Kiểu lắp đặt",
+        "Gắn tường tiêu chuẩn"
+      ],
+      [
+        "Tương thích",
+        "Hệ thống kiểm soát ra vào"
+      ],
+      [
+        "Môi trường sử dụng",
+        "Trong nhà"
+      ]
+    ],
+    "description": [
+      "Ứng dụng: Cửa thoát hiểm, cửa khẩn cấp",
+      "Kích thước: 86 × 86 × 52 mm (±1 mm)",
+      "Điện áp / Dòng điện: AC 125–250V, 3A",
+      "Vật liệu: Chống cháy (Fireproof Material)",
+      "Ngõ ra: NO / NC / COM"
+    ],
+    "link": "/San-pham/kiem-soat-cua/ZKTECO/exitbutton/em900a-g/em900a-g.html",
+    "thumbnail": "/img/kiem-soat-cua/ZKTECO/exitbutton/em900a-g/em900a-g.jpg",
+    "image": "/img/kiem-soat-cua/ZKTECO/exitbutton/em900a-g/em900a-g.jpg"
+  },
+  "SRT1500XLI": {
+    "name": "Bộ lưu điện UPS APC SRT1500XLI",
+    "model": "SRT1500XLI",
+    "code": "OTH-APC-UPS-0121",
+    "brand": "APC",
+    "category": "UPS",
+    "productType": "Bộ lưu điện UPS",
+    "industry": "Thiết bị khác",
+    "price": 27990000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "36 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Công nghệ UPS",
+        "Online Double Conversion"
+      ],
+      [
+        "Công suất",
+        "1500VA/1500W"
+      ],
+      [
+        "Hệ số công suất",
+        "1.0"
+      ],
+      [
+        "Điện áp vào",
+        "230VAC"
+      ],
+      [
+        "Dải điện áp đầu vào",
+        "100V ~ 275V"
+      ],
+      [
+        "Tần số đầu vào",
+        "40 ~ 70Hz tự động nhận dạng"
+      ],
+      [
+        "Điện áp đầu ra",
+        "220V / 230V / 240V"
+      ],
+      [
+        "Tần số đầu ra",
+        "50/60Hz đồng bộ nguồn"
+      ],
+      [
+        "Dạng sóng đầu ra",
+        "Sóng sin chuẩn"
+      ],
+      [
+        "Số ổ cắm đầu ra",
+        "6 x IEC C13"
+      ],
+      [
+        "Kết nối đầu vào",
+        "IEC C14"
+      ],
+      [
+        "Cổng giao tiếp",
+        "USB, Serial RJ45, SmartSlot"
+      ],
+      [
+        "Chế độ Bypass",
+        "Tích hợp sẵn"
+      ],
+      [
+        "Công nghệ pin",
+        "Ắc quy kín khí VRLA"
+      ],
+      [
+        "Thời gian sạc điển hình",
+        "Khoảng 3 giờ"
+      ],
+      [
+        "Pin thay nóng",
+        "Có"
+      ],
+      [
+        "Khả năng mở rộng pin",
+        "Có"
+      ],
+      [
+        "Hiệu suất Eco Mode",
+        "Lên đến 94%"
+      ],
+      [
+        "Kích thước (C x R x S)",
+        "432 x 85 x 505 mm"
+      ],
+      [
+        "Trọng lượng",
+        "Khoảng 20.5 kg"
+      ],
+      [
+        "Dạng lắp đặt",
+        "Tower / Rack chuyển đổi tùy chọn"
+      ]
+    ],
+    "description": [
+      "Công nghệ UPS: Online Double Conversion",
+      "Công suất: 1500VA/1500W",
+      "Hệ số công suất: 1.0",
+      "Điện áp vào: 230VAC",
+      "Dải điện áp đầu vào: 100V ~ 275V"
+    ],
+    "link": "/San-pham/thiet-bi-khac/ups/APC/srt1500xli/srt1500xli.html",
+    "thumbnail": "/img/thiet-bi-khac/ups/APC/srt1500xli/srt1500xli.jpg",
+    "image": "/img/thiet-bi-khac/ups/APC/srt1500xli/srt1500xli.jpg"
+  },
+  "SCL500RMI1UC": {
+    "name": "Bộ lưu điện UPS APC SCL500RMI1UC",
+    "model": "SCL500RMI1UC",
+    "code": "OTH-APC-UPS-0122",
+    "brand": "APC",
+    "category": "UPS",
+    "productType": "Bộ lưu điện UPS",
+    "industry": "Thiết bị khác",
+    "price": 12440000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "36 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Công nghệ UPS",
+        "Line-Interactive"
+      ],
+      [
+        "Công suất biểu kiến",
+        "500VA"
+      ],
+      [
+        "Công suất thực",
+        "400W"
+      ],
+      [
+        "Dạng sóng đầu ra",
+        "Pure Sine Wave"
+      ],
+      [
+        "Điện áp hoạt động",
+        "230V"
+      ],
+      [
+        "Loại pin",
+        "Lithium-ion"
+      ],
+      [
+        "Kiểu lắp đặt",
+        "Rackmount 1U"
+      ],
+      [
+        "Độ sâu thiết bị",
+        "232 mm"
+      ],
+      [
+        "Chiều rộng",
+        "432 mm"
+      ],
+      [
+        "Chiều cao",
+        "44 mm"
+      ],
+      [
+        "Trọng lượng",
+        "4.06 kg"
+      ],
+      [
+        "Ngõ ra",
+        "4 x IEC C13"
+      ],
+      [
+        "Cổng quản lý",
+        "SmartConnect Ethernet"
+      ],
+      [
+        "Năng lượng chống sét",
+        "510 Joules"
+      ]
+    ],
+    "description": [
+      "Công nghệ UPS: Line-Interactive",
+      "Công suất biểu kiến: 500VA",
+      "Công suất thực: 400W",
+      "Dạng sóng đầu ra: Pure Sine Wave",
+      "Điện áp hoạt động: 230V"
+    ],
+    "link": "/San-pham/thiet-bi-khac/ups/APC/scl500rmi1uc/scl500rmi1uc.html",
+    "thumbnail": "/img/thiet-bi-khac/ups/APC/scl500rmi1uc/scl500rmi1uc.jpg",
+    "image": "/img/thiet-bi-khac/ups/APC/scl500rmi1uc/scl500rmi1uc.jpg"
+  },
+  "BGM2200B-MSX": {
+    "name": "Bộ lưu điện UPS APC BGM2200B-MSX",
+    "model": "BGM2200B-MSX",
+    "code": "OTH-APC-UPS-0123",
+    "brand": "APC",
+    "category": "UPS",
+    "productType": "Bộ lưu điện UPS",
+    "industry": "Thiết bị khác",
+    "price": 10310000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "36 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Công nghệ UPS",
+        "Line Interactive"
+      ],
+      [
+        "Công suất",
+        "2200VA / 1320W"
+      ],
+      [
+        "Dạng sóng đầu ra",
+        "Pure Sine Wave"
+      ],
+      [
+        "Điện áp danh định",
+        "230VAC"
+      ],
+      [
+        "Công nghệ ổn áp",
+        "AVR"
+      ],
+      [
+        "Số lượng ổ cắm",
+        "6 ổ cắm"
+      ],
+      [
+        "Loại ổ cắm",
+        "3 Universal + 3 IEC C13"
+      ],
+      [
+        "Ổ cắm lưu điện",
+        "4 ổ Battery Backup + Surge"
+      ],
+      [
+        "Ổ cắm chống sét",
+        "2 ổ Surge Only"
+      ],
+      [
+        "Cổng sạc USB",
+        "3 cổng (USB-A và USB-C)"
+      ],
+      [
+        "Chống sét lan truyền",
+        "1080 Joules"
+      ],
+      [
+        "Loại pin",
+        "VRLA kín khí"
+      ],
+      [
+        "Thời gian sạc đầy",
+        "Khoảng 16 giờ"
+      ],
+      [
+        "Dòng điện đầu vào tối đa",
+        "12A"
+      ],
+      [
+        "Kích thước (CxRxS)",
+        "292 x 104 x 409 mm"
+      ],
+      [
+        "Trọng lượng",
+        "12.24 kg"
+      ],
+      [
+        "Màu sắc",
+        "Midnight Black"
+      ],
+      [
+        "Đèn LED",
+        "13 vùng RGB tùy chỉnh"
+      ],
+      [
+        "Kiểu lắp đặt",
+        "Tower đứng"
+      ],
+      [
+        "Ứng dụng",
+        "Gaming PC, Workstation, NAS, Streaming"
+      ]
+    ],
+    "description": [
+      "Công nghệ UPS: Line Interactive",
+      "Công suất: 2200VA / 1320W",
+      "Dạng sóng đầu ra: Pure Sine Wave",
+      "Điện áp danh định: 230VAC",
+      "Công nghệ ổn áp: AVR"
+    ],
+    "link": "/San-pham/thiet-bi-khac/ups/APC/bgm2200b-msx/bgm2200b-msx.html",
+    "thumbnail": "/img/thiet-bi-khac/ups/APC/bgm2200b-msx/bgm2200b-msx.jpg",
+    "image": "/img/thiet-bi-khac/ups/APC/bgm2200b-msx/bgm2200b-msx.jpg"
+  },
+  "BVG700I-MSN": {
+    "name": "Bộ lưu điện UPS APC BVG700I-MSN",
+    "model": "BVG700I-MSN",
+    "code": "OTH-APC-UPS-0124",
+    "brand": "APC",
+    "category": "UPS",
+    "productType": "Bộ lưu điện UPS",
+    "industry": "Thiết bị khác",
+    "price": 1370000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "36 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Công nghệ UPS",
+        "Line-Interactive"
+      ],
+      [
+        "Công suất",
+        "700VA / 360W"
+      ],
+      [
+        "Dạng sóng đầu ra",
+        "Sóng sin mô phỏng (Stepped Sine Wave)"
+      ],
+      [
+        "Điện áp đầu vào",
+        "220 - 240VAC"
+      ],
+      [
+        "Điện áp đầu ra khi dùng pin",
+        "230VAC"
+      ],
+      [
+        "Tần số đầu ra",
+        "50/60Hz ±1Hz"
+      ],
+      [
+        "Công nghệ ổn áp",
+        "AVR tự động"
+      ],
+      [
+        "Loại ắc quy",
+        "Ắc quy kín khí miễn bảo dưỡng"
+      ],
+      [
+        "Điện áp & dung lượng pin",
+        "12V - 9Ah"
+      ],
+      [
+        "Thời gian sạc",
+        "6 - 8 giờ đạt 90% dung lượng"
+      ],
+      [
+        "Thời gian lưu điện 75W",
+        "Khoảng 23 phút"
+      ],
+      [
+        "Cổng ngõ ra",
+        "2 ổ Schuko / 2 ổ Universal"
+      ],
+      [
+        "Chỉ thị trạng thái",
+        "LED mặt trước"
+      ],
+      [
+        "Cảnh báo",
+        "Còi báo trạng thái UPS"
+      ],
+      [
+        "Năng lượng chống sét",
+        "156 Joules"
+      ],
+      [
+        "Kích thước (DxRxC)",
+        "300 x 101 x 142 mm"
+      ],
+      [
+        "Trọng lượng",
+        "4.2 kg"
+      ],
+      [
+        "Chiều dài dây nguồn",
+        "1.1 m"
+      ],
+      [
+        "Độ ồn",
+        "< 40 dBA"
+      ]
+    ],
+    "description": [
+      "Công nghệ UPS: Line-Interactive",
+      "Công suất: 700VA / 360W",
+      "Dạng sóng đầu ra: Sóng sin mô phỏng (Stepped Sine Wave)",
+      "Điện áp đầu vào: 220 - 240VAC",
+      "Điện áp đầu ra khi dùng pin: 230VAC"
+    ],
+    "link": "/San-pham/thiet-bi-khac/ups/APC/bvg700i-msn/bvg700i-msn.html",
+    "thumbnail": "/img/thiet-bi-khac/ups/APC/bvg700i-msn/bvg700i-msn.jpg",
+    "image": "/img/thiet-bi-khac/ups/APC/bvg700i-msn/bvg700i-msn.jpg"
+  },
+  "SH-K1T9342MWX": {
+    "name": "Máy chấm công khuôn mặt HIKVISION SH-K1T9342MWX",
+    "model": "SH-K1T9342MWX",
+    "code": "ATT-HIK-FAC-0037",
+    "brand": "Hikvision",
+    "category": "Face",
+    "productType": "Máy chấm công khuôn mặt",
+    "industry": "Máy chấm công",
+    "price": 4000000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Màn hình",
+        "LCD cảm ứng 4.3 inch"
+      ],
+      [
+        "Phương thức xác thực",
+        "Khuôn mặt AI / Thẻ Mifare"
+      ],
+      [
+        "Dung lượng khuôn mặt",
+        "1.500 khuôn mặt"
+      ],
+      [
+        "Dung lượng thẻ",
+        "3.000 thẻ Mifare 1"
+      ],
+      [
+        "Bộ nhớ sự kiện",
+        "150.000 bản ghi"
+      ],
+      [
+        "Camera",
+        "Camera kép 2 MP góc rộng"
+      ],
+      [
+        "Công nghệ hình ảnh",
+        "Hỗ trợ WDR chống ngược sáng"
+      ],
+      [
+        "Thời gian nhận diện",
+        "< 0.2 giây"
+      ],
+      [
+        "Khoảng cách nhận diện",
+        "0.3 m – 1.5 m"
+      ],
+      [
+        "Kết nối mạng",
+        "TCP/IP, Wi-Fi"
+      ],
+      [
+        "Giao tiếp",
+        "RS-485, Wiegand"
+      ],
+      [
+        "Tính năng mở rộng",
+        "Khóa điện, cảm biến cửa, nút exit"
+      ],
+      [
+        "Giao thức hỗ trợ",
+        "ISUP5.0, ISAPI"
+      ],
+      [
+        "Âm thanh",
+        "Đàm thoại hai chiều"
+      ],
+      [
+        "Công nghệ AI",
+        "Deep Learning chống giả mạo"
+      ],
+      [
+        "Ứng dụng",
+        "Chấm công & kiểm soát ra vào"
+      ]
+    ],
+    "description": [
+      "Màn hình: LCD cảm ứng 4.3 inch",
+      "Phương thức xác thực: Khuôn mặt AI / Thẻ Mifare",
+      "Dung lượng khuôn mặt: 1.500 khuôn mặt",
+      "Dung lượng thẻ: 3.000 thẻ Mifare 1",
+      "Bộ nhớ sự kiện: 150.000 bản ghi"
+    ],
+    "link": "/San-pham/may-cham-cong/hikvision/face/sh-k1t9342mwx/sh-k1t9342mwx.html",
+    "thumbnail": "/img/may-cham-cong/hikvision/face/sh-k1t9342mwx/sh-k1t9342mwx.jpg",
+    "image": "/img/may-cham-cong/hikvision/face/sh-k1t9342mwx/sh-k1t9342mwx.jpg"
+  },
+  "BVG1200I-MSN": {
+    "name": "Bộ lưu điện UPS APC BVG1200I-MSN",
+    "model": "BVG1200I-MSN",
+    "code": "OTH-APC-UPS-0125",
+    "brand": "APC",
+    "category": "UPS",
+    "productType": "Bộ lưu điện UPS",
+    "industry": "Thiết bị khác",
+    "price": 3070000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "36 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Dòng sản phẩm",
+        "APC Easy UPS"
+      ],
+      [
+        "Công nghệ UPS",
+        "Line Interactive"
+      ],
+      [
+        "Công suất",
+        "1200VA / 650W"
+      ],
+      [
+        "Điện áp đầu vào",
+        "220 – 240V AC"
+      ],
+      [
+        "Điện áp đầu ra",
+        "230V AC"
+      ],
+      [
+        "Tần số hoạt động",
+        "50/60Hz ±5%"
+      ],
+      [
+        "Số lượng ổ cắm",
+        "4 ổ Universal"
+      ],
+      [
+        "Công nghệ ổn áp",
+        "AVR"
+      ],
+      [
+        "Dạng sóng",
+        "Mô phỏng sóng sine"
+      ],
+      [
+        "Thời gian chuyển mạch",
+        "6ms điển hình, tối đa 10ms"
+      ],
+      [
+        "Loại pin",
+        "Ắc quy kín khí VRLA"
+      ],
+      [
+        "Thời gian lưu điện",
+        "~4 phút tải 50%"
+      ],
+      [
+        "Độ ồn",
+        "< 40dBA"
+      ],
+      [
+        "Kích thước",
+        "182 x 130 x 320 mm"
+      ],
+      [
+        "Trọng lượng",
+        "7.2kg"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "0°C đến 40°C"
+      ],
+      [
+        "Chuẩn bảo vệ",
+        "IP20"
+      ]
+    ],
+    "description": [
+      "Dòng sản phẩm: APC Easy UPS",
+      "Công nghệ UPS: Line Interactive",
+      "Công suất: 1200VA / 650W",
+      "Điện áp đầu vào: 220 – 240V AC",
+      "Điện áp đầu ra: 230V AC"
+    ],
+    "link": "/San-pham/thiet-bi-khac/ups/APC/bvg1200i-msn/bvg1200i-msn.html",
+    "thumbnail": "/img/thiet-bi-khac/ups/APC/bvg1200i-msn/bvg1200i-msn.jpg",
+    "image": "/img/thiet-bi-khac/ups/APC/bvg1200i-msn/bvg1200i-msn.jpg"
+  },
+  "FA-210 WiFi (xanh)": {
+    "name": "Máy chấm công khuôn mặt Ronald Jack FA-210 WiFi (xanh)",
+    "model": "FA-210 WiFi (xanh)",
+    "code": "ATT-RON-HYB-0015",
+    "brand": "Ronald Jack",
+    "category": "Hybrid",
+    "productType": "Máy chấm công vân tay và khuôn mặt",
+    "industry": "Máy chấm công",
+    "price": 4270000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Phương thức xác thực",
+        "Khuôn mặt / Vân tay / Thẻ từ"
+      ],
+      [
+        "Dung lượng khuôn mặt",
+        "1.500 khuôn mặt"
+      ],
+      [
+        "Dung lượng vân tay",
+        "2.000 vân tay"
+      ],
+      [
+        "Dung lượng thẻ",
+        "2.000 thẻ"
+      ],
+      [
+        "Bộ nhớ giao dịch",
+        "100.000 lần chấm công"
+      ],
+      [
+        "Thời gian nhận diện",
+        "< 1 giây"
+      ],
+      [
+        "Camera",
+        "Hồng ngoại, độ phân giải cao"
+      ],
+      [
+        "Màn hình",
+        "Cảm ứng màu 2.8 inch"
+      ],
+      [
+        "Kết nối",
+        "TCP/IP, USB, WiFi"
+      ],
+      [
+        "Quản lý dữ liệu",
+        "ADMS (lấy dữ liệu từ xa)"
+      ],
+      [
+        "Tính năng mở rộng",
+        "Kiểm soát cửa ra vào"
+      ],
+      [
+        "Ngôn ngữ",
+        "Tiếng Anh, Tiếng Việt, đa ngôn ngữ"
+      ],
+      [
+        "Nguồn điện",
+        "12V – 1.5A"
+      ],
+      [
+        "Kích thước",
+        "167 x 148 x 32 mm"
+      ],
+      [
+        "Phụ kiện",
+        "Adapter (dây dài ~1m)"
+      ]
+    ],
+    "description": [
+      "Phương thức xác thực: Khuôn mặt / Vân tay / Thẻ từ",
+      "Dung lượng khuôn mặt: 1.500 khuôn mặt",
+      "Dung lượng vân tay: 2.000 vân tay",
+      "Dung lượng thẻ: 2.000 thẻ",
+      "Bộ nhớ giao dịch: 100.000 lần chấm công"
+    ],
+    "link": "/San-pham/may-cham-cong/Ronald-Jack/hybrid/fa-210-wifi-xanh/fa-210-wifi-xanh.html",
+    "thumbnail": "/img/may-cham-cong/Ronald-Jack/hybrid/fa-210-wifi-xanh/fa-210-wifi-xanh.jpg",
+    "image": "/img/may-cham-cong/Ronald-Jack/hybrid/fa-210-wifi-xanh/fa-210-wifi-xanh.jpg"
+  },
+  "FA210 Plus": {
+    "name": "Máy chấm công khuôn mặt Ronald Jack FA210 Plus",
+    "model": "FA210 Plus",
+    "code": "ATT-RON-HYB-0016",
+    "brand": "Ronald Jack",
+    "category": "Hybrid",
+    "productType": "Máy chấm công vân tay và khuôn mặt",
+    "industry": "Máy chấm công",
+    "price": 4590000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Phương thức chấm công",
+        "Khuôn mặt, vân tay, thẻ cảm ứng"
+      ],
+      [
+        "Dung lượng khuôn mặt",
+        "1.500 khuôn mặt"
+      ],
+      [
+        "Dung lượng vân tay",
+        "2.000 vân tay"
+      ],
+      [
+        "Dung lượng thẻ",
+        "2.000 thẻ cảm ứng"
+      ],
+      [
+        "Dung lượng bộ nhớ",
+        "100.000 lượt IN/OUT"
+      ],
+      [
+        "Cảm biến vân tay",
+        "Cảm biến quang học ánh sáng xanh"
+      ],
+      [
+        "Màn hình",
+        "Màn hình màu cảm ứng 3 inch"
+      ],
+      [
+        "Kết nối",
+        "RS-232/485, TCP/IP, USB"
+      ],
+      [
+        "Tính năng bổ sung",
+        "Kiểm soát cửa, âm thanh chấm công"
+      ],
+      [
+        "Ngôn ngữ hiển thị",
+        "Tiếng Việt, Tiếng Anh"
+      ],
+      [
+        "Kích thước",
+        "167 x 148 x 34 mm"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "0°C đến 45°C"
+      ],
+      [
+        "Phần mềm đi kèm",
+        "WISE EYE MIX3"
+      ]
+    ],
+    "description": [
+      "Phương thức chấm công: Khuôn mặt, vân tay, thẻ cảm ứng",
+      "Dung lượng khuôn mặt: 1.500 khuôn mặt",
+      "Dung lượng vân tay: 2.000 vân tay",
+      "Dung lượng thẻ: 2.000 thẻ cảm ứng",
+      "Dung lượng bộ nhớ: 100.000 lượt IN/OUT"
+    ],
+    "link": "/San-pham/may-cham-cong/Ronald-Jack/hybrid/fa210-plus/fa210-plus.html",
+    "thumbnail": "/img/may-cham-cong/Ronald-Jack/hybrid/fa210-plus/fa210-plus.jpg",
+    "image": "/img/may-cham-cong/Ronald-Jack/hybrid/fa210-plus/fa210-plus.jpg"
+  },
+  "IPG-232": {
+    "name": "32 cổng FXO Gateway VoIP Excelltel IPG-232",
+    "model": "IPG-232",
+    "code": "PBX-EXC-GTW-0001",
+    "brand": "Excelltel",
+    "category": "ATA",
+    "productType": "Gateway thoại VoIP",
+    "industry": "Tổng đài",
+    "price": 13080000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại thiết bị",
+        "Gateway VoIP FXO"
+      ],
+      [
+        "Số cổng analog",
+        "32 cổng FXO"
+      ],
+      [
+        "Chuẩn cổng thoại",
+        "RJ45"
+      ],
+      [
+        "Số cuộc gọi đồng thời",
+        "32 cuộc gọi"
+      ],
+      [
+        "Cổng mạng",
+        "2 x RJ45 WAN0/WAN1 10/100 Mbps"
+      ],
+      [
+        "Cổng mở rộng",
+        "W2/SFP0 – W3/SFP1"
+      ],
+      [
+        "Nguồn cấp",
+        "AC 220V hoặc DC -48V"
+      ],
+      [
+        "Chuẩn giao thức",
+        "SIP V2.0, RFC3261, RTP, RTCP"
+      ],
+      [
+        "Codec thoại",
+        "G.711a/u, G.723.1, G.729A/B, G.726"
+      ],
+      [
+        "Hỗ trợ fax",
+        "T.30, Pass-through"
+      ],
+      [
+        "DTMF",
+        "RFC2833 / Signal / Inband"
+      ],
+      [
+        "Chống vọng âm",
+        "G.168, tối đa 128 ms"
+      ],
+      [
+        "Hỗ trợ VLAN",
+        "802.1P / 802.1Q"
+      ],
+      [
+        "Giao thức IP",
+        "IPv4 / IPv6"
+      ],
+      [
+        "Quản lý thiết bị",
+        "Web, SNMP, TR069"
+      ],
+      [
+        "Tính năng mạng",
+        "SIP TLS, NAT, DNS, Primary/Backup SIP"
+      ],
+      [
+        "Giao thức VoIP",
+        "RFC3261, RFC3262, RFC3263, RFC3264, RFC3265"
+      ]
+    ],
+    "description": [
+      "Loại thiết bị: Gateway VoIP FXO",
+      "Số cổng analog: 32 cổng FXO",
+      "Chuẩn cổng thoại: RJ45",
+      "Số cuộc gọi đồng thời: 32 cuộc gọi",
+      "Cổng mạng: 2 x RJ45 WAN0/WAN1 10/100 Mbps"
+    ],
+    "link": "/San-pham/tong-dai/Excelltel/ata/ipg-232/ipg-232.html",
+    "thumbnail": "/img/tong-dai/Excelltel/ata/ipg-232/ipg-232.jpg",
+    "image": "/img/tong-dai/Excelltel/ata/ipg-232/ipg-232.jpg"
+  },
+  "IPG-216": {
+    "name": "16 cổng FXO Gateway VoIP Excelltel IPG-216",
+    "model": "IPG-216",
+    "code": "PBX-EXC-GTW-0002",
+    "brand": "Excelltel",
+    "category": "ATA",
+    "productType": "Gateway thoại VoIP",
+    "industry": "Tổng đài",
+    "price": 8170000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại thiết bị",
+        "Gateway VoIP FXO"
+      ],
+      [
+        "Số cổng analog",
+        "16 cổng FXO"
+      ],
+      [
+        "Chuẩn cổng thoại",
+        "RJ45"
+      ],
+      [
+        "Số cuộc gọi đồng thời",
+        "16 cuộc gọi"
+      ],
+      [
+        "Cổng mạng",
+        "2 x RJ45 WAN0/WAN1 10/100 Mbps"
+      ],
+      [
+        "Cổng mở rộng",
+        "W2/SFP0 – W3/SFP1"
+      ],
+      [
+        "Nguồn cấp",
+        "AC 220V hoặc DC -48V"
+      ],
+      [
+        "Chuẩn giao thức",
+        "SIP V2.0, RFC3261, RTP, RTCP"
+      ],
+      [
+        "Codec thoại",
+        "G.711a/u, G.723.1, G.729A/B, G.726"
+      ],
+      [
+        "Hỗ trợ fax",
+        "T.30, Pass-through"
+      ],
+      [
+        "DTMF",
+        "RFC2833 / Signal / Inband"
+      ],
+      [
+        "Chống vọng âm",
+        "G.168, tối đa 128 ms"
+      ],
+      [
+        "Hỗ trợ VLAN",
+        "802.1P / 802.1Q"
+      ],
+      [
+        "Giao thức IP",
+        "IPv4 / IPv6"
+      ],
+      [
+        "Quản lý thiết bị",
+        "Web, SNMP, TR069"
+      ],
+      [
+        "Tính năng mạng",
+        "SIP TLS, NAT, DNS, Primary/Backup SIP"
+      ],
+      [
+        "Giao thức VoIP",
+        "RFC3261, RFC3262, RFC3263, RFC3264, RFC3265"
+      ]
+    ],
+    "description": [
+      "Loại thiết bị: Gateway VoIP FXO",
+      "Số cổng analog: 16 cổng FXO",
+      "Chuẩn cổng thoại: RJ45",
+      "Số cuộc gọi đồng thời: 16 cuộc gọi",
+      "Cổng mạng: 2 x RJ45 WAN0/WAN1 10/100 Mbps"
+    ],
+    "link": "/San-pham/tong-dai/Excelltel/ata/ipg-216/ipg-216.html",
+    "thumbnail": "/img/tong-dai/Excelltel/ata/ipg-216/ipg-216.jpg",
+    "image": "/img/tong-dai/Excelltel/ata/ipg-216/ipg-216.jpg"
+  },
+  "IPG-208": {
+    "name": "8 cổng FXO Gateway VoIP Excelltel IPG-208",
+    "model": "IPG-208",
+    "code": "PBX-EXC-GTW-0003",
+    "brand": "Excelltel",
+    "category": "ATA",
+    "productType": "Gateway thoại VoIP",
+    "industry": "Tổng đài",
+    "price": 4450000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại thiết bị",
+        "Gateway VoIP FXO"
+      ],
+      [
+        "Số cổng analog",
+        "8 cổng FXO"
+      ],
+      [
+        "Chuẩn cổng thoại",
+        "RJ45"
+      ],
+      [
+        "Số cuộc gọi đồng thời",
+        "8 cuộc gọi"
+      ],
+      [
+        "Cổng mạng",
+        "2 x RJ45 WAN0/WAN1 10/100 Mbps"
+      ],
+      [
+        "Nguồn cấp",
+        "DC 5V / 2A"
+      ],
+      [
+        "Chuẩn giao thức",
+        "SIP V2.0, RFC3261, RTP, RTCP"
+      ],
+      [
+        "Codec thoại",
+        "G.711a/u, G.723.1, G.729A/B, G.726"
+      ],
+      [
+        "Hỗ trợ fax",
+        "T.30, Pass-through"
+      ],
+      [
+        "DTMF",
+        "RFC2833 / Signal / Inband"
+      ],
+      [
+        "Chống vọng âm",
+        "G.168, tối đa 128 ms"
+      ],
+      [
+        "Hỗ trợ VLAN",
+        "802.1P / 802.1Q"
+      ],
+      [
+        "Giao thức IP",
+        "IPv4 / IPv6"
+      ],
+      [
+        "Quản lý thiết bị",
+        "Web, SNMP, TR069"
+      ],
+      [
+        "Tính năng mạng",
+        "SIP TLS, NAT, DNS, Primary/Backup SIP"
+      ],
+      [
+        "Giao thức VoIP",
+        "RFC3261, RFC3262, RFC3263, RFC3264, RFC3265"
+      ]
+    ],
+    "description": [
+      "Loại thiết bị: Gateway VoIP FXO",
+      "Số cổng analog: 8 cổng FXO",
+      "Chuẩn cổng thoại: RJ45",
+      "Số cuộc gọi đồng thời: 8 cuộc gọi",
+      "Cổng mạng: 2 x RJ45 WAN0/WAN1 10/100 Mbps"
+    ],
+    "link": "/San-pham/tong-dai/Excelltel/ata/ipg-208/ipg-208.html",
+    "thumbnail": "/img/tong-dai/Excelltel/ata/ipg-208/ipg-208.jpg",
+    "image": "/img/tong-dai/Excelltel/ata/ipg-208/ipg-208.jpg"
+  },
+  "IPG-132J": {
+    "name": "32 cổng FXS Gateway VoIP Excelltel IPG-132J",
+    "model": "IPG-132J",
+    "code": "PBX-EXC-GTW-0004",
+    "brand": "Excelltel",
+    "category": "ATA",
+    "productType": "Gateway thoại VoIP",
+    "industry": "Tổng đài",
+    "price": 11970000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại thiết bị",
+        "Gateway VoIP FXS"
+      ],
+      [
+        "Số cổng analog",
+        "32 cổng FXS"
+      ],
+      [
+        "Chuẩn cổng thoại",
+        "RJ11"
+      ],
+      [
+        "Số cuộc gọi đồng thời",
+        "16 cuộc gọi"
+      ],
+      [
+        "Cổng mạng",
+        "2 x RJ45 WAN0/WAN1 10/100 Mbps"
+      ],
+      [
+        "Cổng mở rộng",
+        "W2/SFP0 – W3/SFP1"
+      ],
+      [
+        "Nguồn cấp",
+        "AC 220V hoặc DC -48V"
+      ],
+      [
+        "Chuẩn giao thức",
+        "SIP V2.0, RFC3261, RTP, RTCP"
+      ],
+      [
+        "Codec thoại",
+        "G.711a/u, G.723.1, G.729A/B, G.726"
+      ],
+      [
+        "Hỗ trợ fax",
+        "T.30, Pass-through"
+      ],
+      [
+        "DTMF",
+        "RFC2833 / Signal / Inband"
+      ],
+      [
+        "Chống vọng âm",
+        "G.168, tối đa 128 ms"
+      ],
+      [
+        "Hỗ trợ VLAN",
+        "802.1P / 802.1Q"
+      ],
+      [
+        "Giao thức IP",
+        "IPv4 / IPv6"
+      ],
+      [
+        "Quản lý thiết bị",
+        "Web, SNMP, TR069"
+      ],
+      [
+        "Tính năng mạng",
+        "SIP TLS, NAT, DNS, Primary/Backup SIP"
+      ],
+      [
+        "Chiều dài dây thuê bao",
+        "Tối đa 3 km"
+      ],
+      [
+        "Chế độ quay số",
+        "DTMF, Pulse"
+      ],
+      [
+        "Chuẩn Caller ID",
+        "DTMF / FSK"
+      ]
+    ],
+    "description": [
+      "Loại thiết bị: Gateway VoIP FXS",
+      "Số cổng analog: 32 cổng FXS",
+      "Chuẩn cổng thoại: RJ11",
+      "Số cuộc gọi đồng thời: 16 cuộc gọi",
+      "Cổng mạng: 2 x RJ45 WAN0/WAN1 10/100 Mbps"
+    ],
+    "link": "/San-pham/tong-dai/Excelltel/ata/ipg-132j/ipg-132j.html",
+    "thumbnail": "/img/tong-dai/Excelltel/ata/ipg-132j/ipg-132j.jpg",
+    "image": "/img/tong-dai/Excelltel/ata/ipg-132j/ipg-132j.jpg"
+  },
+  "IPG-116J": {
+    "name": "16 cổng FXS Gateway VoIP Excelltel IPG-116J",
+    "model": "IPG-116J",
+    "code": "PBX-EXC-GTW-0005",
+    "brand": "Excelltel",
+    "category": "ATA",
+    "productType": "Gateway thoại VoIP",
+    "industry": "Tổng đài",
+    "price": 8170000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại thiết bị",
+        "Gateway VoIP FXS"
+      ],
+      [
+        "Số cổng analog",
+        "16 cổng FXS"
+      ],
+      [
+        "Chuẩn cổng thoại",
+        "RJ45"
+      ],
+      [
+        "Số cuộc gọi đồng thời",
+        "8 cuộc gọi"
+      ],
+      [
+        "Cổng mạng",
+        "2 x RJ45 WAN0/WAN1 10/100 Mbps"
+      ],
+      [
+        "Cổng mở rộng",
+        "W2/SFP0 – W3/SFP1"
+      ],
+      [
+        "Nguồn cấp",
+        "AC 220V hoặc DC -48V"
+      ],
+      [
+        "Chuẩn giao thức",
+        "SIP V2.0, RFC3261, RTP, RTCP"
+      ],
+      [
+        "Codec thoại",
+        "G.711a/u, G.723.1, G.729A/B, G.726"
+      ],
+      [
+        "Hỗ trợ fax",
+        "T.30, Pass-through"
+      ],
+      [
+        "DTMF",
+        "RFC2833 / Signal / Inband"
+      ],
+      [
+        "Chống vọng âm",
+        "G.168, tối đa 128 ms"
+      ],
+      [
+        "Hỗ trợ VLAN",
+        "802.1P / 802.1Q"
+      ],
+      [
+        "Giao thức IP",
+        "IPv4 / IPv6"
+      ],
+      [
+        "Quản lý thiết bị",
+        "Web, SNMP, TR069"
+      ],
+      [
+        "Tính năng mạng",
+        "SIP TLS, NAT, DNS, Primary/Backup SIP"
+      ],
+      [
+        "Chiều dài dây thuê bao",
+        "Tối đa 3 km"
+      ],
+      [
+        "Chế độ quay số",
+        "DTMF, Pulse"
+      ],
+      [
+        "Chuẩn Caller ID",
+        "DTMF / FSK"
+      ]
+    ],
+    "description": [
+      "Loại thiết bị: Gateway VoIP FXS",
+      "Số cổng analog: 16 cổng FXS",
+      "Chuẩn cổng thoại: RJ45",
+      "Số cuộc gọi đồng thời: 8 cuộc gọi",
+      "Cổng mạng: 2 x RJ45 WAN0/WAN1 10/100 Mbps"
+    ],
+    "link": "/San-pham/tong-dai/Excelltel/ata/ipg-116j/ipg-116j.html",
+    "thumbnail": "/img/tong-dai/Excelltel/ata/ipg-116j/ipg-116j.jpg",
+    "image": "/img/tong-dai/Excelltel/ata/ipg-116j/ipg-116j.jpg"
+  },
+  "IPG-108J": {
+    "name": "8 cổng FXS Gateway VoIP Excelltel IPG-108J",
+    "model": "IPG-108J",
+    "code": "PBX-EXC-GTW-0006",
+    "brand": "Excelltel",
+    "category": "ATA",
+    "productType": "Gateway thoại VoIP",
+    "industry": "Tổng đài",
+    "price": 4450000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại thiết bị",
+        "Gateway VoIP FXS"
+      ],
+      [
+        "Số cổng analog",
+        "8 cổng FXS"
+      ],
+      [
+        "Chuẩn cổng thoại",
+        "RJ11"
+      ],
+      [
+        "Số cuộc gọi đồng thời",
+        "8 cuộc gọi"
+      ],
+      [
+        "Cổng mạng",
+        "2 x RJ45 WAN0/WAN1 10/100 Mbps"
+      ],
+      [
+        "Nguồn cấp",
+        "DC 5V / 2A"
+      ],
+      [
+        "Chuẩn giao thức",
+        "SIP V2.0, RFC3261, RTP, RTCP"
+      ],
+      [
+        "Codec thoại",
+        "G.711a/u, G.723.1, G.729A/B, G.726"
+      ],
+      [
+        "Hỗ trợ fax",
+        "T.30, Pass-through"
+      ],
+      [
+        "DTMF",
+        "RFC2833 / Signal / Inband"
+      ],
+      [
+        "Chống vọng âm",
+        "G.168, tối đa 128 ms"
+      ],
+      [
+        "Hỗ trợ VLAN",
+        "802.1P / 802.1Q"
+      ],
+      [
+        "Giao thức IP",
+        "IPv4 / IPv6"
+      ],
+      [
+        "Quản lý thiết bị",
+        "Web, SNMP, TR069"
+      ],
+      [
+        "Tính năng mạng",
+        "SIP TLS, NAT, DNS, Primary/Backup SIP"
+      ],
+      [
+        "Chiều dài dây thuê bao",
+        "Tối đa 3 km"
+      ],
+      [
+        "Chế độ quay số",
+        "DTMF, Pulse"
+      ],
+      [
+        "Chuẩn Caller ID",
+        "DTMF / FSK"
+      ]
+    ],
+    "description": [
+      "Loại thiết bị: Gateway VoIP FXS",
+      "Số cổng analog: 8 cổng FXS",
+      "Chuẩn cổng thoại: RJ11",
+      "Số cuộc gọi đồng thời: 8 cuộc gọi",
+      "Cổng mạng: 2 x RJ45 WAN0/WAN1 10/100 Mbps"
+    ],
+    "link": "/San-pham/tong-dai/Excelltel/ata/ipg-108j/ipg-108j.html",
+    "thumbnail": "/img/tong-dai/Excelltel/ata/ipg-108j/ipg-108j.jpg",
+    "image": "/img/tong-dai/Excelltel/ata/ipg-108j/ipg-108j.jpg"
+  },
+  "AI12F": {
+    "name": "Máy chấm công khuôn mặt RONALD JACK AI12F",
+    "model": "AI12F",
+    "code": "ATT-RON-HYB-0017",
+    "brand": "Ronald Jack",
+    "category": "Hybrid",
+    "productType": "Máy chấm công vân tay và khuôn mặt",
+    "industry": "Máy chấm công",
+    "price": 3750000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Phương thức chấm công",
+        "Khuôn mặt, vân tay, thẻ từ"
+      ],
+      [
+        "Dung lượng khuôn mặt",
+        "5.000 khuôn mặt"
+      ],
+      [
+        "Dung lượng vân tay",
+        "10.000 dấu vân tay"
+      ],
+      [
+        "Dung lượng thẻ",
+        "15.000 thẻ"
+      ],
+      [
+        "Bộ nhớ lưu trữ",
+        "500.000 bản ghi"
+      ],
+      [
+        "Khoảng cách nhận diện",
+        "0.5 – 2.5 mét"
+      ],
+      [
+        "Camera",
+        "Hồng ngoại, nhận diện hình thật"
+      ],
+      [
+        "Kết nối",
+        "TCP/IP, WIFI, USB"
+      ],
+      [
+        "Tốc độ nhận diện",
+        "< 0.2 giây"
+      ],
+      [
+        "Màn hình",
+        "Cảm ứng 4.3 inch"
+      ],
+      [
+        "Pin lưu điện",
+        "2 – 4 giờ"
+      ],
+      [
+        "Tính năng mở rộng",
+        "Kiểm soát cửa (Access Control)"
+      ],
+      [
+        "Ngôn ngữ",
+        "Anh, Việt và đa ngôn ngữ"
+      ],
+      [
+        "Nguồn điện",
+        "12V – 2A"
+      ]
+    ],
+    "description": [
+      "Phương thức chấm công: Khuôn mặt, vân tay, thẻ từ",
+      "Dung lượng khuôn mặt: 5.000 khuôn mặt",
+      "Dung lượng vân tay: 10.000 dấu vân tay",
+      "Dung lượng thẻ: 15.000 thẻ",
+      "Bộ nhớ lưu trữ: 500.000 bản ghi"
+    ],
+    "link": "/San-pham/may-cham-cong/Ronald-Jack/hybrid/ai12f/ai12f.html",
+    "thumbnail": "/img/may-cham-cong/Ronald-Jack/hybrid/ai12f/ai12f.jpg",
+    "image": "/img/may-cham-cong/Ronald-Jack/hybrid/ai12f/ai12f.jpg"
+  },
+  "MB160": {
+    "name": "Máy chấm công khuôn mặt RONALD JACK MB160",
+    "model": "MB160",
+    "code": "ATT-RON-HYB-0018",
+    "brand": "Ronald Jack",
+    "category": "Hybrid",
+    "productType": "Máy chấm công vân tay và khuôn mặt",
+    "industry": "Máy chấm công",
+    "price": 4060000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Phương thức chấm công",
+        "Khuôn mặt, vân tay, mật khẩu"
+      ],
+      [
+        "Dung lượng khuôn mặt",
+        "1.500 khuôn mặt"
+      ],
+      [
+        "Dung lượng vân tay",
+        "2.000 dấu vân tay"
+      ],
+      [
+        "Bộ nhớ lưu trữ",
+        "100.000 bản ghi"
+      ],
+      [
+        "Camera",
+        "Hồng ngoại, độ phân giải cao"
+      ],
+      [
+        "Kết nối",
+        "TCP/IP, WIFI, USB"
+      ],
+      [
+        "Tốc độ nhận diện",
+        "< 1 giây"
+      ],
+      [
+        "Màn hình",
+        "Cảm ứng màu 2.8 inch"
+      ],
+      [
+        "Tính năng mở rộng",
+        "Kiểm soát cửa (Access Control)"
+      ],
+      [
+        "Ngôn ngữ",
+        "Anh, Việt và đa ngôn ngữ"
+      ],
+      [
+        "Nguồn điện",
+        "12V – 1.5A (adapter ~1m)"
+      ]
+    ],
+    "description": [
+      "Phương thức chấm công: Khuôn mặt, vân tay, mật khẩu",
+      "Dung lượng khuôn mặt: 1.500 khuôn mặt",
+      "Dung lượng vân tay: 2.000 dấu vân tay",
+      "Bộ nhớ lưu trữ: 100.000 bản ghi",
+      "Camera: Hồng ngoại, độ phân giải cao"
+    ],
+    "link": "/San-pham/may-cham-cong/Ronald-Jack/hybrid/mb160/mb160.html",
+    "thumbnail": "/img/may-cham-cong/Ronald-Jack/hybrid/mb160/mb160.jpg",
+    "image": "/img/may-cham-cong/Ronald-Jack/hybrid/mb160/mb160.jpg"
+  },
+  "TM4800 WiFi": {
+    "name": "Máy chấm công vân tay RONALD JACK TM4800 WiFi",
+    "model": "TM4800 WiFi",
+    "code": "ATT-RON-FIN-0033",
+    "brand": "Ronald Jack",
+    "category": "Fingerprint",
+    "productType": "Máy chấm công vân tay",
+    "industry": "Máy chấm công",
+    "price": 1560000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Phương thức chấm công",
+        "Vân tay, thẻ cảm ứng, mã số"
+      ],
+      [
+        "Dung lượng vân tay",
+        "3.000 dấu vân tay"
+      ],
+      [
+        "Dung lượng thẻ",
+        "3.000 thẻ"
+      ],
+      [
+        "Bộ nhớ lưu trữ",
+        "193.000 bản ghi"
+      ],
+      [
+        "Kết nối",
+        "WIFI, USB"
+      ],
+      [
+        "Tốc độ nhận diện",
+        "< 0.6 giây"
+      ],
+      [
+        "Màn hình",
+        "Màu 2.4 inch"
+      ],
+      [
+        "Loại cảm biến",
+        "Quang học"
+      ],
+      [
+        "Loại thẻ",
+        "Thẻ cảm ứng 125 KHz"
+      ],
+      [
+        "Ngôn ngữ",
+        "Anh, Việt và đa ngôn ngữ"
+      ],
+      [
+        "Nguồn điện",
+        "5V – 1A (kèm adapter 1m)"
+      ],
+      [
+        "Kích thước",
+        "160 x 130 x 40 mm"
+      ],
+      [
+        "Trọng lượng",
+        "600g"
+      ],
+      [
+        "Quy mô sử dụng",
+        "5 – 100 người"
+      ]
+    ],
+    "description": [
+      "Phương thức chấm công: Vân tay, thẻ cảm ứng, mã số",
+      "Dung lượng vân tay: 3.000 dấu vân tay",
+      "Dung lượng thẻ: 3.000 thẻ",
+      "Bộ nhớ lưu trữ: 193.000 bản ghi",
+      "Kết nối: WIFI, USB"
+    ],
+    "link": "/San-pham/may-cham-cong/Ronald-Jack/fingerprint/tm4800-wifi/tm4800-wifi.html",
+    "thumbnail": "/img/may-cham-cong/Ronald-Jack/fingerprint/tm4800-wifi/tm4800-wifi.jpg",
+    "image": "/img/may-cham-cong/Ronald-Jack/fingerprint/tm4800-wifi/tm4800-wifi.jpg"
+  },
+  "TMC-PDU24CBC13C19": {
+    "name": "Thanh nguồn PDU 24 cổng TMC-B TMC-PDU24CBC13C19",
+    "model": "TMC-PDU24CBC13C19",
+    "code": "MAT-TMC-ACC-0041",
+    "brand": "TMC",
+    "category": "Rack",
+    "productType": "Phụ kiện tủ rack",
+    "industry": "Vật tư - phụ kiện",
+    "price": 2540000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "Đang cập nhật",
+    "hidden": false,
+    "specifications": [
+      [
+        "Tổng số ổ cắm",
+        "24 cổng"
+      ],
+      [
+        "Cấu hình ổ cắm",
+        "20 x IEC C13 + 4 x IEC C19"
+      ],
+      [
+        "Kiểu lắp đặt",
+        "Gắn dọc tủ rack"
+      ],
+      [
+        "Điện áp hoạt động",
+        "220V – 250V AC"
+      ],
+      [
+        "Dòng định mức",
+        "32A"
+      ],
+      [
+        "Khả năng bảo vệ",
+        "MCB 32A – 10kA"
+      ],
+      [
+        "Đèn báo tín hiệu",
+        "Có"
+      ],
+      [
+        "Chất liệu vỏ",
+        "Thép CT3 sơn tĩnh điện"
+      ],
+      [
+        "Màu sơn",
+        "Đen sần (MX8081-770)"
+      ],
+      [
+        "Tiết diện dây",
+        "3x4 mm²"
+      ],
+      [
+        "Chiều dài dây",
+        "1.8 – 2 mét"
+      ],
+      [
+        "Kiểu đầu vào",
+        "Đầu chờ"
+      ],
+      [
+        "Chuẩn IEC hỗ trợ",
+        "C13, C14, C19, C20, Universal, IEC60320"
+      ],
+      [
+        "Kích thước",
+        "50 x 50 x 1450 mm"
+      ],
+      [
+        "Ứng dụng",
+        "Tủ rack 36U – 45U"
+      ]
+    ],
+    "description": [
+      "Tổng số ổ cắm: 24 cổng",
+      "Cấu hình ổ cắm: 20 x IEC C13 + 4 x IEC C19",
+      "Kiểu lắp đặt: Gắn dọc tủ rack",
+      "Điện áp hoạt động: 220V – 250V AC",
+      "Dòng định mức: 32A"
+    ],
+    "link": "/San-pham/vat-tu-phu-kien/rack/tmc/tmc-pdu24cbc13c19/tmc-pdu24cbc13c19.html",
+    "thumbnail": "/img/vat-tu-phu-kien/rack/tmc/tmc-pdu24cbc13c19/tmc-pdu24cbc13c19.jpg",
+    "image": "/img/vat-tu-phu-kien/rack/tmc/tmc-pdu24cbc13c19/tmc-pdu24cbc13c19.jpg"
+  },
+  "TMC-PDU6CBC19": {
+    "name": "Thanh nguồn PDU 6 cổng C19 TMC-B TMC-PDU6CBC19",
+    "model": "TMC-PDU6CBC19",
+    "code": "MAT-TMC-ACC-0042",
+    "brand": "TMC",
+    "category": "Rack",
+    "productType": "Phụ kiện tủ rack",
+    "industry": "Vật tư - phụ kiện",
+    "price": 710000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "Đang cập nhật",
+    "hidden": false,
+    "specifications": [
+      [
+        "Số lượng ổ cắm",
+        "6 cổng"
+      ],
+      [
+        "Chuẩn ổ cắm",
+        "IEC C19"
+      ],
+      [
+        "Kiểu lắp đặt",
+        "1U gắn ngang tủ rack 19”"
+      ],
+      [
+        "Điện áp hoạt động",
+        "220V – 250V AC"
+      ],
+      [
+        "Dòng định mức",
+        "32A"
+      ],
+      [
+        "Khả năng bảo vệ",
+        "MCB 32A – 6kA"
+      ],
+      [
+        "Chất liệu vỏ",
+        "Thép CT3 sơn tĩnh điện"
+      ],
+      [
+        "Tiết diện dây",
+        "3x2.5 mm²"
+      ],
+      [
+        "Chiều dài dây",
+        "1.5 mét"
+      ],
+      [
+        "Đèn báo",
+        "Có"
+      ],
+      [
+        "Chuẩn IEC hỗ trợ",
+        "C13, C14, C19, C20, Universal, IEC60320"
+      ],
+      [
+        "Kích thước",
+        "50 x 50 x 500 mm"
+      ],
+      [
+        "Ứng dụng",
+        "Tủ rack 4U – 45U"
+      ]
+    ],
+    "description": [
+      "Số lượng ổ cắm: 6 cổng",
+      "Chuẩn ổ cắm: IEC C19",
+      "Kiểu lắp đặt: 1U gắn ngang tủ rack 19”",
+      "Điện áp hoạt động: 220V – 250V AC",
+      "Dòng định mức: 32A"
+    ],
+    "link": "/San-pham/vat-tu-phu-kien/rack/tmc/tmc-pdu6cbc19/tmc-pdu6cbc19.html",
+    "thumbnail": "/img/vat-tu-phu-kien/rack/tmc/tmc-pdu6cbc19/tmc-pdu6cbc19.jpg",
+    "image": "/img/vat-tu-phu-kien/rack/tmc/tmc-pdu6cbc19/tmc-pdu6cbc19.jpg"
+  },
+  "TMC-VCM42UL": {
+    "name": "Thanh quản lý cáp dọc răng lược 42U TMC-B TMC-VCM42UL",
+    "model": "TMC-VCM42UL",
+    "code": "MAT-TMC-ACC-0043",
+    "brand": "TMC",
+    "category": "Rack",
+    "productType": "Phụ kiện tủ rack",
+    "industry": "Vật tư - phụ kiện",
+    "price": 600000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "Đang cập nhật",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại sản phẩm",
+        "Thanh quản lý cáp dọc"
+      ],
+      [
+        "Kiểu thiết kế",
+        "Răng lược"
+      ],
+      [
+        "Chiều cao",
+        "1722 mm"
+      ],
+      [
+        "Chiều rộng",
+        "70 mm"
+      ],
+      [
+        "Chiều sâu",
+        "60 mm"
+      ],
+      [
+        "Tương thích",
+        "Tủ rack 42U"
+      ]
+    ],
+    "description": [
+      "Loại sản phẩm: Thanh quản lý cáp dọc",
+      "Kiểu thiết kế: Răng lược",
+      "Chiều cao: 1722 mm",
+      "Chiều rộng: 70 mm",
+      "Chiều sâu: 60 mm"
+    ],
+    "link": "/San-pham/vat-tu-phu-kien/rack/tmc/tmc-vcm42ul/tmc-vcm42ul.html",
+    "thumbnail": "/img/vat-tu-phu-kien/rack/tmc/tmc-vcm42ul/tmc-vcm42ul.jpg",
+    "image": "/img/vat-tu-phu-kien/rack/tmc/tmc-vcm42ul/tmc-vcm42ul.jpg"
+  },
+  "PX256": {
+    "name": "Tổng đài IP Excelltel PX256",
+    "model": "PX256",
+    "code": "PBX-EXC-PBX-0005",
+    "brand": "Excelltel",
+    "category": "PBX",
+    "productType": "Tổng đài",
+    "industry": "Tổng đài",
+    "price": 45460000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "SIP Account",
+        "256"
+      ],
+      [
+        "Cổng FXS/FXO",
+        "Mở rộng tối đa 80 cổng (tuỳ chọn mua thêm card mở rộng)"
+      ],
+      [
+        "SIP Trunk",
+        "256"
+      ],
+      [
+        "E1 (No./T/PRI)",
+        "0"
+      ],
+      [
+        "Multi IP to IP",
+        "16"
+      ],
+      [
+        "Cuộc gọi analog đồng thời",
+        "16"
+      ],
+      [
+        "Cuộc gọi IP đồng thời",
+        "256"
+      ],
+      [
+        "Ghi âm đồng thời",
+        "16"
+      ],
+      [
+        "Voicemail đồng thời",
+        "16"
+      ],
+      [
+        "IVR đồng thời",
+        "16"
+      ],
+      [
+        "Lưu trữ",
+        "Tích hợp sẵn bộ nhớ trong 1TB HDD"
+      ],
+      [
+        "Phát triển thứ cấp (API)",
+        "Hỗ trợ"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "0 – 50°C"
+      ],
+      [
+        "Độ ẩm hoạt động",
+        "10% – 95% (không ngưng tụ)"
+      ],
+      [
+        "Nhiệt độ lưu trữ",
+        "-20 – 80°C"
+      ],
+      [
+        "Bộ nhớ lưu trữ",
+        "Ổ cứng HDD"
+      ],
+      [
+        "Cách lắp đặt",
+        "Rack 1U"
+      ],
+      [
+        "Nguồn điện",
+        "220V"
+      ],
+      [
+        "Công suất tiêu thụ",
+        "< 50W"
+      ],
+      [
+        "Trọng lượng",
+        "< 7kg"
+      ],
+      [
+        "Kích thước",
+        "440 × 475 × 45 mm"
+      ]
+    ],
+    "description": [
+      "SIP Account: 256",
+      "Cổng FXS/FXO: Mở rộng tối đa 80 cổng (tuỳ chọn mua thêm card mở rộng)",
+      "SIP Trunk: 256",
+      "E1 (No./T/PRI): 0",
+      "Multi IP to IP: 16"
+    ],
+    "link": "/San-pham/tong-dai/Excelltel/pbx/px256/px256.html",
+    "thumbnail": "/img/tong-dai/Excelltel/pbx/px256/px256.jpg",
+    "image": "/img/tong-dai/Excelltel/pbx/px256/px256.jpg"
+  },
+  "PX404": {
+    "name": "Tổng đài IP Excelltel PX404",
+    "model": "PX404",
+    "code": "PBX-EXC-PBX-0006",
+    "brand": "Excelltel",
+    "category": "PBX",
+    "productType": "Tổng đài",
+    "industry": "Tổng đài",
+    "price": 13080000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Tối đa SIP extension",
+        "256"
+      ],
+      [
+        "Cổng FXO",
+        "4"
+      ],
+      [
+        "Cổng FXS",
+        "4"
+      ],
+      [
+        "SIP trunk",
+        "128"
+      ],
+      [
+        "Cuộc gọi đồng thời (Analog)",
+        "16"
+      ],
+      [
+        "Cuộc gọi đồng thời (IP)",
+        "32"
+      ],
+      [
+        "IVR đa cấp",
+        "Có"
+      ],
+      [
+        "Voicemail",
+        "Có"
+      ],
+      [
+        "Ghi âm cuộc gọi",
+        "Có"
+      ],
+      [
+        "Lưu trữ",
+        "Thẻ nhớ SD tối đa 32 GB"
+      ],
+      [
+        "Cổng LAN/WAN",
+        "2 cổng 10/100 Mbps"
+      ],
+      [
+        "Nguồn",
+        "DC 12V 1A"
+      ],
+      [
+        "Kích thước",
+        "248 x 156 x 36 mm"
+      ]
+    ],
+    "description": [
+      "Tối đa SIP extension: 256",
+      "Cổng FXO: 4",
+      "Cổng FXS: 4",
+      "SIP trunk: 128",
+      "Cuộc gọi đồng thời (Analog): 16"
+    ],
+    "link": "/San-pham/tong-dai/Excelltel/pbx/px404/px404.html",
+    "thumbnail": "/img/tong-dai/Excelltel/pbx/px404/px404.jpg",
+    "image": "/img/tong-dai/Excelltel/pbx/px404/px404.jpg"
+  },
+  "PX400": {
+    "name": "Tổng đài IP Excelltel PX400",
+    "model": "PX400",
+    "code": "PBX-EXC-PBX-0007",
+    "brand": "Excelltel",
+    "category": "PBX",
+    "productType": "Tổng đài",
+    "industry": "Tổng đài",
+    "price": 7510000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Số lượng người dùng IP tối đa",
+        "128"
+      ],
+      [
+        "SIP Trunk",
+        "128"
+      ],
+      [
+        "Cổng FXO",
+        "4"
+      ],
+      [
+        "Cổng FXS",
+        "0"
+      ],
+      [
+        "Cuộc gọi IP đồng thời",
+        "128"
+      ],
+      [
+        "Cuộc gọi ghi âm đồng thời",
+        "8"
+      ],
+      [
+        "Cuộc gọi IVR đồng thời",
+        "8"
+      ],
+      [
+        "Voicemail đồng thời",
+        "8"
+      ],
+      [
+        "Lưu trữ",
+        "Thẻ SD (tối đa 16 GB)"
+      ],
+      [
+        "Nguồn điện",
+        "DC 12V – 1A"
+      ],
+      [
+        "Công suất tiêu thụ",
+        "< 10W"
+      ],
+      [
+        "Kết nối mạng",
+        "2 cổng LAN/WAN 10/100 Mbps"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "0 – 50°C"
+      ],
+      [
+        "Trọng lượng",
+        "< 1kg"
+      ],
+      [
+        "Kích thước (D × R × C)",
+        "248 × 156 × 36 mm"
+      ],
+      [
+        "Kiểu lắp đặt",
+        "Để bàn / Gắn tường"
+      ]
+    ],
+    "description": [
+      "Số lượng người dùng IP tối đa: 128",
+      "SIP Trunk: 128",
+      "Cổng FXO: 4",
+      "Cổng FXS: 0",
+      "Cuộc gọi IP đồng thời: 128"
+    ],
+    "link": "/San-pham/tong-dai/Excelltel/pbx/px400/px400.html",
+    "thumbnail": "/img/tong-dai/Excelltel/pbx/px400/px400.jpg",
+    "image": "/img/tong-dai/Excelltel/pbx/px400/px400.jpg"
+  },
+  "PX204": {
+    "name": "Tổng đài IP Excelltel PX204",
+    "model": "PX204",
+    "code": "PBX-EXC-PBX-0008",
+    "brand": "Excelltel",
+    "category": "PBX",
+    "productType": "Tổng đài",
+    "industry": "Tổng đài",
+    "price": 5440000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Số máy nhánh SIP",
+        "32"
+      ],
+      [
+        "Số cổng FXO",
+        "2"
+      ],
+      [
+        "Số cổng FXS",
+        "4"
+      ],
+      [
+        "SIP Trunk",
+        "16"
+      ],
+      [
+        "Cuộc gọi đồng thời",
+        "6 (Analog), 32 (IP)"
+      ],
+      [
+        "Hỗ trợ IVR đa cấp",
+        "Có"
+      ],
+      [
+        "Hộp thư thoại (Voicemail)",
+        "Có"
+      ],
+      [
+        "Ghi âm cuộc gọi",
+        "Có"
+      ],
+      [
+        "Thẻ nhớ SD hỗ trợ",
+        "Tối đa 16 GB"
+      ],
+      [
+        "Cổng mạng LAN/WAN",
+        "2 × 10/100 Mbps"
+      ],
+      [
+        "Nguồn điện",
+        "DC 12V – 1A"
+      ],
+      [
+        "Kiểu lắp đặt",
+        "Đặt bàn hoặc treo tường"
+      ]
+    ],
+    "description": [
+      "Số máy nhánh SIP: 32",
+      "Số cổng FXO: 2",
+      "Số cổng FXS: 4",
+      "SIP Trunk: 16",
+      "Cuộc gọi đồng thời: 6 (Analog), 32 (IP)"
+    ],
+    "link": "/San-pham/tong-dai/Excelltel/pbx/px204/px204.html",
+    "thumbnail": "/img/tong-dai/Excelltel/pbx/px204/px204.jpg",
+    "image": "/img/tong-dai/Excelltel/pbx/px204/px204.jpg"
+  },
+  "TM-LY268N": {
+    "name": "Máy chấm công thẻ giấy RONALD JACK TM-LY268N",
+    "model": "TM-LY268N",
+    "code": "ATT-RON-CLK-0001",
+    "brand": "Ronald Jack",
+    "category": "TimeClock",
+    "productType": "Máy chấm công thẻ giấy",
+    "industry": "Máy chấm công",
+    "price": 2960000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Hình thức chấm công",
+        "Thẻ giấy, in 6 cột"
+      ],
+      [
+        "Hỗ trợ ca làm việc",
+        "3 ca/ngày + tăng ca"
+      ],
+      [
+        "Màu in",
+        "Đỏ – đen (phân biệt đi trễ/về sớm)"
+      ],
+      [
+        "Chuông báo giờ",
+        "Có trong máy & hỗ trợ kết nối ngoài"
+      ],
+      [
+        "Pin lưu điện",
+        "Duy trì hoạt động 2 – 4 giờ khi mất điện"
+      ],
+      [
+        "Tự động dịch cột",
+        "Có"
+      ],
+      [
+        "Tự động cuốn/thả thẻ",
+        "Có"
+      ],
+      [
+        "Đầu in",
+        "Đầu kim, chữ in rõ, bền"
+      ],
+      [
+        "Ruy băng",
+        "Có"
+      ],
+      [
+        "Số lượng nhân viên phù hợp",
+        "50 – 200 người"
+      ],
+      [
+        "Kích thước (W x H x D)",
+        "190 x 240 x 125 mm"
+      ],
+      [
+        "Trọng lượng",
+        "3 kg"
+      ]
+    ],
+    "description": [
+      "Hình thức chấm công: Thẻ giấy, in 6 cột",
+      "Hỗ trợ ca làm việc: 3 ca/ngày + tăng ca",
+      "Màu in: Đỏ – đen (phân biệt đi trễ/về sớm)",
+      "Chuông báo giờ: Có trong máy & hỗ trợ kết nối ngoài",
+      "Pin lưu điện: Duy trì hoạt động 2 – 4 giờ khi mất điện"
+    ],
+    "link": "/San-pham/may-cham-cong/Ronald-Jack/timeclock/tm-ly268n/tm-ly268n.html",
+    "thumbnail": "/img/may-cham-cong/Ronald-Jack/timeclock/tm-ly268n/tm-ly268n.jpg",
+    "image": "/img/may-cham-cong/Ronald-Jack/timeclock/tm-ly268n/tm-ly268n.jpg"
+  },
+  "FACEPRO3": {
+    "name": "Máy chấm công khuôn mặt RONALD JACK FACEPRO3",
+    "model": "FACEPRO3",
+    "code": "ATT-RON-HYB-0019",
+    "brand": "Ronald Jack",
+    "category": "Hybrid",
+    "productType": "Máy chấm công vân tay và khuôn mặt",
+    "industry": "Máy chấm công",
+    "price": 10350000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Phương thức xác minh",
+        "Khuôn mặt, vân tay, thẻ từ"
+      ],
+      [
+        "Dung lượng khuôn mặt",
+        "6.000"
+      ],
+      [
+        "Dung lượng thẻ",
+        "10.000 thẻ"
+      ],
+      [
+        "Bộ nhớ sự kiện",
+        "1.000.000 lượt chấm công"
+      ],
+      [
+        "Tốc độ nhận dạng",
+        "< 1 giây"
+      ],
+      [
+        "Loại thẻ hỗ trợ",
+        "EM 125KHz"
+      ],
+      [
+        "Khoảng cách đọc thẻ",
+        "0 – 3.5 cm"
+      ],
+      [
+        "Độ dài mật khẩu",
+        "≤ 9 ký tự"
+      ],
+      [
+        "Màn hình",
+        "Cảm ứng 5 inch"
+      ],
+      [
+        "Kết nối",
+        "TCP/IP, Wifi, kiểm soát cửa"
+      ],
+      [
+        "Ngôn ngữ",
+        "Tiếng Việt, Tiếng Anh"
+      ],
+      [
+        "Hệ điều hành",
+        "Linux"
+      ],
+      [
+        "Chuẩn bảo vệ",
+        "IP65 (chống bụi, nước)"
+      ],
+      [
+        "Nguồn điện",
+        "12VDC / 3A"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-10°C đến 45°C"
+      ],
+      [
+        "Kích thước",
+        "83.3 × 197.38 × 30.5 mm"
+      ],
+      [
+        "Trọng lượng",
+        "0.5 kg"
+      ],
+      [
+        "Kiểu lắp đặt",
+        "Gắn tường"
+      ]
+    ],
+    "description": [
+      "Phương thức xác minh: Khuôn mặt, vân tay, thẻ từ",
+      "Dung lượng khuôn mặt: 6.000",
+      "Dung lượng thẻ: 10.000 thẻ",
+      "Bộ nhớ sự kiện: 1.000.000 lượt chấm công",
+      "Tốc độ nhận dạng: < 1 giây"
+    ],
+    "link": "/San-pham/may-cham-cong/Ronald-Jack/hybrid/facepro3/facepro3.html",
+    "thumbnail": "/img/may-cham-cong/Ronald-Jack/hybrid/facepro3/facepro3.jpg",
+    "image": "/img/may-cham-cong/Ronald-Jack/hybrid/facepro3/facepro3.jpg"
+  },
+  "TMC-VCM27U": {
+    "name": "Thanh quản lý cáp dọc 27U TMC-B TMC-VCM27U",
+    "model": "TMC-VCM27U",
+    "code": "MAT-TMC-ACC-0044",
+    "brand": "TMC",
+    "category": "Rack",
+    "productType": "Phụ kiện tủ rack",
+    "industry": "Vật tư - phụ kiện",
+    "price": 430000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "Đang cập nhật",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại thiết bị",
+        "Thanh quản lý cáp dọc"
+      ],
+      [
+        "Chuẩn tủ rack",
+        "27U"
+      ],
+      [
+        "Kích thước (D x R x C)",
+        "1200 x 80 x 50 mm"
+      ],
+      [
+        "Vị trí lắp đặt",
+        "Dọc thân tủ rack"
+      ]
+    ],
+    "description": [
+      "Loại thiết bị: Thanh quản lý cáp dọc",
+      "Chuẩn tủ rack: 27U",
+      "Kích thước (D x R x C): 1200 x 80 x 50 mm",
+      "Vị trí lắp đặt: Dọc thân tủ rack"
+    ],
+    "link": "/San-pham/vat-tu-phu-kien/rack/tmc/tmc-vcm27u/tmc-vcm27u.html",
+    "thumbnail": "/img/vat-tu-phu-kien/rack/tmc/tmc-vcm27u/tmc-vcm27u.jpg",
+    "image": "/img/vat-tu-phu-kien/rack/tmc/tmc-vcm27u/tmc-vcm27u.jpg"
+  },
+  "RJ990N": {
+    "name": "Máy chấm công thẻ giấy RONALD JACK RJ990N",
+    "model": "RJ990N",
+    "code": "ATT-RON-CLK-0002",
+    "brand": "Ronald Jack",
+    "category": "TimeClock",
+    "productType": "Máy chấm công thẻ giấy",
+    "industry": "Máy chấm công",
+    "price": 6260000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "In giấy",
+        "2 màu sắc nét"
+      ],
+      [
+        "Pin dự phòng",
+        "2–4 giờ khi mất điện"
+      ],
+      [
+        "Lưu trữ dữ liệu",
+        "Pin bộ nhớ liên tục"
+      ],
+      [
+        "Báo giờ",
+        "Chuông vào/ra, còi kết nối chuông xưởng"
+      ],
+      [
+        "Số ca làm việc",
+        "3 ca, in 6 cột"
+      ],
+      [
+        "Hiển thị",
+        "Đồng hồ số + LCD"
+      ],
+      [
+        "Tốc độ in",
+        "Nhanh, tiết kiệm thời gian"
+      ],
+      [
+        "Sức chứa nhân viên",
+        "100–500"
+      ]
+    ],
+    "description": [
+      "In giấy: 2 màu sắc nét",
+      "Pin dự phòng: 2–4 giờ khi mất điện",
+      "Lưu trữ dữ liệu: Pin bộ nhớ liên tục",
+      "Báo giờ: Chuông vào/ra, còi kết nối chuông xưởng",
+      "Số ca làm việc: 3 ca, in 6 cột"
+    ],
+    "link": "/San-pham/may-cham-cong/Ronald-Jack/timeclock/rj990n/rj990n.html",
+    "thumbnail": "/img/may-cham-cong/Ronald-Jack/timeclock/rj990n/rj990n.jpg",
+    "image": "/img/may-cham-cong/Ronald-Jack/timeclock/rj990n/rj990n.jpg"
+  },
+  "PA146": {
+    "name": "Điện thoại bàn Excelltel PA146",
+    "model": "PA146",
+    "code": "PBX-EXC-TEL-0011",
+    "brand": "Excelltel",
+    "category": "Phone",
+    "productType": "Điện thoại bàn",
+    "industry": "Tổng đài",
+    "price": 290000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại điện thoại",
+        "Analog"
+      ],
+      [
+        "Quay số",
+        "Tone / Pulse"
+      ],
+      [
+        "Chức năng",
+        "Flash, Redial"
+      ],
+      [
+        "Âm lượng chuông",
+        "Cao / Thấp / Tắt"
+      ],
+      [
+        "Lắp đặt",
+        "Đặt bàn / Treo tường"
+      ],
+      [
+        "Tương thích",
+        "Tổng đài Excelltel & Analog khác"
+      ],
+      [
+        "Màu sắc",
+        "Trắng / Đen"
+      ]
+    ],
+    "description": [
+      "Loại điện thoại: Analog",
+      "Quay số: Tone / Pulse",
+      "Chức năng: Flash, Redial",
+      "Âm lượng chuông: Cao / Thấp / Tắt",
+      "Lắp đặt: Đặt bàn / Treo tường"
+    ],
+    "link": "/San-pham/tong-dai/Excelltel/phone/pa146/pa146.html",
+    "thumbnail": "/img/tong-dai/Excelltel/phone/pa146/pa146.jpg",
+    "image": "/img/tong-dai/Excelltel/phone/pa146/pa146.jpg"
+  },
+  "HBL200DB": {
+    "name": "Khóa cửa thông minh nhận diện khuôn mặt ZKTeco HBL200DB",
+    "model": "HBL200DB",
+    "code": "ACS-ZKT-ACC-0052",
+    "brand": "ZKTeco",
+    "category": "Lock",
+    "productType": "Khóa cửa",
+    "industry": "Kiểm soát cửa",
+    "price": 8540000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Chất liệu",
+        "Hợp kim kẽm"
+      ],
+      [
+        "Tùy chọn màu",
+        "Bạc"
+      ],
+      [
+        "Loại mộng",
+        "Chuẩn Đức"
+      ],
+      [
+        "Chiều dày cửa",
+        "30–60 mm"
+      ],
+      [
+        "Dung lượng người dùng",
+        "100"
+      ],
+      [
+        "Dung lượng khuôn mặt",
+        "100"
+      ],
+      [
+        "Dung lượng vân tay",
+        "100"
+      ],
+      [
+        "Dung lượng thẻ",
+        "100"
+      ],
+      [
+        "Dung lượng mật khẩu",
+        "100"
+      ],
+      [
+        "Module không dây",
+        "Bluetooth BLE 4.0"
+      ],
+      [
+        "Nguồn cấp",
+        "4 pin AA"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-20°C ~ +55°C"
+      ],
+      [
+        "Kích thước",
+        "Front 86×236×37 mm / Back 84×236×38 mm"
+      ]
+    ],
+    "description": [
+      "Chất liệu: Hợp kim kẽm",
+      "Tùy chọn màu: Bạc",
+      "Loại mộng: Chuẩn Đức",
+      "Chiều dày cửa: 30–60 mm",
+      "Dung lượng người dùng: 100"
+    ],
+    "link": "/San-pham/kiem-soat-cua/ZKTECO/lock/hbl200db/hbl200db.html",
+    "thumbnail": "/img/kiem-soat-cua/ZKTECO/lock/hbl200db/hbl200db.jpg",
+    "image": "/img/kiem-soat-cua/ZKTECO/lock/hbl200db/hbl200db.jpg"
+  },
+  "TL200": {
+    "name": "Khóa cửa vân tay ZKTeco TL200",
+    "model": "TL200",
+    "code": "ACS-ZKT-ACC-0053",
+    "brand": "ZKTeco",
+    "category": "Lock",
+    "productType": "Khóa cửa",
+    "industry": "Kiểm soát cửa",
+    "price": 6130000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Chất liệu",
+        "Hợp kim kẽm"
+      ],
+      [
+        "Dung lượng vân tay",
+        "100"
+      ],
+      [
+        "Dung lượng mật khẩu",
+        "100"
+      ],
+      [
+        "Dung lượng thẻ",
+        "100"
+      ],
+      [
+        "Đố cửa",
+        "60 mm"
+      ],
+      [
+        "Nguồn",
+        "Pin 8×AA Alkaline (không kèm theo)"
+      ],
+      [
+        "Tuổi thọ pin",
+        "8.000 lần mở cửa (khoảng 1 năm)"
+      ],
+      [
+        "Kích thước (WxHxD)",
+        "Mặt trước 75×360×36 mm"
+      ],
+      [
+        "Độ dày cửa hỗ trợ",
+        "35 – 90 mm"
+      ],
+      [
+        "Màu sắc",
+        "Đồng cổ, Niken mờ, Champagne vàng"
+      ]
+    ],
+    "description": [
+      "Chất liệu: Hợp kim kẽm",
+      "Dung lượng vân tay: 100",
+      "Dung lượng mật khẩu: 100",
+      "Dung lượng thẻ: 100",
+      "Đố cửa: 60 mm"
+    ],
+    "link": "/San-pham/kiem-soat-cua/ZKTECO/lock/tl200/tl200.html",
+    "thumbnail": "/img/kiem-soat-cua/ZKTECO/lock/tl200/tl200.jpg",
+    "image": "/img/kiem-soat-cua/ZKTECO/lock/tl200/tl200.jpg"
+  },
+  "9602B": {
+    "name": "Điện thoại bàn Excelltel 9602B",
+    "model": "9602B",
+    "code": "PBX-EXC-TEL-0012",
+    "brand": "Excelltel",
+    "category": "Phone",
+    "productType": "Điện thoại bàn",
+    "industry": "Tổng đài",
+    "price": 290000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại điện thoại",
+        "Analog"
+      ],
+      [
+        "Bàn phím",
+        "12 phím số lớn"
+      ],
+      [
+        "Chức năng",
+        "Redial, Flash, Pause"
+      ],
+      [
+        "Quay số",
+        "Tone / Pulse"
+      ],
+      [
+        "Điều chỉnh chuông",
+        "Bật / Tắt"
+      ],
+      [
+        "Flashtime",
+        "Có thể điều chỉnh"
+      ],
+      [
+        "Lắp đặt",
+        "Đặt bàn / Treo tường"
+      ],
+      [
+        "Tương thích",
+        "Tổng đài Excelltel & Analog khác"
+      ]
+    ],
+    "description": [
+      "Loại điện thoại: Analog",
+      "Bàn phím: 12 phím số lớn",
+      "Chức năng: Redial, Flash, Pause",
+      "Quay số: Tone / Pulse",
+      "Điều chỉnh chuông: Bật / Tắt"
+    ],
+    "link": "/San-pham/tong-dai/Excelltel/phone/9602b/9602b.html",
+    "thumbnail": "/img/tong-dai/Excelltel/phone/9602b/9602b.jpg",
+    "image": "/img/tong-dai/Excelltel/phone/9602b/9602b.jpg"
+  },
+  "PH206": {
+    "name": "Điện thoại bàn Excelltel PH206",
+    "model": "PH206",
+    "code": "PBX-EXC-TEL-0014",
+    "brand": "Excelltel",
+    "category": "Phone",
+    "productType": "Điện thoại bàn",
+    "industry": "Tổng đài",
+    "price": 580000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại điện thoại",
+        "Analog (Caller ID)"
+      ],
+      [
+        "Hiển thị",
+        "LCD 14 số"
+      ],
+      [
+        "Độ sáng màn hình",
+        "5 mức"
+      ],
+      [
+        "Chuẩn Caller ID",
+        "FSK / DTMF"
+      ],
+      [
+        "Nhật ký cuộc gọi đến",
+        "38 số"
+      ],
+      [
+        "Nhật ký cuộc gọi đi",
+        "16 số"
+      ],
+      [
+        "Quay số nhanh",
+        "11 số"
+      ],
+      [
+        "Nhạc chuông",
+        "16 kiểu"
+      ],
+      [
+        "Âm lượng",
+        "Nhiều mức điều chỉnh"
+      ],
+      [
+        "Lọc mã vùng",
+        "8 bộ"
+      ],
+      [
+        "Chức năng",
+        "Hold, Flash, Redial"
+      ],
+      [
+        "Tương thích",
+        "Tổng đài Excelltel CDX & Analog"
+      ],
+      [
+        "Kích thước",
+        "18.3 x 22.5 x 10 cm"
+      ],
+      [
+        "Trọng lượng",
+        "~0.8 kg"
+      ]
+    ],
+    "description": [
+      "Loại điện thoại: Analog (Caller ID)",
+      "Hiển thị: LCD 14 số",
+      "Độ sáng màn hình: 5 mức",
+      "Chuẩn Caller ID: FSK / DTMF",
+      "Nhật ký cuộc gọi đến: 38 số"
+    ],
+    "link": "/San-pham/tong-dai/Excelltel/phone/ph206/ph206.html",
+    "thumbnail": "/img/tong-dai/Excelltel/phone/ph206/ph206.jpg",
+    "image": "/img/tong-dai/Excelltel/phone/ph206/ph206.jpg"
+  },
+  "PH208": {
+    "name": "Điện thoại bàn Excelltel PH208",
+    "model": "PH208",
+    "code": "PBX-EXC-TEL-0015",
+    "brand": "Excelltel",
+    "category": "Phone",
+    "productType": "Điện thoại bàn",
+    "industry": "Tổng đài",
+    "price": 350000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại điện thoại",
+        "Business Phone (Analog)"
+      ],
+      [
+        "Hiển thị",
+        "LCD (Caller ID)"
+      ],
+      [
+        "Chuẩn Caller ID",
+        "FSK / DTMF"
+      ],
+      [
+        "Nhật ký cuộc gọi đến",
+        "32 số"
+      ],
+      [
+        "Nhật ký cuộc gọi đi",
+        "8 số"
+      ],
+      [
+        "Nhạc chuông",
+        "16 kiểu"
+      ],
+      [
+        "Âm lượng",
+        "Có thể điều chỉnh"
+      ],
+      [
+        "DND",
+        "1 – 99 giờ"
+      ],
+      [
+        "Flash time",
+        "90–1000 ms"
+      ],
+      [
+        "Chức năng",
+        "Hold (có nhạc), Redial, Flash"
+      ],
+      [
+        "Khóa bàn phím",
+        "4 mức"
+      ],
+      [
+        "Lọc mã vùng",
+        "8 bộ"
+      ],
+      [
+        "Lắp đặt",
+        "Đặt bàn (3 góc) / Treo tường"
+      ],
+      [
+        "Kích thước",
+        "18.3 x 22.5 x 10 cm"
+      ],
+      [
+        "Trọng lượng",
+        "~0.8 kg"
+      ]
+    ],
+    "description": [
+      "Loại điện thoại: Business Phone (Analog)",
+      "Hiển thị: LCD (Caller ID)",
+      "Chuẩn Caller ID: FSK / DTMF",
+      "Nhật ký cuộc gọi đến: 32 số",
+      "Nhật ký cuộc gọi đi: 8 số"
+    ],
+    "link": "/San-pham/tong-dai/Excelltel/phone/ph208/ph208.html",
+    "thumbnail": "/img/tong-dai/Excelltel/phone/ph208/ph208.jpg",
+    "image": "/img/tong-dai/Excelltel/phone/ph208/ph208.jpg"
+  },
+  "ICLOCK 260": {
+    "name": "Máy chấm công vân tay và thẻ cảm ứng RONALD JACK ICLOCK 260",
+    "model": "ICLOCK 260",
+    "code": "ATT-RON-FIN-0034",
+    "brand": "Ronald Jack",
+    "category": "Fingerprint",
+    "productType": "Máy chấm công vân tay",
+    "industry": "Máy chấm công",
+    "price": 6260000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Dung lượng vân tay",
+        "8.000–10.000"
+      ],
+      [
+        "Dung lượng thẻ",
+        "30.000 (EM 125KHz)"
+      ],
+      [
+        "Dung lượng lưu trữ",
+        "200.000 lần IN/OUT"
+      ],
+      [
+        "Số vân tay/người",
+        "1–10"
+      ],
+      [
+        "Số thẻ/người",
+        "1"
+      ],
+      [
+        "Số mật khẩu/người",
+        "1"
+      ],
+      [
+        "Hiển thị tên người dùng",
+        "Có"
+      ],
+      [
+        "Chip xử lý",
+        "Intel (Mỹ)"
+      ],
+      [
+        "Password bảo vệ máy",
+        "Có"
+      ],
+      [
+        "Âm thanh/LED trạng thái",
+        "Có"
+      ],
+      [
+        "Ngôn ngữ",
+        "Tiếng Việt, Tiếng Anh"
+      ],
+      [
+        "Tốc độ xác minh",
+        "≤0.5 giây"
+      ],
+      [
+        "Độ dài mã đăng ký",
+        "≤9 ký tự"
+      ],
+      [
+        "Kết nối",
+        "TCP/IP, USB"
+      ],
+      [
+        "Nguồn điện",
+        "12VDC/1.5A"
+      ],
+      [
+        "Độ ẩm hoạt động",
+        "20%–80%"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "0°C–45°C"
+      ]
+    ],
+    "description": [
+      "Dung lượng vân tay: 8.000–10.000",
+      "Dung lượng thẻ: 30.000 (EM 125KHz)",
+      "Dung lượng lưu trữ: 200.000 lần IN/OUT",
+      "Số vân tay/người: 1–10",
+      "Số thẻ/người: 1"
+    ],
+    "link": "/San-pham/may-cham-cong/Ronald-Jack/fingerprint/iclock-260/iclock-260.html",
+    "thumbnail": "/img/may-cham-cong/Ronald-Jack/fingerprint/iclock-260/iclock-260.jpg",
+    "image": "/img/may-cham-cong/Ronald-Jack/fingerprint/iclock-260/iclock-260.jpg"
+  },
+  "DS-K4H250D": {
+    "name": "Khóa điện từ cửa 2 cánh HIKVISION DS-K4H250D",
+    "model": "DS-K4H250D",
+    "code": "ACS-HIK-LOC-0023",
+    "brand": "Hikvision",
+    "category": "Lock",
+    "productType": "Khóa cửa",
+    "industry": "Kiểm soát cửa",
+    "price": 2110000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Model",
+        "DS-K4H250D"
+      ],
+      [
+        "Working Current",
+        "12V/500mA×2, 24V/250mA×2"
+      ],
+      [
+        "Signal Output",
+        "Dry Contact Signal Output, Support Maximum Power Rate of 3A, NO; Output While Locking and NC Output While Unlocking"
+      ],
+      [
+        "LED Indicator",
+        "Red (Door is Unlocked), Green (Door is Locked)"
+      ],
+      [
+        "Suitable Door",
+        "Wooden Door, Glass Door, Metal Door, Fireproof Door"
+      ],
+      [
+        "Working Temperature",
+        "-10°C to +55°C (14°F to 131°F)"
+      ],
+      [
+        "Working Humidity",
+        "0 to 95% (Relative Humidity)"
+      ],
+      [
+        "Shell",
+        "Hard Anodizing Electroplating Operated"
+      ],
+      [
+        "Lock Body",
+        "Eco-friendly Zinc Electroplating Operated"
+      ],
+      [
+        "Armature Plate",
+        "Eco-friendly Zinc Electroplating Operated"
+      ],
+      [
+        "Dimension of Lock Body",
+        "480×49×25.5 mm"
+      ],
+      [
+        "Dimension of Armature Plate",
+        "180×38×11 mm"
+      ],
+      [
+        "Maximum Thrust",
+        "300kg×2 Linear Thrust"
+      ],
+      [
+        "Input Voltage",
+        "12VDC /24VDC"
+      ],
+      [
+        "Weight",
+        "4.2kg(9.3lb)"
+      ]
+    ],
+    "description": [
+      "Working Current: 12V/500mA×2, 24V/250mA×2",
+      "Signal Output: Dry Contact Signal Output, Support Maximum Power Rate of 3A, NO; Output While Locking and NC Output While Unlocking",
+      "LED Indicator: Red (Door is Unlocked), Green (Door is Locked)",
+      "Suitable Door: Wooden Door, Glass Door, Metal Door, Fireproof Door",
+      "Working Temperature: -10°C to +55°C (14°F to 131°F)"
+    ],
+    "link": "/San-pham/kiem-soat-cua/Hikvision/lock/ds-k4h250d/ds-k4h250d.html",
+    "thumbnail": "/img/kiem-soat-cua/Hikvision/lock/ds-k4h250d/ds-k4h250d.jpg",
+    "image": "/img/kiem-soat-cua/Hikvision/lock/ds-k4h250d/ds-k4h250d.jpg"
+  },
+  "KS-33E": {
+    "name": "Bàn phím điều khiển KARASSN KS-33E",
+    "model": "KS-33E",
+    "code": "ALM-KAR-ACC-0009",
+    "brand": "Karassn",
+    "category": "Accessory",
+    "productType": "Phụ kiện báo trộm",
+    "industry": "Báo trộm",
+    "price": 1290000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Nguồn cấp",
+        "12VDC ± 25% (từ tủ trung tâm KS-W2)"
+      ],
+      [
+        "Dòng hoạt động",
+        "≤ 100 mA"
+      ],
+      [
+        "Độ dài cáp kết nối",
+        "≤ 150 m (sử dụng dây đồng 22 AWG)"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-10°C đến +50°C"
+      ],
+      [
+        "Kích thước (Dài × Rộng × Cao)",
+        "147,7 × 117,7 × 20 mm"
+      ],
+      [
+        "Số lượng bàn phím kết nối tối đa",
+        "4 bàn phím cho mỗi tủ trung tâm KS-W2"
+      ]
+    ],
+    "description": [
+      "Nguồn cấp: 12VDC ± 25% (từ tủ trung tâm KS-W2)",
+      "Dòng hoạt động: ≤ 100 mA",
+      "Độ dài cáp kết nối: ≤ 150 m (sử dụng dây đồng 22 AWG)",
+      "Nhiệt độ hoạt động: -10°C đến +50°C",
+      "Kích thước (Dài × Rộng × Cao): 147,7 × 117,7 × 20 mm"
+    ],
+    "specificationsChecked": "2026-12-10",
+    "link": "/San-pham/bao-trom/Karassn/accessory/ks-33e/ks-33e.html",
+    "thumbnail": "/img/bao-trom/Karassn/accessory/ks-33e/ks-33e.jpg",
+    "image": "/img/bao-trom/Karassn/accessory/ks-33e/ks-33e.jpg"
+  },
+  "ER-520S": {
+    "name": "Loa phóng thanh cầm tay 10W có còi báo động TOA ER-520S",
+    "model": "ER-520S",
+    "code": "OTH-TOA-AUD-0128",
+    "brand": "TOA",
+    "category": "Audio",
+    "productType": "Thiết bị âm thanh",
+    "industry": "Thiết bị khác",
+    "price": 1600000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Nguồn điện",
+        "R6P (AA) × 8 (12V DC)"
+      ],
+      [
+        "Công suất ra",
+        "6W"
+      ],
+      [
+        "Công suất tối đa",
+        "10W"
+      ],
+      [
+        "Còi báo hiệu",
+        "Tiếng còi báo động"
+      ],
+      [
+        "Thời lượng PIN",
+        "Nói khoảng 10h (JEITA), Còi báo động khoảng 40 phút (JEITA)"
+      ],
+      [
+        "Phạm vi nghe được",
+        "Nói khoảng 250m (JEITA), Còi báo động khoảng 315m (JEITA)"
+      ],
+      [
+        "Màng loa",
+        "Polyimide"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-10℃ tới +40℃"
+      ],
+      [
+        "Thành phần",
+        "Còi, miệng megaphone, tay cầm: Nhựa ABS, màu đỏ; Dây đeo: Tetoron, màu đen"
+      ],
+      [
+        "Kích thước",
+        "160 (R) × 256 (C) × 260 (S) mm"
+      ],
+      [
+        "Khối lượng",
+        "650 g (không bao gồm PIN)"
+      ]
+    ],
+    "description": [
+      "Nguồn điện: R6P (AA) × 8 (12V DC)",
+      "Công suất ra: 6W",
+      "Công suất tối đa: 10W",
+      "Còi báo hiệu: Tiếng còi báo động",
+      "Thời lượng PIN: Nói khoảng 10h (JEITA), Còi báo động khoảng 40 phút (JEITA)"
+    ],
+    "link": "/San-pham/thiet-bi-khac/am-thanh/TOA/er-520s/er-520s.html",
+    "thumbnail": "/img/thiet-bi-khac/am-thanh/TOA/er-520s/er-520s.jpg",
+    "image": "/img/thiet-bi-khac/am-thanh/TOA/er-520s/er-520s.jpg"
+  },
+  "ER-1206": {
+    "name": "Loa phóng thanh cầm tay chống nước 6W TOA ER-1206",
+    "model": "ER-1206",
+    "code": "OTH-TOA-AUD-0129",
+    "brand": "TOA",
+    "category": "Audio",
+    "productType": "Thiết bị âm thanh",
+    "industry": "Thiết bị khác",
+    "price": 2580000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Nguồn điện",
+        "R6P (AA) × 6 (9V DC) hoặc R6P (AA) × 4 (6V DC)"
+      ],
+      [
+        "Công suất ra",
+        "6W (khi dùng 6 pin)"
+      ],
+      [
+        "Công suất tối đa",
+        "10W"
+      ],
+      [
+        "Thời lượng pin",
+        "~8 giờ (6 pin) / ~5 giờ (4 pin)"
+      ],
+      [
+        "Phạm vi nghe",
+        "Khoảng 250 m"
+      ],
+      [
+        "Đáp tuyến tần số",
+        "450Hz – 6kHz"
+      ],
+      [
+        "Nam châm",
+        "Neodymium"
+      ],
+      [
+        "Màng loa",
+        "Polyimide"
+      ],
+      [
+        "Chuẩn chống nước",
+        "IPX5"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-10℃ đến +40℃"
+      ],
+      [
+        "Chất liệu",
+        "Nhựa ASA (màu xám đậm), dây đeo nylon"
+      ],
+      [
+        "Kích thước",
+        "154 × 266 × 250 mm"
+      ],
+      [
+        "Khối lượng",
+        "660 g (không bao gồm pin)"
+      ]
+    ],
+    "description": [
+      "Nguồn điện: R6P (AA) × 6 (9V DC) hoặc R6P (AA) × 4 (6V DC)",
+      "Công suất ra: 6W (khi dùng 6 pin)",
+      "Công suất tối đa: 10W",
+      "Thời lượng pin: ~8 giờ (6 pin) / ~5 giờ (4 pin)",
+      "Phạm vi nghe: Khoảng 250 m"
+    ],
+    "link": "/San-pham/thiet-bi-khac/am-thanh/TOA/er-1206/er-1206.html",
+    "thumbnail": "/img/thiet-bi-khac/am-thanh/TOA/er-1206/er-1206.jpg",
+    "image": "/img/thiet-bi-khac/am-thanh/TOA/er-1206/er-1206.jpg"
+  },
+  "KX-TGF310CX": {
+    "name": "Điện thoại không dây Panasonic KX-TGF310CX",
+    "model": "KX-TGF310CX",
+    "code": "PBX-PAN-TEL-0018",
+    "brand": "Panasonic",
+    "category": "Phone",
+    "productType": "Điện thoại không dây",
+    "industry": "Tổng đài",
+    "price": 2490000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Số tay con",
+        "1"
+      ],
+      [
+        "Màn hình tay con",
+        "LCD 1.8 inch"
+      ],
+      [
+        "Màn hình máy mẹ",
+        "3.4 inch (có thể nghiêng)"
+      ],
+      [
+        "Danh bạ",
+        "100 số (trên máy mẹ)"
+      ],
+      [
+        "Caller ID",
+        "Lưu 50 số (Cần đăng ký dịch vụ hiển thị số gọi đến)"
+      ],
+      [
+        "Gọi nhanh",
+        "9 phím (tay con), 3 phím (máy mẹ)"
+      ],
+      [
+        "Loa ngoài",
+        "Có (hai chiều)"
+      ],
+      [
+        "Nhạc chuông",
+        "40 kiểu"
+      ],
+      [
+        "Chặn cuộc gọi",
+        "Có (tối đa ~100 số)"
+      ],
+      [
+        "Đàm thoại 3 bên",
+        "Có"
+      ],
+      [
+        "Intercom",
+        "Có"
+      ],
+      [
+        "Pin",
+        "2 x AAA Ni-MH"
+      ],
+      [
+        "Thời gian đàm thoại",
+        "~17 giờ"
+      ],
+      [
+        "Thời gian chờ",
+        "~330 giờ"
+      ],
+      [
+        "Thời gian sạc",
+        "~7 giờ"
+      ],
+      [
+        "Công suất chờ base",
+        "~0.5W"
+      ],
+      [
+        "Hoạt động khi mất điện",
+        "Có"
+      ],
+      [
+        "Mở rộng",
+        "Hỗ trợ repeater, thiết bị tìm chìa khóa (tối đa 4)"
+      ],
+      [
+        "Kích thước đế máy mẹ (R x S x C)",
+        "222 x 163 x 103 mm"
+      ],
+      [
+        "Kích thước điện thoại cầm tay (R x S x C)",
+        "48 x 30 x 168 mm"
+      ],
+      [
+        "Trọng lượng đế máy mẹ",
+        "~580 g"
+      ],
+      [
+        "Trọng lượng điện thoại cầm tay",
+        "~140 g"
+      ]
+    ],
+    "description": [
+      "Số tay con: 1",
+      "Màn hình tay con: LCD 1.8 inch",
+      "Màn hình máy mẹ: 3.4 inch (có thể nghiêng)",
+      "Danh bạ: 100 số (trên máy mẹ)",
+      "Caller ID: Lưu 50 số (Cần đăng ký dịch vụ hiển thị số gọi đến)"
+    ],
+    "link": "/San-pham/tong-dai/Panasonic/phone/kx-tgf310cx/kx-tgf310cx.html",
+    "thumbnail": "/img/tong-dai/Panasonic/phone/kx-tgf310cx/kx-tgf310cx.jpg",
+    "image": "/img/tong-dai/Panasonic/phone/kx-tgf310cx/kx-tgf310cx.jpg"
+  },
+  "KX-TGD312CX": {
+    "name": "Điện thoại không dây Panasonic KX-TGD312CX",
+    "model": "KX-TGD312CX",
+    "code": "PBX-PAN-TEL-0019",
+    "brand": "Panasonic",
+    "category": "Phone",
+    "productType": "Điện thoại không dây",
+    "industry": "Tổng đài",
+    "price": 2200000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại điện thoại",
+        "Không dây DECT"
+      ],
+      [
+        "Số tay con",
+        "02"
+      ],
+      [
+        "Màn hình",
+        "LCD 1.8 inch"
+      ],
+      [
+        "Danh bạ",
+        "120 tên & số"
+      ],
+      [
+        "Lưu cuộc gọi đến",
+        "50 số"
+      ],
+      [
+        "Nhớ số gọi đi",
+        "10 số"
+      ],
+      [
+        "Gọi nhanh",
+        "9 phím"
+      ],
+      [
+        "Loa ngoài",
+        "Có (hai chiều)"
+      ],
+      [
+        "Caller ID",
+        "Có (cần đăng ký)"
+      ],
+      [
+        "Chia sẻ danh bạ",
+        "Có"
+      ],
+      [
+        "Chặn cuộc gọi",
+        "Có"
+      ],
+      [
+        "Chế độ không làm phiền",
+        "Có"
+      ],
+      [
+        "Quản lý trẻ nhỏ",
+        "Có"
+      ],
+      [
+        "Mở rộng tay con",
+        "Tối đa 6"
+      ],
+      [
+        "Mở rộng thiết bị",
+        "Hỗ trợ KX-TGA20"
+      ],
+      [
+        "Mở rộng sóng",
+        "Hỗ trợ Repeater"
+      ],
+      [
+        "Pin",
+        "Ni-MH AAA"
+      ],
+      [
+        "Thời gian đàm thoại",
+        "~16 giờ"
+      ],
+      [
+        "Thời gian chờ",
+        "~200 giờ"
+      ]
+    ],
+    "description": [
+      "Loại điện thoại: Không dây DECT",
+      "Số tay con: 02",
+      "Màn hình: LCD 1.8 inch",
+      "Danh bạ: 120 tên & số",
+      "Lưu cuộc gọi đến: 50 số"
+    ],
+    "link": "/San-pham/tong-dai/Panasonic/phone/kx-tgd312cx/kx-tgd312cx.html",
+    "thumbnail": "/img/tong-dai/Panasonic/phone/kx-tgd312cx/kx-tgd312cx.jpg",
+    "image": "/img/tong-dai/Panasonic/phone/kx-tgd312cx/kx-tgd312cx.jpg"
+  },
+  "KX-TGD310CX": {
+    "name": "Điện thoại không dây Panasonic KX-TGD310CX",
+    "model": "KX-TGD310CX",
+    "code": "PBX-PAN-TEL-0020",
+    "brand": "Panasonic",
+    "category": "Phone",
+    "productType": "Điện thoại không dây",
+    "industry": "Tổng đài",
+    "price": 1280000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Số tay con",
+        "01"
+      ],
+      [
+        "Màn hình",
+        "LCD 1.8 inch"
+      ],
+      [
+        "Danh bạ",
+        "120 tên & số"
+      ],
+      [
+        "Lưu cuộc gọi đến",
+        "50 số"
+      ],
+      [
+        "Nhớ số gọi đi",
+        "10 số"
+      ],
+      [
+        "Gọi nhanh",
+        "9 phím"
+      ],
+      [
+        "Loa ngoài",
+        "Có (hai chiều)"
+      ],
+      [
+        "Caller ID",
+        "Có (cần đăng ký)"
+      ],
+      [
+        "Chặn cuộc gọi",
+        "Có"
+      ],
+      [
+        "Chế độ không làm phiền",
+        "Có"
+      ],
+      [
+        "Quản lý trẻ nhỏ",
+        "Có"
+      ],
+      [
+        "Mở rộng tay con",
+        "Tối đa 6"
+      ],
+      [
+        "Mở rộng thiết bị",
+        "Hỗ trợ KX-TGA20"
+      ],
+      [
+        "Mở rộng sóng",
+        "Hỗ trợ Repeater"
+      ],
+      [
+        "Pin",
+        "Ni-MH AAA"
+      ],
+      [
+        "Thời gian đàm thoại",
+        "~16 giờ"
+      ],
+      [
+        "Thời gian chờ",
+        "~200 giờ"
+      ]
+    ],
+    "description": [
+      "Số tay con: 01",
+      "Màn hình: LCD 1.8 inch",
+      "Danh bạ: 120 tên & số",
+      "Lưu cuộc gọi đến: 50 số",
+      "Nhớ số gọi đi: 10 số"
+    ],
+    "link": "/San-pham/tong-dai/Panasonic/phone/kx-tgd310cx/kx-tgd310cx.html",
+    "thumbnail": "/img/tong-dai/Panasonic/phone/kx-tgd310cx/kx-tgd310cx.jpg",
+    "image": "/img/tong-dai/Panasonic/phone/kx-tgd310cx/kx-tgd310cx.jpg"
+  },
+  "KX-TGC312CX": {
+    "name": "Điện thoại không dây Panasonic KX-TGC312CX",
+    "model": "KX-TGC312CX",
+    "code": "PBX-PAN-TEL-0021",
+    "brand": "Panasonic",
+    "category": "Phone",
+    "productType": "Điện thoại không dây",
+    "industry": "Tổng đài",
+    "price": 1710000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại điện thoại",
+        "Không dây DECT"
+      ],
+      [
+        "Số tay con đi kèm",
+        "2"
+      ],
+      [
+        "Màn hình",
+        "LCD 1.6 inch"
+      ],
+      [
+        "Danh bạ",
+        "50 tên & số"
+      ],
+      [
+        "Hiển thị số gọi đến",
+        "Có (cần đăng ký dịch vụ)"
+      ],
+      [
+        "Bộ nhớ gọi đi",
+        "10 số"
+      ],
+      [
+        "Phím gọi nhanh",
+        "6 phím"
+      ],
+      [
+        "Loa ngoài",
+        "Có (2 chiều)"
+      ],
+      [
+        "Đàm thoại hội nghị",
+        "3 bên"
+      ],
+      [
+        "Đàm thoại nội bộ",
+        "Có"
+      ],
+      [
+        "Mở rộng tay con",
+        "Tối đa 6"
+      ],
+      [
+        "Kết nối repeater",
+        "Có"
+      ],
+      [
+        "Thời gian đàm thoại",
+        "Lên đến 16 giờ"
+      ],
+      [
+        "Thời gian chờ",
+        "Lên đến 200 giờ"
+      ],
+      [
+        "Ngôn ngữ",
+        "Đa ngôn ngữ"
+      ],
+      [
+        "Tính năng khác",
+        "Khóa máy, trả lời bằng phím bất kỳ"
+      ]
+    ],
+    "description": [
+      "Loại điện thoại: Không dây DECT",
+      "Số tay con đi kèm: 2",
+      "Màn hình: LCD 1.6 inch",
+      "Danh bạ: 50 tên & số",
+      "Hiển thị số gọi đến: Có (cần đăng ký dịch vụ)"
+    ],
+    "link": "/San-pham/tong-dai/Panasonic/phone/kx-tgc312cx/kx-tgc312cx.html",
+    "thumbnail": "/img/tong-dai/Panasonic/phone/kx-tgc312cx/kx-tgc312cx.jpg",
+    "image": "/img/tong-dai/Panasonic/phone/kx-tgc312cx/kx-tgc312cx.jpg"
+  },
+  "KX-TGC310CX": {
+    "name": "Điện thoại không dây Panasonic KX-TGC310CX",
+    "model": "KX-TGC310CX",
+    "code": "PBX-PAN-TEL-0022",
+    "brand": "Panasonic",
+    "category": "Phone",
+    "productType": "Điện thoại không dây",
+    "industry": "Tổng đài",
+    "price": 1110000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại điện thoại",
+        "Không dây DECT"
+      ],
+      [
+        "Số tay con đi kèm",
+        "1"
+      ],
+      [
+        "Màn hình",
+        "LCD 1.6 inch"
+      ],
+      [
+        "Danh bạ",
+        "50 tên & số"
+      ],
+      [
+        "Hiển thị số gọi đến",
+        "Có (cần đăng ký dịch vụ)"
+      ],
+      [
+        "Bộ nhớ gọi đi",
+        "10 số"
+      ],
+      [
+        "Phím gọi nhanh",
+        "6 phím"
+      ],
+      [
+        "Loa ngoài",
+        "Có (2 chiều)"
+      ],
+      [
+        "Đàm thoại hội nghị",
+        "3 bên"
+      ],
+      [
+        "Đàm thoại nội bộ",
+        "Có"
+      ],
+      [
+        "Mở rộng tay con",
+        "Tối đa 6"
+      ],
+      [
+        "Kết nối repeater",
+        "Có"
+      ],
+      [
+        "Thời gian đàm thoại",
+        "Lên đến 16 giờ"
+      ],
+      [
+        "Thời gian chờ",
+        "Lên đến 200 giờ"
+      ],
+      [
+        "Ngôn ngữ",
+        "Đa ngôn ngữ"
+      ],
+      [
+        "Tính năng khác",
+        "Khóa máy, trả lời bằng phím bất kỳ"
+      ]
+    ],
+    "description": [
+      "Loại điện thoại: Không dây DECT",
+      "Số tay con đi kèm: 1",
+      "Màn hình: LCD 1.6 inch",
+      "Danh bạ: 50 tên & số",
+      "Hiển thị số gọi đến: Có (cần đăng ký dịch vụ)"
+    ],
+    "link": "/San-pham/tong-dai/Panasonic/phone/kx-tgc310cx/kx-tgc310cx.html",
+    "thumbnail": "/img/tong-dai/Panasonic/phone/kx-tgc310cx/kx-tgc310cx.jpg",
+    "image": "/img/tong-dai/Panasonic/phone/kx-tgc310cx/kx-tgc310cx.jpg"
+  },
+  "KX-TGB112CX": {
+    "name": "Điện thoại không dây Panasonic KX-TGB112CX",
+    "model": "KX-TGB112CX",
+    "code": "PBX-PAN-TEL-0023",
+    "brand": "Panasonic",
+    "category": "Phone",
+    "productType": "Điện thoại không dây",
+    "industry": "Tổng đài",
+    "price": 1280000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Số tay con đi kèm",
+        "2"
+      ],
+      [
+        "Màn hình",
+        "LCD 1.4 inch, đèn nền màu cam"
+      ],
+      [
+        "Danh bạ",
+        "50 tên & số"
+      ],
+      [
+        "Hiển thị số gọi đến",
+        "20 số (cần đăng ký dịch vụ)"
+      ],
+      [
+        "Bộ nhớ gọi đi",
+        "10 số"
+      ],
+      [
+        "Phím gọi nhanh",
+        "2 phím"
+      ],
+      [
+        "Đàm thoại nội bộ",
+        "Có"
+      ],
+      [
+        "Chuyển cuộc gọi",
+        "Có"
+      ],
+      [
+        "Thời gian đàm thoại",
+        "Lên đến 10 giờ"
+      ],
+      [
+        "Thời gian chờ",
+        "Lên đến 200 giờ"
+      ],
+      [
+        "Ngôn ngữ",
+        "Đa ngôn ngữ"
+      ],
+      [
+        "Tính năng khác",
+        "Câm tiếng, khóa máy"
+      ]
+    ],
+    "description": [
+      "Số tay con đi kèm: 2",
+      "Màn hình: LCD 1.4 inch, đèn nền màu cam",
+      "Danh bạ: 50 tên & số",
+      "Hiển thị số gọi đến: 20 số (cần đăng ký dịch vụ)",
+      "Bộ nhớ gọi đi: 10 số"
+    ],
+    "link": "/San-pham/tong-dai/Panasonic/phone/kx-tgb112cx/kx-tgb112cx.html",
+    "thumbnail": "/img/tong-dai/Panasonic/phone/kx-tgb112cx/kx-tgb112cx.jpg",
+    "image": "/img/tong-dai/Panasonic/phone/kx-tgb112cx/kx-tgb112cx.jpg"
+  },
+  "KX-TGB110CX": {
+    "name": "Điện thoại không dây Panasonic KX-TGB110CX",
+    "model": "KX-TGB110CX",
+    "code": "PBX-PAN-TEL-0024",
+    "brand": "Panasonic",
+    "category": "Phone",
+    "productType": "Điện thoại không dây",
+    "industry": "Tổng đài",
+    "price": 810000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại điện thoại",
+        "Không dây DECT"
+      ],
+      [
+        "Số tay con đi kèm",
+        "1"
+      ],
+      [
+        "Màn hình",
+        "LCD 1.4 inch, đèn nền hổ phách"
+      ],
+      [
+        "Tần số hoạt động",
+        "1.88 – 1.90 GHz"
+      ],
+      [
+        "Số kênh",
+        "120 kênh"
+      ],
+      [
+        "Danh bạ",
+        "50 tên & số"
+      ],
+      [
+        "Hiển thị số gọi đến",
+        "Có (20 số)"
+      ],
+      [
+        "Bộ nhớ gọi đi",
+        "10 số"
+      ],
+      [
+        "Phím gọi nhanh",
+        "2 phím"
+      ],
+      [
+        "Ngôn ngữ",
+        "17 ngôn ngữ"
+      ],
+      [
+        "Báo thức",
+        "Có"
+      ],
+      [
+        "Khóa phím",
+        "Có"
+      ],
+      [
+        "Tắt tiếng",
+        "Có"
+      ],
+      [
+        "Pin",
+        "Ni-MH AAA x2"
+      ],
+      [
+        "Thời gian đàm thoại",
+        "Lên đến 10 giờ"
+      ],
+      [
+        "Thời gian chờ",
+        "Lên đến 200 giờ"
+      ],
+      [
+        "Thời gian sạc",
+        "Khoảng 7 giờ"
+      ],
+      [
+        "Kích thước tay con",
+        "~145 x 48 x 33 mm"
+      ],
+      [
+        "Trọng lượng tay con",
+        "~110 g"
+      ],
+      [
+        "Tính năng khác",
+        "Tìm tay con, phát xạ bằng không"
+      ]
+    ],
+    "description": [
+      "Loại điện thoại: Không dây DECT",
+      "Số tay con đi kèm: 1",
+      "Màn hình: LCD 1.4 inch, đèn nền hổ phách",
+      "Tần số hoạt động: 1.88 – 1.90 GHz",
+      "Số kênh: 120 kênh"
+    ],
+    "link": "/San-pham/tong-dai/Panasonic/phone/kx-tgb110cx/kx-tgb110cx.html",
+    "thumbnail": "/img/tong-dai/Panasonic/phone/kx-tgb110cx/kx-tgb110cx.jpg",
+    "image": "/img/tong-dai/Panasonic/phone/kx-tgb110cx/kx-tgb110cx.jpg"
+  },
+  "KS-13B": {
+    "name": "Remote điều khiển không dây KARASSN KS-13B",
+    "model": "KS-13B",
+    "code": "ALM-KAR-ACC-0010",
+    "brand": "Karassn",
+    "category": "Accessory",
+    "productType": "Phụ kiện báo trộm",
+    "industry": "Báo trộm",
+    "price": 240000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Tần số hoạt động",
+        "433,92 MHz"
+      ],
+      [
+        "Khoảng cách kết nối về trung tâm",
+        "≥ 100 m trong khu vực thông thoáng"
+      ],
+      [
+        "Nguồn cấp",
+        "DC 12V (sử dụng 1 pin 12V 27A)"
+      ],
+      [
+        "Dòng tĩnh",
+        "≤ 5 µA"
+      ],
+      [
+        "Dòng hoạt động",
+        "≤ 10 mA"
+      ],
+      [
+        "Thiết bị tương thích",
+        "Tủ trung tâm báo động PICOTECH, KARASSN và HEYI"
+      ]
+    ],
+    "description": [
+      "Tần số hoạt động: 433,92 MHz",
+      "Khoảng cách kết nối về trung tâm: ≥ 100 m trong khu vực thông thoáng",
+      "Nguồn cấp: DC 12V (sử dụng 1 pin 12V 27A)",
+      "Dòng tĩnh: ≤ 5 µA",
+      "Dòng hoạt động: ≤ 10 mA"
+    ],
+    "specificationsChecked": "2026-12-10",
+    "link": "/San-pham/bao-trom/Karassn/accessory/ks-13b/ks-13b.html",
+    "thumbnail": "/img/bao-trom/Karassn/accessory/ks-13b/ks-13b.jpg",
+    "image": "/img/bao-trom/Karassn/accessory/ks-13b/ks-13b.jpg"
+  },
+  "KS-218T": {
+    "name": "Đầu dò báo trộm hồng ngoại có dây KARASSN KS-218T",
+    "model": "KS-218T",
+    "code": "ALM-KAR-SEN-0003",
+    "brand": "Karassn",
+    "category": "Sensor",
+    "productType": "Cảm biến báo trộm",
+    "industry": "Báo trộm",
+    "price": 520000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại thiết bị",
+        "Đầu dò hồng ngoại kép có dây"
+      ],
+      [
+        "Chức năng cảm biến",
+        "Hồng ngoại kép, chống báo động giả do vật nuôi"
+      ],
+      [
+        "Khoảng cách phát hiện",
+        "8–12 m"
+      ],
+      [
+        "Góc phát hiện",
+        "110°"
+      ],
+      [
+        "Nguồn cấp",
+        "DC 9–15V"
+      ],
+      [
+        "Dòng tĩnh",
+        "≤ 8 mA"
+      ],
+      [
+        "Dòng hoạt động",
+        "≤ 25 mA"
+      ],
+      [
+        "Ngõ ra báo động",
+        "NO/NC"
+      ],
+      [
+        "Độ cao lắp đặt",
+        "2,2 m"
+      ],
+      [
+        "Chức năng Anti-Pet",
+        "Hỗ trợ loại trừ vật nuôi có trọng lượng ≤ 35 kg"
+      ],
+      [
+        "Khả năng tương thích",
+        "Các tủ trung tâm báo động có dây tương thích như PICOTECH, KARASSN, HEYI, Paradox, NetworX…"
+      ]
+    ],
+    "description": [
+      "Loại thiết bị: Đầu dò hồng ngoại kép có dây",
+      "Chức năng cảm biến: Hồng ngoại kép, chống báo động giả do vật nuôi",
+      "Khoảng cách phát hiện: 8–12 m",
+      "Góc phát hiện: 110°",
+      "Nguồn cấp: DC 9–15V"
+    ],
+    "specificationsChecked": "2026-12-10",
+    "link": "/San-pham/bao-trom/Karassn/sensor/ks-218t/ks-218t.html",
+    "thumbnail": "/img/bao-trom/Karassn/sensor/ks-218t/ks-218t.png",
+    "image": "/img/bao-trom/Karassn/sensor/ks-218t/ks-218t.png"
+  },
+  "KS-308XCT": {
+    "name": "Đầu dò hồng ngoại không dây KARASSN KS-308XCT",
+    "model": "KS-308XCT",
+    "code": "ALM-KAR-SEN-0004",
+    "brand": "Karassn",
+    "category": "Sensor",
+    "productType": "Cảm biến báo trộm",
+    "industry": "Báo trộm",
+    "price": 950000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng (không gồm pin kèm theo)",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại thiết bị",
+        "Đầu dò chuyển động hồng ngoại không dây ốp trần"
+      ],
+      [
+        "Tính năng xử lý tín hiệu",
+        "Tự động bù nhiệt độ, chống nhiễu ánh sáng trắng, chống nhiễu EMI"
+      ],
+      [
+        "Tần số radio",
+        "433,92 MHz"
+      ],
+      [
+        "Khoảng cách kết nối về trung tâm",
+        "≥ 400m (khu vực mở, không vật cản)"
+      ],
+      [
+        "Phạm vi phát hiện chuyển động",
+        "Đường kính 6–8m"
+      ],
+      [
+        "Góc dò",
+        "360°"
+      ],
+      [
+        "Dòng điện tĩnh",
+        "≤ 45µA"
+      ],
+      [
+        "Thời gian chờ",
+        "15 tháng"
+      ],
+      [
+        "Công suất phát",
+        "> 40mW"
+      ],
+      [
+        "Độ cao lắp đặt",
+        "3–5m"
+      ],
+      [
+        "Nguồn cấp",
+        "3,6VDC"
+      ],
+      [
+        "Pin sử dụng",
+        "1 pin Lithium ER14250H 1.200mAh, kích thước 1/2AA"
+      ],
+      [
+        "Nhiệt độ làm việc",
+        "-10°C đến +50°C"
+      ],
+      [
+        "Khả năng tương thích",
+        "Kết nối với các tủ báo động PICOTECH, KARASSN và HEYI"
+      ]
+    ],
+    "description": [
+      "Loại thiết bị: Đầu dò chuyển động hồng ngoại không dây ốp trần",
+      "Tính năng xử lý tín hiệu: Tự động bù nhiệt độ, chống nhiễu ánh sáng trắng, chống nhiễu EMI",
+      "Tần số radio: 433,92 MHz",
+      "Khoảng cách kết nối về trung tâm: ≥ 400m (khu vực mở, không vật cản)",
+      "Phạm vi phát hiện chuyển động: Đường kính 6–8m"
+    ],
+    "specificationsChecked": "2026-12-10",
+    "link": "/San-pham/bao-trom/Karassn/sensor/ks-308xct/ks-308xct.html",
+    "thumbnail": "/img/bao-trom/Karassn/sensor/ks-308xct/ks-308xct.png",
+    "image": "/img/bao-trom/Karassn/sensor/ks-308xct/ks-308xct.png"
+  },
+  "KX-TS880": {
+    "name": "Điện thoại Panasonic KX-TS880",
+    "model": "KX-TS880",
+    "code": "PBX-PAN-TEL-0025",
+    "brand": "Panasonic",
+    "category": "Phone",
+    "productType": "Điện thoại bàn",
+    "industry": "Tổng đài",
+    "price": 1180000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Số đường dây",
+        "1"
+      ],
+      [
+        "Màn hình",
+        "LCD 3 dòng"
+      ],
+      [
+        "Danh bạ",
+        "50 số (kèm tên)"
+      ],
+      [
+        "Caller ID",
+        "Có (lưu 50 số)"
+      ],
+      [
+        "Phím gọi nhanh",
+        "20 số"
+      ],
+      [
+        "Quay số nhanh",
+        "10 số"
+      ],
+      [
+        "Quay lại số",
+        "20 số gần nhất"
+      ],
+      [
+        "Tự động quay lại",
+        "Có"
+      ],
+      [
+        "Đàm thoại rảnh tay",
+        "Có (8 mức âm lượng)"
+      ],
+      [
+        "Giữ cuộc gọi",
+        "Có (nhạc chờ)"
+      ],
+      [
+        "Điều chỉnh âm lượng tay nghe",
+        "4 mức"
+      ],
+      [
+        "Âm lượng chuông",
+        "Off / Low / High"
+      ],
+      [
+        "Khóa bàn phím",
+        "Có"
+      ],
+      [
+        "Hạn chế cuộc gọi",
+        "Có"
+      ],
+      [
+        "Hiển thị thời gian",
+        "Có"
+      ],
+      [
+        "Nguồn điện",
+        "3 pin AA + đường dây"
+      ],
+      [
+        "Treo tường",
+        "Có (2 mức nghiêng)"
+      ],
+      [
+        "Kích thước",
+        "172 x 220 x 104 mm"
+      ],
+      [
+        "Trọng lượng",
+        "~720g"
+      ]
+    ],
+    "description": [
+      "Số đường dây: 1",
+      "Màn hình: LCD 3 dòng",
+      "Danh bạ: 50 số (kèm tên)",
+      "Caller ID: Có (lưu 50 số)",
+      "Phím gọi nhanh: 20 số"
+    ],
+    "link": "/San-pham/tong-dai/Panasonic/phone/kx-ts880/kx-ts880.html",
+    "thumbnail": "/img/tong-dai/Panasonic/phone/kx-ts880/kx-ts880.jpg",
+    "image": "/img/tong-dai/Panasonic/phone/kx-ts880/kx-ts880.jpg"
+  },
+  "KX-TS580": {
+    "name": "Điện thoại Panasonic KX-TS580",
+    "model": "KX-TS580",
+    "code": "PBX-PAN-TEL-0026",
+    "brand": "Panasonic",
+    "category": "Phone",
+    "productType": "Điện thoại bàn",
+    "industry": "Tổng đài",
+    "price": 970000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại thiết bị",
+        "Điện thoại bàn analog"
+      ],
+      [
+        "Màn hình",
+        "LCD 2 dòng"
+      ],
+      [
+        "Hiển thị số gọi đến/đi",
+        "Có"
+      ],
+      [
+        "Bộ nhớ cuộc gọi đến",
+        "50 số"
+      ],
+      [
+        "Bộ nhớ cuộc gọi đi",
+        "20 số"
+      ],
+      [
+        "Danh bạ",
+        "50 tên & số"
+      ],
+      [
+        "Đàm thoại rảnh tay",
+        "Có (Speakerphone)"
+      ],
+      [
+        "Phím điều hướng",
+        "Có (Navigator)"
+      ],
+      [
+        "Giữ cuộc gọi",
+        "Có (nhạc chờ)"
+      ],
+      [
+        "Khóa bàn phím",
+        "Có (mật khẩu)"
+      ],
+      [
+        "Gọi lại số gần nhất",
+        "Có"
+      ],
+      [
+        "Màu sắc",
+        "Trắng / Đen / Xanh"
+      ],
+      [
+        "Kích thước",
+        "190 x 196 x 95 mm"
+      ],
+      [
+        "Trọng lượng",
+        "~620 g"
+      ]
+    ],
+    "description": [
+      "Loại thiết bị: Điện thoại bàn analog",
+      "Màn hình: LCD 2 dòng",
+      "Hiển thị số gọi đến/đi: Có",
+      "Bộ nhớ cuộc gọi đến: 50 số",
+      "Bộ nhớ cuộc gọi đi: 20 số"
+    ],
+    "link": "/San-pham/tong-dai/Panasonic/phone/kx-ts580/kx-ts580.html",
+    "thumbnail": "/img/tong-dai/Panasonic/phone/kx-ts580/kx-ts580.jpg",
+    "image": "/img/tong-dai/Panasonic/phone/kx-ts580/kx-ts580.jpg"
+  },
+  "KX-TS560": {
+    "name": "Điện thoại Panasonic KX-TS560",
+    "model": "KX-TS560",
+    "code": "PBX-PAN-TEL-0027",
+    "brand": "Panasonic",
+    "category": "Phone",
+    "productType": "Điện thoại bàn",
+    "industry": "Tổng đài",
+    "price": 780000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại thiết bị",
+        "Điện thoại bàn analog"
+      ],
+      [
+        "Màn hình",
+        "LCD"
+      ],
+      [
+        "Hiển thị số gọi đến",
+        "Có"
+      ],
+      [
+        "Bộ nhớ Caller ID",
+        "50 số"
+      ],
+      [
+        "Bộ nhớ gọi đi",
+        "20 số"
+      ],
+      [
+        "Danh bạ",
+        "50 tên & số"
+      ],
+      [
+        "Phím điều hướng",
+        "Có (Navigator)"
+      ],
+      [
+        "Giữ cuộc gọi",
+        "Có (nhạc chờ)"
+      ],
+      [
+        "Khóa bàn phím",
+        "Có (mật khẩu)"
+      ],
+      [
+        "Gọi lại số gần nhất",
+        "Có"
+      ],
+      [
+        "Màu sắc",
+        "Trắng / Đen / Xanh"
+      ]
+    ],
+    "description": [
+      "Loại thiết bị: Điện thoại bàn analog",
+      "Màn hình: LCD",
+      "Hiển thị số gọi đến: Có",
+      "Bộ nhớ Caller ID: 50 số",
+      "Bộ nhớ gọi đi: 20 số"
+    ],
+    "link": "/San-pham/tong-dai/Panasonic/phone/kx-ts560/kx-ts560.html",
+    "thumbnail": "/img/tong-dai/Panasonic/phone/kx-ts560/kx-ts560.jpg",
+    "image": "/img/tong-dai/Panasonic/phone/kx-ts560/kx-ts560.jpg"
+  },
+  "KS-21AW": {
+    "name": "Công tắc từ không dây KARASSN KS-21AW",
+    "model": "KS-21AW",
+    "code": "ALM-KAR-SEN-0005",
+    "brand": "Karassn",
+    "category": "Sensor",
+    "productType": "Cảm biến báo trộm",
+    "industry": "Báo trộm",
+    "price": 190000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại thiết bị",
+        "Công tắc từ cửa không dây"
+      ],
+      [
+        "Tần số hoạt động",
+        "433,92MHz"
+      ],
+      [
+        "Khoảng cách kết nối về trung tâm",
+        "≥ 100m (trong khu vực thông thoáng)"
+      ],
+      [
+        "Nguồn cấp",
+        "DC 12V, sử dụng 1 pin 12V 23A"
+      ],
+      [
+        "Dòng tĩnh",
+        "≤ 5µA"
+      ],
+      [
+        "Dòng hoạt động",
+        "≤ 16,5mA"
+      ],
+      [
+        "Khả năng tương thích",
+        "Các tủ trung tâm báo động PICOTECH và KARASSN"
+      ]
+    ],
+    "description": [
+      "Loại thiết bị: Công tắc từ cửa không dây",
+      "Tần số hoạt động: 433,92MHz",
+      "Khoảng cách kết nối về trung tâm: ≥ 100m (trong khu vực thông thoáng)",
+      "Nguồn cấp: DC 12V, sử dụng 1 pin 12V 23A",
+      "Dòng tĩnh: ≤ 5µA"
+    ],
+    "specificationsChecked": "2026-12-10",
+    "link": "/San-pham/bao-trom/Karassn/sensor/ks-21aw/ks-21aw.html",
+    "thumbnail": "/img/bao-trom/Karassn/sensor/ks-21aw/ks-21aw.jpg",
+    "image": "/img/bao-trom/Karassn/sensor/ks-21aw/ks-21aw.jpg"
+  },
+  "KS-208T": {
+    "name": "Đầu dò hồng ngoại có dây Karassn KS-208T",
+    "model": "KS-208T",
+    "code": "ALM-KAR-SEN-0006",
+    "brand": "Karassn",
+    "category": "Sensor",
+    "productType": "Cảm biến báo trộm",
+    "industry": "Báo trộm",
+    "price": 930000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại thiết bị",
+        "Đầu dò hồng ngoại kép có dây"
+      ],
+      [
+        "Công nghệ xử lý",
+        "Chip xử lý kỹ thuật số thông minh (Digital)"
+      ],
+      [
+        "Khoảng cách phát hiện",
+        "8–12 m"
+      ],
+      [
+        "Góc phát hiện",
+        "110°"
+      ],
+      [
+        "Nguồn cấp",
+        "DC 9.6–15V"
+      ],
+      [
+        "Dòng tĩnh",
+        "≤ 8 mA"
+      ],
+      [
+        "Dòng hoạt động",
+        "≤ 20 mA"
+      ],
+      [
+        "Ngõ ra báo động",
+        "NO/NC"
+      ],
+      [
+        "Chức năng Anti-Pet",
+        "Hỗ trợ hạn chế báo động giả do vật nuôi có trọng lượng ≤ 10 kg"
+      ],
+      [
+        "Khả năng tương thích",
+        "Kết nối với các tủ báo động PICOTECH và KARASSN"
+      ]
+    ],
+    "description": [
+      "Loại thiết bị: Đầu dò hồng ngoại kép có dây",
+      "Công nghệ xử lý: Chip xử lý kỹ thuật số thông minh (Digital)",
+      "Khoảng cách phát hiện: 8–12 m",
+      "Góc phát hiện: 110°",
+      "Nguồn cấp: DC 9.6–15V"
+    ],
+    "specificationsChecked": "2026-12-10",
+    "link": "/San-pham/bao-trom/Karassn/sensor/ks-208t/ks-208t.html",
+    "thumbnail": "/img/bao-trom/Karassn/sensor/ks-208t/ks-208t.jpg",
+    "image": "/img/bao-trom/Karassn/sensor/ks-208t/ks-208t.jpg"
+  },
+  "KX-TSC11": {
+    "name": "Điện thoại Panasonic KX-TSC11",
+    "model": "KX-TSC11",
+    "code": "PBX-PAN-TEL-0028",
+    "brand": "Panasonic",
+    "category": "Phone",
+    "productType": "Điện thoại bàn",
+    "industry": "Tổng đài",
+    "price": 640000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại thiết bị",
+        "Điện thoại bàn analog"
+      ],
+      [
+        "Số đường dây",
+        "1"
+      ],
+      [
+        "Màn hình",
+        "LCD 2 dòng"
+      ],
+      [
+        "Hiển thị thời gian",
+        "Có"
+      ],
+      [
+        "Caller ID",
+        "Có (lưu 50 số)"
+      ],
+      [
+        "Danh bạ",
+        "50 tên & số"
+      ],
+      [
+        "Bộ nhớ quay lại",
+        "20 số"
+      ],
+      [
+        "Quay lại nhanh",
+        "Có"
+      ],
+      [
+        "Phím điều hướng",
+        "Có (Navigator)"
+      ],
+      [
+        "Âm lượng tay nghe",
+        "4 mức"
+      ],
+      [
+        "Âm lượng chuông",
+        "Off / Low / High"
+      ],
+      [
+        "Khóa bàn phím",
+        "Có"
+      ],
+      [
+        "Hạn chế cuộc gọi",
+        "Có"
+      ],
+      [
+        "Chế độ quay số",
+        "Tone / Pulse"
+      ],
+      [
+        "Tạm dừng quay số",
+        "Có (3.5s)"
+      ],
+      [
+        "Nguồn điện",
+        "3 pin AA + đường dây"
+      ],
+      [
+        "Kích thước",
+        "150 x 200 x 96 mm"
+      ],
+      [
+        "Trọng lượng",
+        "~550 g"
+      ]
+    ],
+    "description": [
+      "Loại thiết bị: Điện thoại bàn analog",
+      "Số đường dây: 1",
+      "Màn hình: LCD 2 dòng",
+      "Hiển thị thời gian: Có",
+      "Caller ID: Có (lưu 50 số)"
+    ],
+    "link": "/San-pham/tong-dai/Panasonic/phone/kx-tsc11/kx-tsc11.html",
+    "thumbnail": "/img/tong-dai/Panasonic/phone/kx-tsc11/kx-tsc11.jpg",
+    "image": "/img/tong-dai/Panasonic/phone/kx-tsc11/kx-tsc11.jpg"
+  },
+  "KX-TS500": {
+    "name": "Điện thoại Panasonic KX-TS500",
+    "model": "KX-TS500",
+    "code": "PBX-PAN-TEL-0029",
+    "brand": "Panasonic",
+    "category": "Phone",
+    "productType": "Điện thoại bàn",
+    "industry": "Tổng đài",
+    "price": 330000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại thiết bị",
+        "Điện thoại bàn analog"
+      ],
+      [
+        "Số đường dây",
+        "1"
+      ],
+      [
+        "Gọi lại số",
+        "1 số gần nhất"
+      ],
+      [
+        "Quay lại nhanh",
+        "Có"
+      ],
+      [
+        "Điều chỉnh âm lượng tay nghe",
+        "4 mức"
+      ],
+      [
+        "Âm lượng chuông",
+        "Off / Low / High"
+      ],
+      [
+        "Chế độ quay số",
+        "Tone / Pulse"
+      ],
+      [
+        "Thời gian Flash",
+        "600 ms"
+      ],
+      [
+        "Nguồn điện",
+        "Từ đường dây"
+      ],
+      [
+        "Treo tường",
+        "Có"
+      ],
+      [
+        "Kích thước",
+        "150 x 200 x 96 mm"
+      ],
+      [
+        "Trọng lượng",
+        "~475 g"
+      ],
+      [
+        "Màu sắc",
+        "Trắng / Đen / Xanh dương / Đỏ / Xám"
+      ]
+    ],
+    "description": [
+      "Loại thiết bị: Điện thoại bàn analog",
+      "Số đường dây: 1",
+      "Gọi lại số: 1 số gần nhất",
+      "Quay lại nhanh: Có",
+      "Điều chỉnh âm lượng tay nghe: 4 mức"
+    ],
+    "link": "/San-pham/tong-dai/Panasonic/phone/kx-ts500/kx-ts500.html",
+    "thumbnail": "/img/tong-dai/Panasonic/phone/kx-ts500/kx-ts500.jpg",
+    "image": "/img/tong-dai/Panasonic/phone/kx-ts500/kx-ts500.jpg"
   }
 }

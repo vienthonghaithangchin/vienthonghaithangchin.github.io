@@ -10889,5 +10889,5245 @@
     "link": "/San-pham/Camera/Camera-Hikvision/Bullet/ds-2cd2t83g3-4li2uy/ds-2cd2t83g3-4li2uy.html",
     "thumbnail": "/img/Camera/Camera-Hikvision/Bullet/ds-2cd2t83g3-4li2uy/ds-2cd2t83g3-4li2uy.jpg",
     "image": "/img/Camera/Camera-Hikvision/Bullet/ds-2cd2t83g3-4li2uy/ds-2cd2t83g3-4li2uy.jpg"
+  },
+  "C1300-16XTS": {
+    "name": "8x10G copper, 8x10G SFP+ Switch Cisco C1300-16XTS",
+    "model": "C1300-16XTS",
+    "code": "NET-CIS-SWT-0070",
+    "brand": "Cisco",
+    "category": "Switch",
+    "productType": "Switch mạng",
+    "industry": "Thiết bị mạng",
+    "price": 73330000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại thiết bị",
+        "Switch quản lý Layer 3"
+      ],
+      [
+        "Cổng Ethernet 10GBASE-T",
+        "8 cổng 10 Gbps"
+      ],
+      [
+        "Cổng quang SFP+",
+        "8 cổng 10 Gbps"
+      ],
+      [
+        "Cổng quản lý OOB",
+        "1 cổng Gigabit Ethernet"
+      ],
+      [
+        "Tổng số cổng hệ thống",
+        "17 cổng (không bao gồm cổng console)"
+      ],
+      [
+        "Switching Capacity",
+        "320 Gbps"
+      ],
+      [
+        "Forwarding Rate",
+        "238,1 Mpps (gói tin 64 byte)"
+      ],
+      [
+        "Bộ nhớ đệm gói tin",
+        "3MB"
+      ],
+      [
+        "Bảng địa chỉ MAC",
+        "32.000 địa chỉ"
+      ],
+      [
+        "Khả năng VLAN",
+        "Tối đa 4.094 VLAN"
+      ],
+      [
+        "Định tuyến Layer 3",
+        "IPv4, IPv6, Static Routing, RIP v2"
+      ],
+      [
+        "Khả năng Stacking",
+        "Tối đa 8 Switch, quản lý tối đa 400 cổng"
+      ],
+      [
+        "Bộ nhớ DRAM",
+        "1 GB DDR4"
+      ],
+      [
+        "Bộ nhớ Flash",
+        "512MB SLC"
+      ],
+      [
+        "Nguồn điện",
+        "100–240VAC, 50–60Hz, nguồn tích hợp"
+      ],
+      [
+        "Công suất tiêu thụ hệ thống",
+        "33,36W (110V); 35,2W (220V)"
+      ],
+      [
+        "Kích thước (W x D x H)",
+        "268 x 300 x 43,94 mm"
+      ],
+      [
+        "Trọng lượng",
+        "2,68 kg"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-5°C đến 50°C"
+      ],
+      [
+        "Độ ồn",
+        "28,7 dBA (ở 25°C)"
+      ]
+    ],
+    "description": [
+      "Cổng Ethernet 10GBASE-T: 8 cổng 10 Gbps",
+      "Cổng quang SFP+: 8 cổng 10 Gbps",
+      "Cổng quản lý OOB: 1 cổng Gigabit Ethernet",
+      "Công suất tiêu thụ hệ thống: 33,36W (110V); 35,2W (220V)",
+      "Loại thiết bị: Switch quản lý Layer 3"
+    ],
+    "link": "/San-pham/thiet-bi-mang/Cisco/Switch/c1300-16xts/c1300-16xts.html",
+    "image": "/img/thiet-bi-mang/Cisco/Switch/c1300-16xts/c1300-16xts.jpg",
+    "thumbnail": "/img/thiet-bi-mang/Cisco/Switch/c1300-16xts/c1300-16xts.jpg"
+  },
+  "C1300-24FP-4X": {
+    "name": "24-Port GE PoE Switch Cisco C1300-24FP-4X",
+    "model": "C1300-24FP-4X",
+    "code": "NET-CIS-SWT-0071",
+    "brand": "Cisco",
+    "category": "Switch",
+    "productType": "Switch PoE",
+    "industry": "Thiết bị mạng",
+    "price": 46170000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại thiết bị",
+        "Switch quản lý Layer 3"
+      ],
+      [
+        "Cổng Ethernet RJ45",
+        "24 x 10/100/1000 Mbps"
+      ],
+      [
+        "Cổng uplink",
+        "4 x 10G SFP+"
+      ],
+      [
+        "Chuẩn PoE",
+        "IEEE 802.3af, IEEE 802.3at (PoE+)"
+      ],
+      [
+        "Công suất PoE tối đa mỗi cổng",
+        "30W"
+      ],
+      [
+        "Tổng công suất PoE",
+        "375W"
+      ],
+      [
+        "Băng thông chuyển mạch",
+        "128 Gbps"
+      ],
+      [
+        "Tốc độ chuyển tiếp gói tin",
+        "95,23 Mpps (gói tin 64 byte)"
+      ],
+      [
+        "Bộ nhớ đệm gói tin",
+        "1,5 MB"
+      ],
+      [
+        "Bảng địa chỉ MAC",
+        "32.000 địa chỉ"
+      ],
+      [
+        "Hỗ trợ Jumbo Frame",
+        "Tối đa 9.000 byte"
+      ],
+      [
+        "Định tuyến Layer 3",
+        "IPv4, IPv6, RIP v2, Static Routing, PBR"
+      ],
+      [
+        "Hỗ trợ VLAN",
+        "Tối đa 4.094 VLAN"
+      ],
+      [
+        "Tính năng bảo mật",
+        "ACL, IEEE 802.1X, DHCP Snooping, IP Source Guard, Dynamic ARP Inspection"
+      ],
+      [
+        "Khả năng xếp chồng",
+        "Tối đa 8 switch"
+      ],
+      [
+        "Bộ nhớ RAM",
+        "1 GB DDR4"
+      ],
+      [
+        "Bộ nhớ Flash",
+        "512 MB"
+      ],
+      [
+        "Cổng quản trị",
+        "RJ-45 Console, USB Type-C"
+      ],
+      [
+        "Nguồn điện",
+        "100–240V AC, 50–60Hz"
+      ],
+      [
+        "Công suất tiêu thụ tối đa",
+        "40,9W (không tải PoE); 454,2W (có tải PoE tại 110V)"
+      ],
+      [
+        "Kích thước (W x D x H)",
+        "444,3 x 350 x 43,94 mm"
+      ],
+      [
+        "Trọng lượng",
+        "4,92 kg"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-5°C đến 50°C"
+      ]
+    ],
+    "description": [
+      "Cổng Ethernet RJ45: 24 x 10/100/1000 Mbps",
+      "Cổng uplink: 4 x 10G SFP+",
+      "Công suất PoE tối đa mỗi cổng: 30W",
+      "Cổng quản trị: RJ-45 Console, USB Type-C",
+      "Công suất tiêu thụ tối đa: 40,9W (không tải PoE); 454,2W (có tải PoE tại 110V)"
+    ],
+    "link": "/San-pham/thiet-bi-mang/Cisco/Switch/c1300-24fp-4x/c1300-24fp-4x.html",
+    "image": "/img/thiet-bi-mang/Cisco/Switch/c1300-24fp-4x/c1300-24fp-4x.jpg",
+    "thumbnail": "/img/thiet-bi-mang/Cisco/Switch/c1300-24fp-4x/c1300-24fp-4x.jpg"
+  },
+  "C1200-48P-4X": {
+    "name": "48-Port GE PoE Switch Cisco C1200-48P-4X",
+    "model": "C1200-48P-4X",
+    "code": "NET-CIS-SWT-0072",
+    "brand": "Cisco",
+    "category": "Switch",
+    "productType": "Switch PoE",
+    "industry": "Thiết bị mạng",
+    "price": 34430000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại thiết bị",
+        "Switch quản lý Layer 3"
+      ],
+      [
+        "Cổng Ethernet",
+        "48 × RJ-45 Gigabit Ethernet 10/100/1000 Mbps"
+      ],
+      [
+        "Cổng uplink",
+        "4 × SFP+ 10 Gigabit Ethernet"
+      ],
+      [
+        "Chuẩn PoE",
+        "IEEE 802.3af / IEEE 802.3at (PoE/PoE+)"
+      ],
+      [
+        "Số cổng hỗ trợ PoE",
+        "48 cổng"
+      ],
+      [
+        "Tổng công suất PoE",
+        "375W"
+      ],
+      [
+        "Công suất PoE tối đa mỗi cổng",
+        "30W"
+      ],
+      [
+        "Băng thông chuyển mạch",
+        "176 Gbps"
+      ],
+      [
+        "Tốc độ chuyển tiếp gói tin",
+        "130,94 Mpps (gói tin 64 byte)"
+      ],
+      [
+        "Tính năng Layer 3",
+        "Định tuyến IPv4/IPv6, Static Routing"
+      ],
+      [
+        "Hỗ trợ VLAN",
+        "Tối đa 255 VLAN hoạt động đồng thời"
+      ],
+      [
+        "Bảng địa chỉ MAC",
+        "8.000 địa chỉ"
+      ],
+      [
+        "Bộ nhớ đệm gói tin",
+        "3 MB"
+      ],
+      [
+        "Bộ nhớ Flash / RAM",
+        "512 MB / 1 GB DDR4"
+      ],
+      [
+        "CPU",
+        "ARM lõi kép 1,4 GHz"
+      ],
+      [
+        "Nguồn điện",
+        "100–240V AC, 50–60Hz, nguồn tích hợp"
+      ],
+      [
+        "Công suất tiêu thụ tối đa (không tính PoE)",
+        "47,44W (110V) / 47,03W (220V)"
+      ],
+      [
+        "Kích thước (W × D × H)",
+        "445 × 350 × 44 mm"
+      ],
+      [
+        "Trọng lượng",
+        "5,43 kg"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-5°C đến 50°C"
+      ]
+    ],
+    "description": [
+      "Cổng Ethernet: 48 × RJ-45 Gigabit Ethernet 10/100/1000 Mbps",
+      "Cổng uplink: 4 × SFP+ 10 Gigabit Ethernet",
+      "Số cổng hỗ trợ PoE: 48 cổng",
+      "Công suất PoE tối đa mỗi cổng: 30W",
+      "Công suất tiêu thụ tối đa (không tính PoE): 47,44W (110V) / 47,03W (220V)"
+    ],
+    "link": "/San-pham/thiet-bi-mang/Cisco/Switch/c1200-48p-4x/c1200-48p-4x.html",
+    "image": "/img/thiet-bi-mang/Cisco/Switch/c1200-48p-4x/c1200-48p-4x.jpg",
+    "thumbnail": "/img/thiet-bi-mang/Cisco/Switch/c1200-48p-4x/c1200-48p-4x.jpg"
+  },
+  "C1200-24FP-4X": {
+    "name": "24-Port GE PoE Switch Cisco C1200-24FP-4X",
+    "model": "C1200-24FP-4X",
+    "code": "NET-CIS-SWT-0073",
+    "brand": "Cisco",
+    "category": "Switch",
+    "productType": "Switch PoE",
+    "industry": "Thiết bị mạng",
+    "price": 28600000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại thiết bị",
+        "Switch quản lý Layer 3"
+      ],
+      [
+        "Tổng số cổng mạng",
+        "28 cổng"
+      ],
+      [
+        "Cổng Ethernet",
+        "24 × RJ-45 Gigabit Ethernet 10/100/1000 Mbps"
+      ],
+      [
+        "Cổng uplink",
+        "4 × SFP+ 10 Gigabit Ethernet"
+      ],
+      [
+        "Chuẩn PoE",
+        "IEEE 802.3af / 802.3at (PoE/PoE+)"
+      ],
+      [
+        "Công suất PoE",
+        "375W"
+      ],
+      [
+        "Công suất PoE tối đa mỗi cổng",
+        "30W"
+      ],
+      [
+        "Băng thông chuyển mạch",
+        "128 Gbps"
+      ],
+      [
+        "Tốc độ chuyển tiếp gói tin",
+        "95,23 Mpps (gói tin 64 byte)"
+      ],
+      [
+        "Tính năng Layer 3",
+        "Định tuyến IPv4/IPv6, Static Routing"
+      ],
+      [
+        "Hỗ trợ VLAN",
+        "Tối đa 255 VLAN hoạt động đồng thời"
+      ],
+      [
+        "Bảng địa chỉ MAC",
+        "8.000 địa chỉ"
+      ],
+      [
+        "Bộ nhớ đệm gói tin",
+        "1,5 MB"
+      ],
+      [
+        "Bộ nhớ Flash / RAM",
+        "512 MB / 1 GB DDR4"
+      ],
+      [
+        "CPU",
+        "ARM lõi kép 1,4 GHz"
+      ],
+      [
+        "Nguồn điện",
+        "100–240V AC, 50–60Hz, nguồn tích hợp"
+      ],
+      [
+        "Kích thước (W × D × H)",
+        "445 × 345 × 44 mm"
+      ],
+      [
+        "Trọng lượng",
+        "4,6 kg"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-5°C đến 50°C"
+      ]
+    ],
+    "description": [
+      "Cổng Ethernet: 24 × RJ-45 Gigabit Ethernet 10/100/1000 Mbps",
+      "Cổng uplink: 4 × SFP+ 10 Gigabit Ethernet",
+      "Công suất PoE: 375W",
+      "Công suất PoE tối đa mỗi cổng: 30W",
+      "Loại thiết bị: Switch quản lý Layer 3"
+    ],
+    "link": "/San-pham/thiet-bi-mang/Cisco/Switch/c1200-24fp-4x/c1200-24fp-4x.html",
+    "image": "/img/thiet-bi-mang/Cisco/Switch/c1200-24fp-4x/c1200-24fp-4x.jpg",
+    "thumbnail": "/img/thiet-bi-mang/Cisco/Switch/c1200-24fp-4x/c1200-24fp-4x.jpg"
+  },
+  "GWN7713P": {
+    "name": "24-Port GE PoE Switch Grandstream GWN7713P",
+    "model": "GWN7713P",
+    "code": "NET-GRA-SWT-0013",
+    "brand": "Grandstream",
+    "category": "Switch",
+    "productType": "Switch PoE",
+    "industry": "Thiết bị mạng",
+    "price": 7070000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại thiết bị",
+        "Switch Layer 2 Lite Managed PoE"
+      ],
+      [
+        "Cổng Gigabit Ethernet",
+        "24 × 1GbE"
+      ],
+      [
+        "Cổng quang SFP",
+        "4 × 1G SFP"
+      ],
+      [
+        "Cổng PoE",
+        "24 cổng RJ45"
+      ],
+      [
+        "Chuẩn PoE",
+        "IEEE 802.3af/at"
+      ],
+      [
+        "Công suất PoE tối đa mỗi cổng",
+        "30W"
+      ],
+      [
+        "Tổng công suất PoE",
+        "250W"
+      ],
+      [
+        "Switching Capacity",
+        "56 Gbps"
+      ],
+      [
+        "Total Non-blocking Throughput",
+        "28 Gbps"
+      ],
+      [
+        "Forwarding Rate",
+        "41.664 Mpps"
+      ],
+      [
+        "Bộ nhớ Flash",
+        "16MB NOR Flash"
+      ],
+      [
+        "Bộ nhớ RAM",
+        "256KB SRAM"
+      ],
+      [
+        "Bộ xử lý",
+        "Single-Core 500MHz N10 CPU"
+      ],
+      [
+        "Giao thức quản lý",
+        "SNMPv1/v2c, LLDP"
+      ],
+      [
+        "Tính năng Layer 2",
+        "VLAN, Voice VLAN, STP/RSTP, Link Aggregation, IGMP Snooping, QoS"
+      ],
+      [
+        "Nguồn điện đầu vào",
+        "100–240V AC, 50/60Hz"
+      ],
+      [
+        "Công suất tiêu thụ tối đa",
+        "16.28W (Full Load); 297W (PoE 250W)"
+      ],
+      [
+        "Kích thước thiết bị (D × R × C)",
+        "440 × 200 × 44 mm"
+      ],
+      [
+        "Trọng lượng thiết bị",
+        "2.7kg"
+      ],
+      [
+        "Quạt làm mát",
+        "1 quạt cố định"
+      ],
+      [
+        "Kiểu lắp đặt",
+        "Đặt bàn, treo tường hoặc lắp tủ rack"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "0°C đến 45°C"
+      ]
+    ],
+    "description": [
+      "Cổng Gigabit Ethernet: 24 × 1GbE",
+      "Cổng quang SFP: 4 × 1G SFP",
+      "Cổng PoE: 24 cổng RJ45",
+      "Công suất PoE tối đa mỗi cổng: 30W",
+      "Công suất tiêu thụ tối đa: 16.28W (Full Load); 297W (PoE 250W)"
+    ],
+    "link": "/San-pham/thiet-bi-mang/Grandstream/Switch/gwn7713p/gwn7713p.html",
+    "image": "/img/thiet-bi-mang/Grandstream/Switch/gwn7713p/gwn7713p.jpg",
+    "thumbnail": "/img/thiet-bi-mang/Grandstream/Switch/gwn7713p/gwn7713p.jpg"
+  },
+  "GWN7712P": {
+    "name": "16-Port GE PoE Switch Grandstream GWN7712P",
+    "model": "GWN7712P",
+    "code": "NET-GRA-SWT-0014",
+    "brand": "Grandstream",
+    "category": "Switch",
+    "productType": "Switch PoE",
+    "industry": "Thiết bị mạng",
+    "price": 4990000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại thiết bị",
+        "Switch Layer 2 Lite Managed PoE"
+      ],
+      [
+        "Cổng Gigabit Ethernet",
+        "16 × 1GbE"
+      ],
+      [
+        "Cổng quang SFP",
+        "2 × 1G SFP"
+      ],
+      [
+        "Cổng PoE",
+        "16 cổng RJ45"
+      ],
+      [
+        "Chuẩn PoE",
+        "IEEE 802.3af/at"
+      ],
+      [
+        "Công suất PoE tối đa mỗi cổng",
+        "30W"
+      ],
+      [
+        "Tổng công suất PoE",
+        "130W"
+      ],
+      [
+        "Switching Capacity",
+        "36 Gbps"
+      ],
+      [
+        "Forwarding Rate",
+        "26.784 Mpps"
+      ],
+      [
+        "Total Non-blocking Throughput",
+        "18 Gbps"
+      ],
+      [
+        "Bộ nhớ Flash",
+        "16MB NOR Flash"
+      ],
+      [
+        "Bộ nhớ RAM",
+        "256KB SRAM"
+      ],
+      [
+        "Bộ xử lý",
+        "Single-Core 500MHz N10 CPU"
+      ],
+      [
+        "Giao thức quản lý",
+        "SNMPv1/v2c, LLDP"
+      ],
+      [
+        "Tính năng Layer 2",
+        "VLAN, Voice VLAN, STP/RSTP, Link Aggregation, IGMP Snooping, QoS"
+      ],
+      [
+        "Nguồn điện đầu vào",
+        "100–240V AC, 50/60Hz"
+      ],
+      [
+        "Công suất tiêu thụ tối đa",
+        "9W (Full Load); 171.2W (PoE 130W)"
+      ],
+      [
+        "Kích thước thiết bị (D × R × C)",
+        "440 × 200 × 44 mm"
+      ],
+      [
+        "Trọng lượng thiết bị",
+        "2.43kg"
+      ],
+      [
+        "Kiểu lắp đặt",
+        "Đặt bàn, treo tường hoặc lắp tủ rack"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "0°C đến 45°C"
+      ]
+    ],
+    "description": [
+      "Cổng Gigabit Ethernet: 16 × 1GbE",
+      "Cổng quang SFP: 2 × 1G SFP",
+      "Cổng PoE: 16 cổng RJ45",
+      "Công suất PoE tối đa mỗi cổng: 30W",
+      "Công suất tiêu thụ tối đa: 9W (Full Load); 171.2W (PoE 130W)"
+    ],
+    "link": "/San-pham/thiet-bi-mang/Grandstream/Switch/gwn7712p/gwn7712p.html",
+    "image": "/img/thiet-bi-mang/Grandstream/Switch/gwn7712p/gwn7712p.jpg",
+    "thumbnail": "/img/thiet-bi-mang/Grandstream/Switch/gwn7712p/gwn7712p.jpg"
+  },
+  "DH-IPC-HDW2449TM-S-IL": {
+    "name": "Camera IP 4MP DAHUA DH-IPC-HDW2449TM-S-IL",
+    "model": "DH-IPC-HDW2449TM-S-IL",
+    "code": "CAM-DAH-DOM-0122",
+    "brand": "Dahua",
+    "category": "Dome",
+    "productType": "Camera Dome IP",
+    "industry": "Camera giám sát",
+    "price": 1970000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "36 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại camera",
+        "Camera IP bán cầu cố định"
+      ],
+      [
+        "Cảm biến hình ảnh",
+        "1/2.9\" CMOS"
+      ],
+      [
+        "Độ phân giải tối đa",
+        "4 MP (2688 × 1520)"
+      ],
+      [
+        "Ống kính",
+        "Cố định 2.8 mm hoặc 3.6 mm, F1.6"
+      ],
+      [
+        "Góc quan sát",
+        "2.8 mm: ngang 95°, dọc 52°, chéo 114°; 3.6 mm: ngang 78°, dọc 41°, chéo 94°"
+      ],
+      [
+        "Tầm chiếu sáng",
+        "Hồng ngoại 30m; đèn ánh sáng ấm 30m"
+      ],
+      [
+        "Chuẩn nén video",
+        "H.264H; H.265; H.264; H.264B; MJPEG (chỉ hỗ trợ luồng phụ)"
+      ],
+      [
+        "Tốc độ khung hình",
+        "Luồng chính 2688 × 1520@20 fps; 2560 × 1440@25/30 fps"
+      ],
+      [
+        "Hỗ trợ âm thanh",
+        "Mic tích hợp"
+      ],
+      [
+        "Tính năng hình ảnh",
+        "Chống ngược sáng WDR 120dB, BLC, HLC, 3DNR, che vuùng riêng tư, phát hiện chuyển động"
+      ],
+      [
+        "Cổng mạng",
+        "1 × RJ-45 10/100 Mbps"
+      ],
+      [
+        "Lưu trữ",
+        "Khe cắm thẻ nhớ MicroSD tối đa 256 GB; FTP; SFTP"
+      ],
+      [
+        "Nguồn cấp",
+        "12VDC / PoE (802.3af)"
+      ],
+      [
+        "Công suất tiêu thụ",
+        "Cơ bản 2.1W (12VDC); 2.5W (PoE)"
+      ],
+      [
+        "Công suất tối đa",
+        "4.4W (12VDC); 5.2W (PoE)"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-40°C đến +60°C, độ ẩm: Tối đa 95%"
+      ],
+      [
+        "Chuẩn bảo vệ",
+        "IP67 (chống bụi, nước)"
+      ],
+      [
+        "Chất liệu vỏ",
+        "Lõi kim loại; nắp kim loại; vòng trang trí bằng nhựa"
+      ],
+      [
+        "Kích thước",
+        "Đường kính 121.9 mm × cao 99.1 mm"
+      ],
+      [
+        "Trọng lượng",
+        "0.46kg"
+      ]
+    ],
+    "resolution": "4MP",
+    "description": [
+      "Độ phân giải tối đa: 4 MP (2688 × 1520)",
+      "Tầm chiếu sáng: Hồng ngoại 30m; đèn ánh sáng ấm 30m",
+      "Cổng mạng: 1 × RJ-45 10/100 Mbps",
+      "Lưu trữ: Khe cắm thẻ nhớ MicroSD tối đa 256 GB; FTP; SFTP",
+      "Nguồn cấp: 12VDC / PoE (802.3af)"
+    ],
+    "link": "/San-pham/Camera/Camera-Dahua/Dome/dh-ipc-hdw2449tm-s-il/dh-ipc-hdw2449tm-s-il.html",
+    "image": "/img/Camera/Camera-Dahua/Dome/dh-ipc-hdw2449tm-s-il/dh-ipc-hdw2449tm-s-il.jpg",
+    "thumbnail": "/img/Camera/Camera-Dahua/Dome/dh-ipc-hdw2449tm-s-il/dh-ipc-hdw2449tm-s-il.jpg"
+  },
+  "VigorSwitch Q2121x": {
+    "name": "8-Port 2.5GbE L2+ Switch Draytek VigorSwitch Q2121x",
+    "model": "VigorSwitch Q2121x",
+    "code": "NET-DRA-SWT-0011",
+    "brand": "DrayTek",
+    "category": "Switch",
+    "productType": "Switch mạng",
+    "industry": "Thiết bị mạng",
+    "price": 7400000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại thiết bị",
+        "Switch quản lý Layer 2+"
+      ],
+      [
+        "Cổng Ethernet",
+        "8 x 2.5GbE RJ-45"
+      ],
+      [
+        "Cổng SFP+",
+        "4 x 10 Gbps"
+      ],
+      [
+        "Tốc độ chuyển mạch",
+        "120 Gbps"
+      ],
+      [
+        "Tốc độ chuyển gói",
+        "89.28 Mpps"
+      ],
+      [
+        "Bảng MAC",
+        "16K"
+      ],
+      [
+        "Tính năng mạng",
+        "VLAN, QoS, Link Aggregation"
+      ],
+      [
+        "Tính năng Layer 3",
+        "Static Route, VLAN Routing, DHCP Server"
+      ],
+      [
+        "Tính năng bảo mật",
+        "802.1X, MAC Authentication, DHCP Snooping, DoS Defense"
+      ],
+      [
+        "Quản lý",
+        "HTTP, HTTPS, SSH, SNMP"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "0 đến 45°C"
+      ],
+      [
+        "Độ ẩm hoạt động",
+        "10–90% (không ngưng tụ)"
+      ]
+    ],
+    "description": [
+      "Cổng Ethernet: 8 x 2.5GbE RJ-45",
+      "Cổng SFP+: 4 x 10 Gbps",
+      "Loại thiết bị: Switch quản lý Layer 2+",
+      "Tốc độ chuyển mạch: 120 Gbps",
+      "Tốc độ chuyển gói: 89.28 Mpps"
+    ],
+    "link": "/San-pham/thiet-bi-mang/Draytek/Switch/vigorswitch-q2121x/vigorswitch-q2121x.html",
+    "image": "/img/thiet-bi-mang/Draytek/Switch/vigorswitch-q2121x/vigorswitch-q2121x.jpg",
+    "thumbnail": "/img/thiet-bi-mang/Draytek/Switch/vigorswitch-q2121x/vigorswitch-q2121x.jpg"
+  },
+  "DH-IPC-HDW1439T1-A-PRO": {
+    "name": "Camera IP 4MP Dahua DH-IPC-HDW1439T1-A-PRO",
+    "model": "DH-IPC-HDW1439T1-A-PRO",
+    "code": "CAM-DAH-DOM-0123",
+    "brand": "Dahua",
+    "category": "Dome",
+    "productType": "Camera Dome IP",
+    "industry": "Camera giám sát",
+    "price": 1940000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "36 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Cảm biến hình ảnh",
+        "1/3 inch CMOS"
+      ],
+      [
+        "Độ phân giải tối đa",
+        "4 MP (2560 × 1440)"
+      ],
+      [
+        "Độ nhạy sáng tối thiểu",
+        "0.0005 lux @ F1.0"
+      ],
+      [
+        "Ống kính",
+        "Cố định 2.8 mm (hoặc 3.6 mm)"
+      ],
+      [
+        "Góc nhìn ngang",
+        "95° (2.8 mm) / 77° (3.6 mm)"
+      ],
+      [
+        "Tầm chiếu sáng ban đêm",
+        "20m (2.8 mm) / 30m (3.6 mm)"
+      ],
+      [
+        "Công nghệ hình ảnh",
+        "WizColor Lite, AI-ISP, WDR 120dB, 3D NR, BLC, HLC"
+      ],
+      [
+        "Phát hiện thông minh",
+        "SMD Plus, hỗ trợ phát hiện người và phương tiện"
+      ],
+      [
+        "Chuẩn nén video",
+        "H.265, H.264, H.264H, H.264B; MJPEG trên luồng phụ"
+      ],
+      [
+        "Mã hóa thông minh",
+        "AI H.265, AI H.264 (Super AI Coding)"
+      ],
+      [
+        "Âm thanh",
+        "Micro tích hợp"
+      ],
+      [
+        "Cổng mạng",
+        "RJ-45, Ethernet 10/100 Mbps"
+      ],
+      [
+        "Giao thức tương thích",
+        "ONVIF Profile S/T, CGI"
+      ],
+      [
+        "Nguồn cấp",
+        "12V DC (±30%) hoặc PoE IEEE 802.3af"
+      ],
+      [
+        "Công suất tiêu thụ",
+        "Tối đa 4.1W (12V DC), 5.3W (PoE)"
+      ],
+      [
+        "Chuẩn bảo vệ",
+        "IP67 (chống bụi và chịu nước)"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-40°C đến +60°C, <95% RH không ngưng tụ"
+      ],
+      [
+        "Kích thước",
+        "85.5 × Ø109 mm"
+      ],
+      [
+        "Trọng lượng tịnh",
+        "0.25kg"
+      ]
+    ],
+    "resolution": "4MP",
+    "description": [
+      "Độ phân giải tối đa: 4 MP (2560 × 1440)",
+      "Tầm chiếu sáng ban đêm: 20m (2.8 mm) / 30m (3.6 mm)",
+      "Công nghệ hình ảnh: WizColor Lite, AI-ISP, WDR 120dB, 3D NR, BLC, HLC",
+      "Âm thanh: Micro tích hợp",
+      "Cổng mạng: RJ-45, Ethernet 10/100 Mbps"
+    ],
+    "link": "/San-pham/Camera/Camera-Dahua/Dome/dh-ipc-hdw1439t1-a-pro/dh-ipc-hdw1439t1-a-pro.html",
+    "image": "/img/Camera/Camera-Dahua/Dome/dh-ipc-hdw1439t1-a-pro/dh-ipc-hdw1439t1-a-pro.jpg",
+    "thumbnail": "/img/Camera/Camera-Dahua/Dome/dh-ipc-hdw1439t1-a-pro/dh-ipc-hdw1439t1-a-pro.jpg"
+  },
+  "DH-IPC-HDW1239T1-A-PRO": {
+    "name": "Camera IP 2MP Dahua DH-IPC-HDW1239T1-A-PRO",
+    "model": "DH-IPC-HDW1239T1-A-PRO",
+    "code": "CAM-DAH-DOM-0124",
+    "brand": "Dahua",
+    "category": "Dome",
+    "productType": "Camera Dome IP",
+    "industry": "Camera giám sát",
+    "price": 1730000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "36 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Cảm biến hình ảnh",
+        "1/2.9 inch CMOS"
+      ],
+      [
+        "Độ phân giải tối đa",
+        "2 MP (1920 × 1080)"
+      ],
+      [
+        "Độ nhạy sáng tối thiểu",
+        "0.0004 lux @ F1.0"
+      ],
+      [
+        "Ống kính cố định",
+        "2.8 mm; tùy chọn 3.6 mm"
+      ],
+      [
+        "Góc quan sát ngang",
+        "101° (2.8 mm); 81° (3.6 mm)"
+      ],
+      [
+        "Tầm chiếu sáng ban đêm",
+        "20 m (2.8 mm); 30 m (3.6 mm)"
+      ],
+      [
+        "Công nghệ hình ảnh",
+        "WizColor, AI-ISP, DWDR, BLC, HLC, 3D NR"
+      ],
+      [
+        "Phát hiện thông minh",
+        "SMD Plus; hỗ trợ phát hiện người và phương tiện"
+      ],
+      [
+        "Chuẩn nén video",
+        "H.265, H.264, H.264H, H.264B, MJPEG (luồng phụ)"
+      ],
+      [
+        "Âm thanh",
+        "Micro tích hợp"
+      ],
+      [
+        "Cổng mạng",
+        "RJ-45, 10/100 Base-T"
+      ],
+      [
+        "Chuẩn tương thích",
+        "ONVIF Profile S, Profile T; CGI"
+      ],
+      [
+        "Cấp nguồn",
+        "DC 12V (±30%); PoE IEEE 802.3af"
+      ],
+      [
+        "Công suất tiêu thụ",
+        "Tối đa 3.6W (DC 12V), 4.8W (PoE)"
+      ],
+      [
+        "Chuẩn bảo vệ",
+        "IP67 (chống bụi, nước)"
+      ],
+      [
+        "Môi trường hoạt động",
+        "-40°C đến +60°C, ≤95% RH không ngưng tụ"
+      ],
+      [
+        "Kích thước",
+        "85.5 mm × Φ109 mm"
+      ],
+      [
+        "Trọng lượng tịnh",
+        "0.25 kg"
+      ]
+    ],
+    "resolution": "2MP",
+    "description": [
+      "Độ phân giải tối đa: 2 MP (1920 × 1080)",
+      "Tầm chiếu sáng ban đêm: 20 m (2.8 mm); 30 m (3.6 mm)",
+      "Công nghệ hình ảnh: WizColor, AI-ISP, DWDR, BLC, HLC, 3D NR",
+      "Âm thanh: Micro tích hợp",
+      "Cổng mạng: RJ-45, 10/100 Base-T"
+    ],
+    "link": "/San-pham/Camera/Camera-Dahua/Dome/dh-ipc-hdw1239t1-a-pro/dh-ipc-hdw1239t1-a-pro.html",
+    "image": "/img/Camera/Camera-Dahua/Dome/dh-ipc-hdw1239t1-a-pro/dh-ipc-hdw1239t1-a-pro.jpg",
+    "thumbnail": "/img/Camera/Camera-Dahua/Dome/dh-ipc-hdw1239t1-a-pro/dh-ipc-hdw1239t1-a-pro.jpg"
+  },
+  "DH-IPC-HFW1439TC1-A-PRO": {
+    "name": "Camera IP 4MP Dahua DH-IPC-HFW1439TC1-A-PRO",
+    "model": "DH-IPC-HFW1439TC1-A-PRO",
+    "code": "CAM-DAH-BUL-0142",
+    "brand": "Dahua",
+    "category": "Bullet",
+    "productType": "Camera Thân IP",
+    "industry": "Camera giám sát",
+    "price": 1940000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "36 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Độ phân giải",
+        "4 MP (2560 × 1440)"
+      ],
+      [
+        "Cảm biến hình ảnh",
+        "1/3 inch CMOS"
+      ],
+      [
+        "Độ nhạy sáng tối thiểu",
+        "0.0005 lux @ F1.0"
+      ],
+      [
+        "Ống kính cố định",
+        "3.6 mm; tùy chọn 2.8 mm"
+      ],
+      [
+        "Góc nhìn ngang",
+        "77° (3.6 mm); 95° (2.8 mm)"
+      ],
+      [
+        "Tầm chiếu sáng ban đêm",
+        "30 m (3.6 mm); 20 m (2.8 mm)"
+      ],
+      [
+        "Công nghệ hình ảnh",
+        "WizColor, AI-ISP, WDR 120 dB, BLC, HLC, 3D NR"
+      ],
+      [
+        "Phát hiện thông minh",
+        "SMD Plus; hỗ trợ phát hiện người và phương tiện"
+      ],
+      [
+        "Chuẩn nén video",
+        "H.265, H.264, H.264H, H.264B, MJPEG (luồng phụ)"
+      ],
+      [
+        "Âm thanh",
+        "Micro tích hợp"
+      ],
+      [
+        "Cổng mạng",
+        "RJ-45, 10/100 Base-T"
+      ],
+      [
+        "Chuẩn tương thích",
+        "ONVIF Profile S, Profile T; CGI"
+      ],
+      [
+        "Cấp nguồn",
+        "DC 12V (±30%); PoE IEEE 802.3af"
+      ],
+      [
+        "Công suất tiêu thụ",
+        "Tối đa 4.1W (DC 12V), 5.3W (PoE)"
+      ],
+      [
+        "Chuẩn bảo vệ",
+        "IP67 (chống bụi, nước)"
+      ],
+      [
+        "Môi trường hoạt động",
+        "-40°C đến +60°C, ≤95% RH không ngưng tụ"
+      ],
+      [
+        "Chất liệu vỏ",
+        "Kim loại + nhựa"
+      ],
+      [
+        "Kích thước",
+        "180.4 × 70 × 70 mm (D × R × C)"
+      ],
+      [
+        "Trọng lượng tịnh",
+        "0.29 kg"
+      ]
+    ],
+    "resolution": "4MP",
+    "description": [
+      "Độ phân giải: 4 MP (2560 × 1440)",
+      "Tầm chiếu sáng ban đêm: 30 m (3.6 mm); 20 m (2.8 mm)",
+      "Công nghệ hình ảnh: WizColor, AI-ISP, WDR 120 dB, BLC, HLC, 3D NR",
+      "Âm thanh: Micro tích hợp",
+      "Cổng mạng: RJ-45, 10/100 Base-T"
+    ],
+    "link": "/San-pham/Camera/Camera-Dahua/Bullet/dh-ipc-hfw1439tc1-a-pro/dh-ipc-hfw1439tc1-a-pro.html",
+    "image": "/img/Camera/Camera-Dahua/Bullet/dh-ipc-hfw1439tc1-a-pro/dh-ipc-hfw1439tc1-a-pro.jpg",
+    "thumbnail": "/img/Camera/Camera-Dahua/Bullet/dh-ipc-hfw1439tc1-a-pro/dh-ipc-hfw1439tc1-a-pro.jpg"
+  },
+  "DL06": {
+    "name": "Khóa cửa điện tử vân tay thông minh EZVIZ DL06",
+    "model": "DL06",
+    "code": "CAM-EZV-ACC-0011",
+    "brand": "Ezviz",
+    "category": "Accessory",
+    "productType": "Phụ kiện camera",
+    "industry": "Camera giám sát",
+    "price": 3080000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Model",
+        "CS-DL06-R100-WBCP-GR"
+      ],
+      [
+        "Phương thức mở khóa",
+        "Vân tay, mật khẩu, thẻ từ, chìa cơ, Bluetooth, mã tạm thời, mở khóa từ xa"
+      ],
+      [
+        "Số lượng người dùng",
+        "Tối đa 50"
+      ],
+      [
+        "Dung lượng vân tay",
+        "50 dấu vân tay"
+      ],
+      [
+        "Dung lượng mật khẩu",
+        "50 mật khẩu"
+      ],
+      [
+        "Dung lượng thẻ từ",
+        "50 thẻ"
+      ],
+      [
+        "Kết nối không dây",
+        "Wi-Fi 2,4 GHz, Bluetooth"
+      ],
+      [
+        "Mật khẩu chống nhìn trộm",
+        "Hỗ trợ, tối đa 20 chữ số"
+      ],
+      [
+        "Chức năng an ninh",
+        "Báo động chống cạy phá, khóa khi nhập sai, chế độ riêng tư, khóa an toàn trẻ em"
+      ],
+      [
+        "Pin",
+        "Lithium sạc lại 1.450 mAh"
+      ],
+      [
+        "Cổng sạc khẩn cấp",
+        "USB Type-C"
+      ],
+      [
+        "Độ dày cửa hỗ trợ",
+        "30–120 mm"
+      ],
+      [
+        "Kích thước bảng khóa",
+        "331 × 40 × 25,8 mm"
+      ],
+      [
+        "Loại thân khóa",
+        "Thân khóa nâng lên"
+      ],
+      [
+        "Lõi khóa",
+        "2885 / 3585"
+      ],
+      [
+        "Chất liệu",
+        "Hợp kim nhôm"
+      ],
+      [
+        "Màu sắc",
+        "Xám kim loại"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-10°C đến 55°C"
+      ],
+      [
+        "Cấp bảo vệ thời tiết",
+        "IP55 (mặt khóa bên ngoài)"
+      ]
+    ],
+    "description": [
+      "Phương thức mở khóa: Vân tay, mật khẩu, thẻ từ, chìa cơ, Bluetooth, mã tạm thời, mở khóa từ xa",
+      "Cổng sạc khẩn cấp: USB Type-C",
+      "Model: CS-DL06-R100-WBCP-GR",
+      "Số lượng người dùng: Tối đa 50",
+      "Dung lượng vân tay: 50 dấu vân tay"
+    ],
+    "link": "/San-pham/Camera/Camera-Ezviz/Accessory/dl06/dl06.html",
+    "image": "/img/Camera/Camera-Ezviz/Accessory/dl06/dl06.jpg",
+    "thumbnail": "/img/Camera/Camera-Ezviz/Accessory/dl06/dl06.jpg"
+  },
+  "DL50FVS Plus": {
+    "name": "Khóa cửa điện tử thông minh EZVIZ DL50FVS Plus",
+    "model": "DL50FVS Plus",
+    "code": "CAM-EZV-ACC-0012",
+    "brand": "Ezviz",
+    "category": "Accessory",
+    "productType": "Phụ kiện camera",
+    "industry": "Camera giám sát",
+    "price": 8320000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Model",
+        "CS-DL50FVS Plus"
+      ],
+      [
+        "Phương thức mở khóa",
+        "Khuôn mặt, tĩnh mạch lòng bàn tay, vân tay, mật mã, chìa cơ, Bluetooth, mã tạm thời, mở khóa từ xa"
+      ],
+      [
+        "Số lượng người dùng",
+        "50 người dùng"
+      ],
+      [
+        "Dung lượng lưu trữ sinh trắc học",
+        "50 hồ sơ khuôn mặt, 50 hồ sơ tĩnh mạch lòng bàn tay, 50 bộ vân tay"
+      ],
+      [
+        "Dung lượng mật mã",
+        "50 mã"
+      ],
+      [
+        "Kết nối không dây",
+        "Wi-Fi 2.4 GHz, Bluetooth"
+      ],
+      [
+        "Màn hình",
+        "IPS 4 inch, 480 × 800 pixel, không cảm ứng"
+      ],
+      [
+        "Độ phân giải camera",
+        "1080 × 1656 pixel"
+      ],
+      [
+        "Góc nhìn camera",
+        "Ngang 70°, dọc 105°, đường chéo 132°"
+      ],
+      [
+        "Tầm nhìn ban đêm",
+        "Hồng ngoại, tối đa 2 m"
+      ],
+      [
+        "Bộ nhớ",
+        "eMMC 8 GB; hỗ trợ EZVIZ CloudPlay có đăng ký"
+      ],
+      [
+        "Pin",
+        "Lithium sạc lại, 5.000 mAh"
+      ],
+      [
+        "Cổng sạc khẩn cấp",
+        "Type-C"
+      ],
+      [
+        "Độ dày cửa hỗ trợ",
+        "40–120 mm"
+      ],
+      [
+        "Vật liệu",
+        "Hợp kim nhôm"
+      ],
+      [
+        "Màu sắc",
+        "Xám kim loại"
+      ],
+      [
+        "Kích thước mặt trước",
+        "400 × 72 × 22,5 mm"
+      ],
+      [
+        "Kích thước mặt sau",
+        "400 × 72 × 30,5 mm"
+      ],
+      [
+        "Loại thân khóa",
+        "Thân khóa tự động 5085 / 6068"
+      ],
+      [
+        "Lõi khóa",
+        "Cấp C"
+      ],
+      [
+        "Cấp bảo vệ",
+        "IP52"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-10°C đến 55°C"
+      ]
+    ],
+    "description": [
+      "Phương thức mở khóa: Khuôn mặt, tĩnh mạch lòng bàn tay, vân tay, mật mã, chìa cơ, Bluetooth, mã tạm thời, mở khóa từ xa",
+      "Độ phân giải camera: 1080 × 1656 pixel",
+      "Cổng sạc khẩn cấp: Type-C",
+      "Model: CS-DL50FVS Plus",
+      "Số lượng người dùng: 50 người dùng"
+    ],
+    "link": "/San-pham/Camera/Camera-Ezviz/Accessory/dl50fvs-plus/dl50fvs-plus.html",
+    "image": "/img/Camera/Camera-Ezviz/Accessory/dl50fvs-plus/dl50fvs-plus.jpg",
+    "thumbnail": "/img/Camera/Camera-Ezviz/Accessory/dl50fvs-plus/dl50fvs-plus.jpg"
+  },
+  "GRP2601LP": {
+    "name": "Điện thoại IP Grandstream GRP2601LP",
+    "model": "GRP2601LP",
+    "code": "PBX-GRA-TEL-0065",
+    "brand": "Grandstream",
+    "category": "Phone",
+    "productType": "Điện thoại IP",
+    "industry": "Tổng đài",
+    "price": 1250000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Tài khoản SIP",
+        "2 tài khoản"
+      ],
+      [
+        "Số line thoại",
+        "2 line"
+      ],
+      [
+        "Màn hình",
+        "LCD 2,41 inch, 132 × 48 pixel"
+      ],
+      [
+        "Hội nghị âm thanh",
+        "5 bên"
+      ],
+      [
+        "Cổng mạng LAN",
+        "1 × Ethernet 10/100 Mbps, hỗ trợ PoE"
+      ],
+      [
+        "Cổng PC",
+        "1 × Ethernet 10/100 Mbps"
+      ],
+      [
+        "Cổng tai nghe",
+        "1 × RJ9, hỗ trợ EHS"
+      ],
+      [
+        "Cổng tay nghe",
+        "1 × cổng kết nối handset"
+      ],
+      [
+        "Chuẩn PoE",
+        "IEEE 802.3af Class 1, 3,84 W; IEEE 802.3az (EEE)"
+      ],
+      [
+        "Bộ giải mã âm thanh",
+        "G.711, G.722, G.729A/B, G.726, G.723.1, iLBC, Opus"
+      ],
+      [
+        "Bảo mật",
+        "TLS 1.3, SRTP, VPN WireGuard"
+      ],
+      [
+        "Danh bạ",
+        "Tối đa 500 mục; hỗ trợ XML và LDAP"
+      ],
+      [
+        "Nhật ký cuộc gọi",
+        "Tối đa 200 bản ghi"
+      ],
+      [
+        "Kích thước (D × R × C)",
+        "202 × 180 × 63,4 mm"
+      ],
+      [
+        "Khối lượng",
+        "650 g"
+      ],
+      [
+        "Kiểu lắp đặt",
+        "Đặt bàn hoặc treo tường (giá treo mua riêng)"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "0 °C đến 40 °C"
+      ]
+    ],
+    "description": [
+      "Cổng mạng LAN: 1 × Ethernet 10/100 Mbps, hỗ trợ PoE",
+      "Cổng PC: 1 × Ethernet 10/100 Mbps",
+      "Cổng tai nghe: 1 × RJ9, hỗ trợ EHS",
+      "Cổng tay nghe: 1 × cổng kết nối handset",
+      "Tài khoản SIP: 2 tài khoản"
+    ],
+    "link": "/San-pham/tong-dai/Grandsteam/phone/grp2601lp/grp2601lp.html",
+    "image": "/img/tong-dai/Grandsteam/phone/grp2601lp/grp2601lp.jpg",
+    "thumbnail": "/img/tong-dai/Grandsteam/phone/grp2601lp/grp2601lp.jpg"
+  },
+  "GRP2601L": {
+    "name": "Điện thoại IP Grandstream GRP2601L",
+    "model": "GRP2601L",
+    "code": "PBX-GRA-TEL-0066",
+    "brand": "Grandstream",
+    "category": "Phone",
+    "productType": "Điện thoại IP",
+    "industry": "Tổng đài",
+    "price": 1140000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Tài khoản SIP",
+        "2 tài khoản"
+      ],
+      [
+        "Số line thoại",
+        "2 line"
+      ],
+      [
+        "Màn hình",
+        "LCD 2.41 inch, độ phân giải 132 × 48 pixel"
+      ],
+      [
+        "Hội nghị âm thanh",
+        "5 bên"
+      ],
+      [
+        "Cổng mạng LAN",
+        "1 × Ethernet 10/100 Mbps, tự động đàm phán tốc độ"
+      ],
+      [
+        "Cổng PC",
+        "1 × Ethernet 10/100 Mbps, tự động đàm phán tốc độ"
+      ],
+      [
+        "Cổng tai nghe",
+        "1 × RJ9, hỗ trợ EHS"
+      ],
+      [
+        "Cổng handset",
+        "1 × cổng kết nối tay nghe"
+      ],
+      [
+        "Nguồn điện",
+        "Adapter 100–240 V AC, 50–60 Hz; đầu ra 5 V DC, 600 mA"
+      ],
+      [
+        "Codec âm thanh",
+        "G.711, G.722, G.729A/B, G.726, G.723.1, iLBC, Opus"
+      ],
+      [
+        "Giao thức bảo mật",
+        "TLS 1.3, SRTP; hỗ trợ VPN WireGuard"
+      ],
+      [
+        "Danh bạ và lịch sử cuộc gọi",
+        "Danh bạ tải về tối đa 500 mục; nhật ký cuộc gọi tối đa 200 bản ghi"
+      ],
+      [
+        "Kích thước (D × R × C)",
+        "202 × 180 × 63.4 mm"
+      ],
+      [
+        "Khối lượng",
+        "650 g"
+      ],
+      [
+        "Kiểu lắp đặt",
+        "Đặt bàn hoặc treo tường (giá treo mua riêng)"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "0°C đến 40°C"
+      ]
+    ],
+    "description": [
+      "Cổng mạng LAN: 1 × Ethernet 10/100 Mbps, tự động đàm phán tốc độ",
+      "Cổng PC: 1 × Ethernet 10/100 Mbps, tự động đàm phán tốc độ",
+      "Cổng tai nghe: 1 × RJ9, hỗ trợ EHS",
+      "Cổng handset: 1 × cổng kết nối tay nghe",
+      "Tài khoản SIP: 2 tài khoản"
+    ],
+    "link": "/San-pham/tong-dai/Grandsteam/phone/grp2601l/grp2601l.html",
+    "image": "/img/tong-dai/Grandsteam/phone/grp2601l/grp2601l.jpg",
+    "thumbnail": "/img/tong-dai/Grandsteam/phone/grp2601l/grp2601l.jpg"
+  },
+  "C1300-48P-4G": {
+    "name": "48-Port GE PoE+ Switch Cisco C1300-48P-4G",
+    "model": "C1300-48P-4G",
+    "code": "NET-CIS-SWT-0074",
+    "brand": "Cisco",
+    "category": "Switch",
+    "productType": "Switch PoE",
+    "industry": "Thiết bị mạng",
+    "price": 47360000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại thiết bị",
+        "Switch quản lý Gigabit Ethernet"
+      ],
+      [
+        "Số cổng mạng",
+        "48 × RJ-45 10/100/1000 Mbps"
+      ],
+      [
+        "PoE",
+        "802.3af PoE, 802.3at PoE+"
+      ],
+      [
+        "Công suất PoE mỗi cổng",
+        "Tối đa 30W/cổng"
+      ],
+      [
+        "Công suất PoE tổng",
+        "370W"
+      ],
+      [
+        "Cổng uplink",
+        "4 × Gigabit SFP"
+      ],
+      [
+        "Chuẩn Ethernet",
+        "IEEE 802.3, 802.3u, 802.3ab"
+      ],
+      [
+        "VLAN",
+        "Tối đa 4.094 VLAN"
+      ],
+      [
+        "Link Aggregation",
+        "IEEE 802.3ad LACP, tối đa 8 nhóm"
+      ],
+      [
+        "QoS",
+        "8 hàng đợi phần cứng, Strict Priority và WRR"
+      ],
+      [
+        "ACL",
+        "Tối đa 1.024 rule đối với dòng Catalyst 1300 Gigabit"
+      ],
+      [
+        "Packet Buffer",
+        "1,5 MB"
+      ],
+      [
+        "CPU",
+        "ARM Dual-Core 1,5 GHz"
+      ],
+      [
+        "Bộ nhớ RAM",
+        "1 GB DDR4"
+      ],
+      [
+        "Bộ nhớ Flash",
+        "1 GB SLC"
+      ],
+      [
+        "Nguồn điện",
+        "100–240V AC, 50–60Hz, nguồn tích hợp"
+      ],
+      [
+        "Công suất hệ thống tối đa",
+        "44,81W ở 110V; 43,93W ở 220V, chưa tính tải PoE"
+      ],
+      [
+        "Công suất khi sử dụng PoE",
+        "450,65W ở 110V; 437,14W ở 220V"
+      ],
+      [
+        "Kích thước (R × S × C)",
+        "444,3 × 350 × 43,94 mm"
+      ],
+      [
+        "Trọng lượng",
+        "5,43 kg"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-5°C đến 50°C"
+      ]
+    ],
+    "description": [
+      "Số cổng mạng: 48 × RJ-45 10/100/1000 Mbps",
+      "Công suất PoE mỗi cổng: Tối đa 30W/cổng",
+      "Công suất PoE tổng: 370W",
+      "Cổng uplink: 4 × Gigabit SFP",
+      "Công suất hệ thống tối đa: 44,81W ở 110V; 43,93W ở 220V, chưa tính tải PoE"
+    ],
+    "link": "/San-pham/thiet-bi-mang/Cisco/Switch/c1300-48p-4g/c1300-48p-4g.html",
+    "image": "/img/thiet-bi-mang/Cisco/Switch/c1300-48p-4g/c1300-48p-4g.jpg",
+    "thumbnail": "/img/thiet-bi-mang/Cisco/Switch/c1300-48p-4g/c1300-48p-4g.jpg"
+  },
+  "DH-H5AS": {
+    "name": "Camera IP PT WiFi 5MP Dahua DH-H5AS",
+    "model": "DH-H5AS",
+    "code": "CAM-DAH-PTZ-0117",
+    "brand": "Dahua",
+    "category": "PTZ",
+    "productType": "Camera PTZ IP",
+    "industry": "Camera giám sát",
+    "price": 640000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "36 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Cảm biến hình ảnh",
+        "1/3.2” CMOS"
+      ],
+      [
+        "Độ phân giải tối đa",
+        "2880 × 1620 (5 MP)"
+      ],
+      [
+        "Ống kính",
+        "2.8 mm/F2.0"
+      ],
+      [
+        "Góc quan sát",
+        "H: 95°; V: 53°; D: 110°"
+      ],
+      [
+        "Góc xoay/nghiêng",
+        "Pan 0°~355°; Tilt -5°~80°"
+      ],
+      [
+        "Chiếu sáng ban đêm",
+        "IR + Warm Light, tối đa 10m"
+      ],
+      [
+        "Chuẩn nén video",
+        "H.265; H.264"
+      ],
+      [
+        "Tốc độ khung hình",
+        "Tối đa 25 fps"
+      ],
+      [
+        "AI thông minh",
+        "Phát hiện người, thú cưng"
+      ],
+      [
+        "Phát hiện khác",
+        "Phát hiện chuyển động, âm thanh bất thường"
+      ],
+      [
+        "Lưu trữ",
+        "Khe thẻ nhớ Micro SD, tối đa 256 GB"
+      ],
+      [
+        "Wi-Fi",
+        "IEEE 802.11b/g/n/a/ac/ax; 2.4GHz + 5GHz"
+      ],
+      [
+        "Bluetooth",
+        "Bluetooth Pairing"
+      ],
+      [
+        "Cổng mạng",
+        "RJ-45, 10/100 Base-T"
+      ],
+      [
+        "Âm thanh",
+        "Micro + loa tích hợp"
+      ],
+      [
+        "Phần mềm quản lý",
+        "DMSS; Android/iOS"
+      ],
+      [
+        "Nguồn điện",
+        "5 VDC ±5%"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-10°C đến +45°C"
+      ],
+      [
+        "Kích thước",
+        "Φ77.8 × 112.1 mm"
+      ],
+      [
+        "Khối lượng",
+        "0.2 kg"
+      ]
+    ],
+    "resolution": "5MP",
+    "description": [
+      "Độ phân giải tối đa: 2880 × 1620 (5 MP)",
+      "Lưu trữ: Khe thẻ nhớ Micro SD, tối đa 256 GB",
+      "Cổng mạng: RJ-45, 10/100 Base-T",
+      "Âm thanh: Micro + loa tích hợp",
+      "Cảm biến hình ảnh: 1/3.2” CMOS"
+    ],
+    "link": "/San-pham/Camera/Camera-Dahua/PTZ/dh-h5as/dh-h5as.html",
+    "image": "/img/Camera/Camera-Dahua/PTZ/dh-h5as/dh-h5as.jpg",
+    "thumbnail": "/img/Camera/Camera-Dahua/PTZ/dh-h5as/dh-h5as.jpg"
+  },
+  "DH-H3AS": {
+    "name": "Camera IP PT WiFi 3MP Dahua DH-H3AS",
+    "model": "DH-H3AS",
+    "code": "CAM-DAH-PTZ-0118",
+    "brand": "Dahua",
+    "category": "PTZ",
+    "productType": "Camera PTZ IP",
+    "industry": "Camera giám sát",
+    "price": 450000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "36 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Cảm biến hình ảnh",
+        "1/3.2” CMOS"
+      ],
+      [
+        "Độ phân giải tối đa",
+        "2304 × 1296 (3 MP)"
+      ],
+      [
+        "Ống kính",
+        "Tiêu cự cố định"
+      ],
+      [
+        "Góc quan sát",
+        "H: 99°; V: 55°; D: 117°"
+      ],
+      [
+        "Góc xoay/nghiêng",
+        "Pan 0°~355°; Tilt -5°~80°"
+      ],
+      [
+        "Hồng ngoại/đèn ấm",
+        "IR + Warm Light, tối đa 10m"
+      ],
+      [
+        "Chuẩn nén video",
+        "H.265; H.264"
+      ],
+      [
+        "Tốc độ khung hình",
+        "tối đa 25 fps"
+      ],
+      [
+        "Phát hiện thông minh",
+        "Phát hiện người, thú cưng, chuyển động, âm thanh bất thường"
+      ],
+      [
+        "Lưu trữ",
+        "Micro SD, tối đa 256 GB"
+      ],
+      [
+        "Wi-Fi",
+        "IEEE 802.11b/g/n/a/ac/ax, 2.4GHz + 5GHz"
+      ],
+      [
+        "Cổng mạng",
+        "RJ-45, 10/100 Base-T"
+      ],
+      [
+        "Âm thanh",
+        "Micro + loa tích hợp"
+      ],
+      [
+        "Quản lý",
+        "DMSS; Android/iOS"
+      ],
+      [
+        "Nguồn điện",
+        "5 VDC ±5%"
+      ],
+      [
+        "Công suất",
+        "Cơ bản 1.565W; tối đa 3.72W"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-10°C đến +45°C"
+      ],
+      [
+        "Kích thước",
+        "Φ77.8 × 112.1 mm"
+      ],
+      [
+        "Trọng lượng",
+        "0.2kg"
+      ]
+    ],
+    "resolution": "3MP",
+    "description": [
+      "Độ phân giải tối đa: 2304 × 1296 (3 MP)",
+      "Lưu trữ: Micro SD, tối đa 256 GB",
+      "Cổng mạng: RJ-45, 10/100 Base-T",
+      "Âm thanh: Micro + loa tích hợp",
+      "Công suất: Cơ bản 1.565W; tối đa 3.72W"
+    ],
+    "link": "/San-pham/Camera/Camera-Dahua/PTZ/dh-h3as/dh-h3as.html",
+    "image": "/img/Camera/Camera-Dahua/PTZ/dh-h3as/dh-h3as.jpg",
+    "thumbnail": "/img/Camera/Camera-Dahua/PTZ/dh-h3as/dh-h3as.jpg"
+  },
+  "SD7": {
+    "name": "Màn hình điều khiển trung tâm thông minh EZVIZ SD7",
+    "model": "SD7",
+    "code": "CAM-EZV-ACC-0013",
+    "brand": "Ezviz",
+    "category": "Accessory",
+    "productType": "Phụ kiện camera",
+    "industry": "Camera giám sát",
+    "price": 3510000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại sản phẩm",
+        "Màn hình điều khiển thông minh"
+      ],
+      [
+        "Màn hình",
+        "IPS Full Screen cảm ứng 6,97 inch"
+      ],
+      [
+        "Độ phân giải",
+        "1024 × 600"
+      ],
+      [
+        "Cảm ứng",
+        "Có"
+      ],
+      [
+        "Pin",
+        "Lithium 4.600 mAh"
+      ],
+      [
+        "Âm thanh",
+        "Micro độ nhạy cao, loa công suất lớn"
+      ],
+      [
+        "Kết nối không dây",
+        "Wi-Fi IEEE 802.11 b/g/n 2.4 GHz"
+      ],
+      [
+        "Giao thức",
+        "EZVIZ Cloud Proprietary Protocol"
+      ],
+      [
+        "Thiết bị hỗ trợ",
+        "Camera, chuông cửa, chuông cửa màn hình, khóa thông minh EZVIZ"
+      ],
+      [
+        "Số thiết bị kết nối",
+        "Tối đa 30 thiết bị EZVIZ"
+      ],
+      [
+        "Chức năng",
+        "Live View, Playback, đàm thoại hai chiều, mã hóa video Cloud"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "0°C đến 40°C"
+      ],
+      [
+        "Kích thước",
+        "180,3 × 111,6 × 15,6 mm"
+      ],
+      [
+        "Chứng nhận",
+        "CE, WEEE, RoHS, REACH"
+      ]
+    ],
+    "description": [
+      "Độ phân giải: 1024 × 600",
+      "Âm thanh: Micro độ nhạy cao, loa công suất lớn",
+      "Loại sản phẩm: Màn hình điều khiển thông minh",
+      "Màn hình: IPS Full Screen cảm ứng 6,97 inch",
+      "Cảm ứng: Có"
+    ],
+    "link": "/San-pham/Camera/Camera-Ezviz/Accessory/sd7/sd7.html",
+    "image": "/img/Camera/Camera-Ezviz/Accessory/sd7/sd7.jpg",
+    "thumbnail": "/img/Camera/Camera-Ezviz/Accessory/sd7/sd7.jpg"
+  },
+  "HP7 2-Family Kit": {
+    "name": "Bộ chuông cửa màn hình EZVIZ HP7 2-Family Kit",
+    "model": "HP7 2-Family Kit",
+    "code": "CAM-EZV-ACC-0014",
+    "brand": "Ezviz",
+    "category": "Accessory",
+    "productType": "Phụ kiện camera",
+    "industry": "Camera giám sát",
+    "price": 9180000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại thiết bị",
+        "Bộ chuông cửa màn hình thông minh cho 2 hộ gia đình"
+      ],
+      [
+        "Thành phần",
+        "1 camera chuông cửa 2 nút gọi + 2 màn hình cảm ứng"
+      ],
+      [
+        "Độ phân giải camera",
+        "2K (2048 × 1296)"
+      ],
+      [
+        "Cảm biến hình ảnh",
+        "1/2.7” Progressive Scan CMOS"
+      ],
+      [
+        "Góc quan sát",
+        "162° (chéo)"
+      ],
+      [
+        "Hồng ngoại",
+        "Tối đa 6 m"
+      ],
+      [
+        "Màn hình",
+        "2 màn hình IPS cảm ứng 7 inch (1024 × 600)"
+      ],
+      [
+        "Âm thanh",
+        "Đàm thoại hai chiều"
+      ],
+      [
+        "Kết nối",
+        "Có dây 2 lõi (tương thích 4 dây), Wi-Fi 6 băng tần kép 2.4 & 5 GHz"
+      ],
+      [
+        "Mở cửa",
+        "RFID, mã QR, ứng dụng EZVIZ, màn hình trong nhà"
+      ],
+      [
+        "Phát hiện thông minh",
+        "AI Human Shape Detection, Lingering Detection, cảnh báo chống tháo gỡ"
+      ],
+      [
+        "Lưu trữ",
+        "microSD tối đa 512 GB, EZVIZ CloudPlay"
+      ],
+      [
+        "Chuẩn bảo vệ",
+        "Chống nước (kèm mái che)"
+      ],
+      [
+        "Nguồn màn hình",
+        "DC 24 V / 1 A"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "Chuông cửa: -30°C đến 60°C; Màn hình: -10°C đến 45°C"
+      ]
+    ],
+    "description": [
+      "Độ phân giải camera: 2K (2048 × 1296)",
+      "Âm thanh: Đàm thoại hai chiều",
+      "Lưu trữ: microSD tối đa 512 GB, EZVIZ CloudPlay",
+      "Chuẩn bảo vệ: Chống nước (kèm mái che)",
+      "Loại thiết bị: Bộ chuông cửa màn hình thông minh cho 2 hộ gia đình"
+    ],
+    "link": "/San-pham/Camera/Camera-Ezviz/Accessory/hp7-2-family-kit/hp7-2-family-kit.html",
+    "image": "/img/Camera/Camera-Ezviz/Accessory/hp7-2-family-kit/hp7-2-family-kit.jpg",
+    "thumbnail": "/img/Camera/Camera-Ezviz/Accessory/hp7-2-family-kit/hp7-2-family-kit.jpg"
+  },
+  "HP7 2-Entry Kit": {
+    "name": "Bộ chuông cửa màn hình EZVIZ HP7 2-Entry Kit",
+    "model": "HP7 2-Entry Kit",
+    "code": "CAM-EZV-ACC-0015",
+    "brand": "Ezviz",
+    "category": "Accessory",
+    "productType": "Phụ kiện camera",
+    "industry": "Camera giám sát",
+    "price": 7650000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại thiết bị",
+        "Bộ chuông cửa màn hình thông minh 2 lối vào"
+      ],
+      [
+        "Thành phần",
+        "2 camera chuông cửa + 1 màn hình cảm ứng"
+      ],
+      [
+        "Độ phân giải camera",
+        "2K (2048 × 1296)"
+      ],
+      [
+        "Cảm biến",
+        "1/2.7” Progressive Scan CMOS"
+      ],
+      [
+        "Góc quan sát",
+        "150° (chéo)"
+      ],
+      [
+        "Hồng ngoại",
+        "Tối đa 6m"
+      ],
+      [
+        "Màn hình",
+        "Cảm ứng màu 7 inch (1024 × 600)"
+      ],
+      [
+        "Âm thanh",
+        "Đàm thoại hai chiều"
+      ],
+      [
+        "Kết nối",
+        "Có dây 2 lõi (tương thích 4 dây), Wi-Fi 6 (2.4 & 5 GHz)"
+      ],
+      [
+        "Mở cửa",
+        "RFID, mã QR, ứng dụng EZVIZ, màn hình trong nhà"
+      ],
+      [
+        "Phát hiện thông minh",
+        "Phát hiện chuyển động của người, cảnh báo chống tháo gỡ"
+      ],
+      [
+        "Lưu trữ",
+        "microSD tối đa 512 GB, EZVIZ CloudPlay"
+      ],
+      [
+        "Chuẩn chống chịu",
+        "Chống nước (kèm mái che)"
+      ],
+      [
+        "Nguồn màn hình",
+        "DC 24 V / 1 A"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "Chuông cửa: -30°C đến 60°C; Màn hình: -10°C đến 45°C"
+      ]
+    ],
+    "description": [
+      "Độ phân giải camera: 2K (2048 × 1296)",
+      "Âm thanh: Đàm thoại hai chiều",
+      "Lưu trữ: microSD tối đa 512 GB, EZVIZ CloudPlay",
+      "Loại thiết bị: Bộ chuông cửa màn hình thông minh 2 lối vào",
+      "Thành phần: 2 camera chuông cửa + 1 màn hình cảm ứng"
+    ],
+    "link": "/San-pham/Camera/Camera-Ezviz/Accessory/hp7-2-entry-kit/hp7-2-entry-kit.html",
+    "image": "/img/Camera/Camera-Ezviz/Accessory/hp7-2-entry-kit/hp7-2-entry-kit.jpg",
+    "thumbnail": "/img/Camera/Camera-Ezviz/Accessory/hp7-2-entry-kit/hp7-2-entry-kit.jpg"
+  },
+  "Y3000FVP Plus": {
+    "name": "Khóa cửa điện tử thông minh EZVIZ Y3000FVP Plus",
+    "model": "Y3000FVP Plus",
+    "code": "CAM-EZV-ACC-0016",
+    "brand": "Ezviz",
+    "category": "Accessory",
+    "productType": "Phụ kiện camera",
+    "industry": "Camera giám sát",
+    "price": 8150000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Phương thức mở khóa",
+        "Khuôn mặt AI 3D, tĩnh mạch lòng bàn tay, vân tay, mật mã, chìa khóa cơ, Bluetooth, mã tạm thời, mở khóa từ xa"
+      ],
+      [
+        "Kết nối",
+        "Wi-Fi 2.4 GHz, Bluetooth"
+      ],
+      [
+        "Camera",
+        "1080 × 1960"
+      ],
+      [
+        "Góc quan sát",
+        "150° (chéo)"
+      ],
+      [
+        "Màn hình",
+        "IPS màu 4 inch (480 × 800)"
+      ],
+      [
+        "Bộ nhớ",
+        "eMMC 8 GB, hỗ trợ EZVIZ CloudPlay"
+      ],
+      [
+        "Hồng ngoại",
+        "Tối đa 2 m"
+      ],
+      [
+        "Chuẩn bảo vệ",
+        "IP52"
+      ],
+      [
+        "Pin",
+        "Lithium sạc 5.000 mAh"
+      ],
+      [
+        "Sạc khẩn cấp",
+        "USB Type-C"
+      ],
+      [
+        "Dung lượng người dùng",
+        "50 khuôn mặt, 50 tĩnh mạch lòng bàn tay, 50 vân tay, 50 mật mã"
+      ],
+      [
+        "Độ dày cửa",
+        "40–120 mm (6068); 40–100 mm (5085)"
+      ],
+      [
+        "Chất liệu",
+        "Hợp kim nhôm"
+      ],
+      [
+        "Thân khóa",
+        "Tự động 5085 / 6068"
+      ],
+      [
+        "Lõi khóa",
+        "Cấp C"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-20°C đến 60°C"
+      ],
+      [
+        "Độ ẩm hoạt động",
+        "10–95% RH"
+      ]
+    ],
+    "description": [
+      "Phương thức mở khóa: Khuôn mặt AI 3D, tĩnh mạch lòng bàn tay, vân tay, mật mã, chìa khóa cơ, Bluetooth, mã tạm thời, mở khóa từ xa",
+      "Chuẩn bảo vệ: IP52",
+      "Kết nối: Wi-Fi 2.4 GHz, Bluetooth",
+      "Camera: 1080 × 1960",
+      "Góc quan sát: 150° (chéo)"
+    ],
+    "link": "/San-pham/Camera/Camera-Ezviz/Accessory/y3000fvp-plus/y3000fvp-plus.html",
+    "image": "/img/Camera/Camera-Ezviz/Accessory/y3000fvp-plus/y3000fvp-plus.jpg",
+    "thumbnail": "/img/Camera/Camera-Ezviz/Accessory/y3000fvp-plus/y3000fvp-plus.jpg"
+  },
+  "DL20FVS Plus": {
+    "name": "Khóa cửa điện tử thông minh EZVIZ DL20FVS Plus",
+    "model": "DL20FVS Plus",
+    "code": "CAM-EZV-ACC-0017",
+    "brand": "Ezviz",
+    "category": "Accessory",
+    "productType": "Phụ kiện camera",
+    "industry": "Camera giám sát",
+    "price": 6350000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Phương thức mở khóa",
+        "Face ID, tĩnh mạch lòng bàn tay, vân tay, mật mã, chìa khóa cơ, Bluetooth, mã tạm thời, mở khóa từ xa"
+      ],
+      [
+        "Kết nối",
+        "Wi-Fi 2.4 GHz, Bluetooth"
+      ],
+      [
+        "Camera",
+        "1080 × 1960"
+      ],
+      [
+        "Góc quan sát",
+        "150° chéo (132° góc nhìn sử dụng)"
+      ],
+      [
+        "Màn hình",
+        "IPS màu 4 inch (480 × 800)"
+      ],
+      [
+        "Bộ nhớ",
+        "eMMC 8 GB, hỗ trợ EZVIZ Cloud"
+      ],
+      [
+        "Chuẩn bảo vệ",
+        "IP52"
+      ],
+      [
+        "Nguồn điện",
+        "Pin Lithium sạc 5000 mAh"
+      ],
+      [
+        "Sạc khẩn cấp",
+        "USB Type-C"
+      ],
+      [
+        "Dung lượng người dùng",
+        "50 khuôn mặt, 50 tĩnh mạch lòng bàn tay, 50 vân tay, 50 mật mã"
+      ],
+      [
+        "Độ dày cửa hỗ trợ",
+        "40–120 mm"
+      ],
+      [
+        "Chất liệu",
+        "Hợp kim nhôm"
+      ],
+      [
+        "Màu sắc",
+        "Xám kim loại"
+      ],
+      [
+        "Loại thân khóa",
+        "6068 tự động"
+      ],
+      [
+        "Lõi khóa",
+        "Cấp C chống trộm"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-10°C đến 55°C"
+      ],
+      [
+        "Độ ẩm hoạt động",
+        "10–95% RH"
+      ]
+    ],
+    "description": [
+      "Phương thức mở khóa: Face ID, tĩnh mạch lòng bàn tay, vân tay, mật mã, chìa khóa cơ, Bluetooth, mã tạm thời, mở khóa từ xa",
+      "Chuẩn bảo vệ: IP52",
+      "Kết nối: Wi-Fi 2.4 GHz, Bluetooth",
+      "Camera: 1080 × 1960",
+      "Góc quan sát: 150° chéo (132° góc nhìn sử dụng)"
+    ],
+    "link": "/San-pham/Camera/Camera-Ezviz/Accessory/dl20fvs-plus/dl20fvs-plus.html",
+    "image": "/img/Camera/Camera-Ezviz/Accessory/dl20fvs-plus/dl20fvs-plus.jpg",
+    "thumbnail": "/img/Camera/Camera-Ezviz/Accessory/dl20fvs-plus/dl20fvs-plus.jpg"
+  },
+  "Y2000": {
+    "name": "Khóa cửa vân tay thông minh EZVIZ Y2000",
+    "model": "Y2000",
+    "code": "CAM-EZV-ACC-0018",
+    "brand": "Ezviz",
+    "category": "Accessory",
+    "productType": "Phụ kiện camera",
+    "industry": "Camera giám sát",
+    "price": 3210000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Phương thức mở khóa",
+        "Vân tay, mật mã, thẻ từ, chìa cơ, Bluetooth, mã tạm thời, mở khóa từ xa qua App điện thoại"
+      ],
+      [
+        "Kết nối",
+        "Wi-Fi 2.4GHz, Bluetooth"
+      ],
+      [
+        "Dung lượng người dùng",
+        "50 người"
+      ],
+      [
+        "Dung lượng vân tay",
+        "50"
+      ],
+      [
+        "Dung lượng mật mã",
+        "50"
+      ],
+      [
+        "Dung lượng thẻ từ",
+        "50"
+      ],
+      [
+        "Chuông cửa tích hợp",
+        "Có"
+      ],
+      [
+        "Tính năng bảo mật",
+        "Chống nhìn trộm, khóa khi nhập sai, cảnh báo pin yếu, cảnh báo cạy phá, khóa trẻ em"
+      ],
+      [
+        "Độ dày cửa hỗ trợ",
+        "30–110 mm"
+      ],
+      [
+        "Nguồn điện",
+        "8 pin AA Alkaline 1.5V"
+      ],
+      [
+        "Cổng cấp nguồn khẩn cấp",
+        "USB Type-C"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-25°C đến 70°C"
+      ],
+      [
+        "Độ ẩm hoạt động",
+        "10%–95% RH"
+      ],
+      [
+        "Kích thước",
+        "360 × 67 × 27 mm"
+      ],
+      [
+        "Chất liệu",
+        "Hợp kim nhôm"
+      ],
+      [
+        "Màu sắc",
+        "Xám kim loại"
+      ],
+      [
+        "Loại thân khóa",
+        "5085 / 6068"
+      ],
+      [
+        "Chuẩn chống nước",
+        "IPX5 (mặt trước)"
+      ]
+    ],
+    "description": [
+      "Phương thức mở khóa: Vân tay, mật mã, thẻ từ, chìa cơ, Bluetooth, mã tạm thời, mở khóa từ xa qua App điện thoại",
+      "Cổng cấp nguồn khẩn cấp: USB Type-C",
+      "Kết nối: Wi-Fi 2.4GHz, Bluetooth",
+      "Dung lượng người dùng: 50 người",
+      "Dung lượng vân tay: 50"
+    ],
+    "link": "/San-pham/Camera/Camera-Ezviz/Accessory/y2000/y2000.html",
+    "image": "/img/Camera/Camera-Ezviz/Accessory/y2000/y2000.jpg",
+    "thumbnail": "/img/Camera/Camera-Ezviz/Accessory/y2000/y2000.jpg"
+  },
+  "Vigor2136": {
+    "name": "Router VPN DrayTek Vigor2136",
+    "model": "Vigor2136",
+    "code": "NET-DRA-RTR-0006",
+    "brand": "DrayTek",
+    "category": "Router",
+    "productType": "Router",
+    "industry": "Thiết bị mạng",
+    "price": 3610000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại thiết bị",
+        "Router VPN băng rộng"
+      ],
+      [
+        "Hiệu suất NAT",
+        "Lên đến 2.3 Gbps"
+      ],
+      [
+        "Cổng WAN",
+        "1 × RJ45 2.5GbE"
+      ],
+      [
+        "Cổng LAN/WAN",
+        "1 × RJ45 2.5GbE chuyển đổi"
+      ],
+      [
+        "Cổng LAN",
+        "3 × Gigabit RJ45"
+      ],
+      [
+        "Cổng USB",
+        "2 × USB 2.0"
+      ],
+      [
+        "Giao thức Internet",
+        "IPv4, IPv6"
+      ],
+      [
+        "VLAN",
+        "IEEE 802.1Q, tối đa 8 VLAN"
+      ],
+      [
+        "VPN",
+        "Tối đa 16 VPN Tunnel"
+      ],
+      [
+        "Giao thức VPN",
+        "IPsec, OpenVPN, WireGuard, IKEv1/IKEv2"
+      ],
+      [
+        "Định tuyến",
+        "Static, RIP, OSPF, BGP, Policy Route"
+      ],
+      [
+        "QoS",
+        "App QoS, Traffic Shaping, VoIP Priority"
+      ],
+      [
+        "Bảo mật",
+        "Firewall, URL/IP Reputation, MAC Filter"
+      ],
+      [
+        "Quản trị",
+        "Web, SSH, SNMP, Syslog, VigorACS"
+      ],
+      [
+        "DHCP",
+        "Hỗ trợ nhiều Subnet và DHCP Server"
+      ]
+    ],
+    "description": [
+      "Cổng WAN: 1 × RJ45 2.5GbE",
+      "Cổng LAN/WAN: 1 × RJ45 2.5GbE chuyển đổi",
+      "Cổng LAN: 3 × Gigabit RJ45",
+      "Cổng USB: 2 × USB 2.0",
+      "Loại thiết bị: Router VPN băng rộng"
+    ],
+    "link": "/San-pham/thiet-bi-mang/Draytek/Router/vigor2136/vigor2136.html",
+    "image": "/img/thiet-bi-mang/Draytek/Router/vigor2136/vigor2136.jpg",
+    "thumbnail": "/img/thiet-bi-mang/Draytek/Router/vigor2136/vigor2136.jpg"
+  },
+  "USW-Ultra-60W": {
+    "name": "8-Port GE PoE Switch Ubiquiti UniFi USW-Ultra-60W",
+    "model": "USW-Ultra-60W",
+    "code": "NET-UBI-SWT-0008",
+    "brand": "UniFi",
+    "category": "Switch",
+    "productType": "Switch PoE",
+    "industry": "Thiết bị mạng",
+    "price": 6070000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại thiết bị",
+        "Switch Layer 2 Gigabit"
+      ],
+      [
+        "Cổng mạng",
+        "8 cổng GbE RJ45"
+      ],
+      [
+        "Cổng PoE Output",
+        "7 cổng PoE/PoE+"
+      ],
+      [
+        "Cổng PoE Input",
+        "1 cổng PoE++"
+      ],
+      [
+        "Công suất PoE mỗi cổng",
+        "Tối đa 30W"
+      ],
+      [
+        "Switching Capacity",
+        "16 Gbps"
+      ],
+      [
+        "Non-Blocking Throughput",
+        "8 Gbps"
+      ],
+      [
+        "Forwarding Rate",
+        "12 Mpps"
+      ],
+      [
+        "VLAN hỗ trợ",
+        "256"
+      ],
+      [
+        "Bảng MAC Address",
+        "4.000"
+      ],
+      [
+        "Tính năng Layer 2",
+        "STP, RSTP, VLAN, Loop Protection"
+      ],
+      [
+        "Phương thức quản lý",
+        "UniFi Network"
+      ],
+      [
+        "Chất liệu vỏ",
+        "Polycarbonate"
+      ],
+      [
+        "Kích thước",
+        "203 x 76 x 33 mm"
+      ],
+      [
+        "Nguồn cấp",
+        "AC/DC external 60W"
+      ],
+      [
+        "Điện áp hỗ trợ",
+        "50–57V DC/PoE"
+      ],
+      [
+        "Độ ẩm hoạt động",
+        "10 – 90%"
+      ],
+      [
+        "Chứng nhận",
+        "CE, FCC, IC"
+      ]
+    ],
+    "description": [
+      "Cổng mạng: 8 cổng GbE RJ45",
+      "Cổng PoE Output: 7 cổng PoE/PoE+",
+      "Cổng PoE Input: 1 cổng PoE++",
+      "Công suất PoE mỗi cổng: Tối đa 30W",
+      "Nguồn cấp: AC/DC external 60W"
+    ],
+    "link": "/San-pham/thiet-bi-mang/Unifi/Switch/usw-ultra-60w/usw-ultra-60w.html",
+    "image": "/img/thiet-bi-mang/Unifi/Switch/usw-ultra-60w/usw-ultra-60w.jpg",
+    "thumbnail": "/img/thiet-bi-mang/Unifi/Switch/usw-ultra-60w/usw-ultra-60w.jpg"
+  },
+  "Deco BE22 (3-pack)": {
+    "name": "Hệ thống Mesh WiFi 7 TP-Link Deco BE22 (3-pack)",
+    "model": "Deco BE22 (3-pack)",
+    "code": "NET-TPL-WRT-0033",
+    "brand": "TP-LINK",
+    "category": "RouterWifi",
+    "productType": "Router WiFi",
+    "industry": "Thiết bị mạng",
+    "price": 7830000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Chuẩn Wi-Fi",
+        "Wi-Fi 7 (IEEE 802.11be/ax/ac/n/a/b/g)"
+      ],
+      [
+        "Băng tần",
+        "2.4 GHz + 5 GHz"
+      ],
+      [
+        "Tốc độ tối đa",
+        "3.6 Gbps (BE3600)"
+      ],
+      [
+        "Tốc độ 5 GHz",
+        "2882 Mbps"
+      ],
+      [
+        "Tốc độ 2.4 GHz",
+        "688 Mbps"
+      ],
+      [
+        "Ăng-ten",
+        "4 anten hiệu năng cao (tích hợp)"
+      ],
+      [
+        "Công nghệ Mesh",
+        "TP-Link Mesh + AI Mesh"
+      ],
+      [
+        "Backhaul",
+        "Có dây + không dây đồng thời"
+      ],
+      [
+        "Cổng mạng",
+        "2 cổng Gigabit (1.0 Gbps/thiết bị)"
+      ],
+      [
+        "Chế độ hoạt động",
+        "Router / Access Point"
+      ],
+      [
+        "Bảo mật",
+        "WPA3, WPA2, WPA"
+      ],
+      [
+        "Tường lửa",
+        "SPI Firewall"
+      ],
+      [
+        "VPN",
+        "OpenVPN, PPTP, L2TP/IPSec Client"
+      ],
+      [
+        "QoS",
+        "HomeShield QoS theo thiết bị"
+      ],
+      [
+        "Quản lý",
+        "Ứng dụng TP-Link Deco App"
+      ]
+    ],
+    "description": [
+      "Chuẩn Wi-Fi: Wi-Fi 7 (IEEE 802.11be/ax/ac/n/a/b/g)",
+      "Công nghệ Mesh: TP-Link Mesh + AI Mesh",
+      "Cổng mạng: 2 cổng Gigabit (1.0 Gbps/thiết bị)",
+      "Băng tần: 2.4 GHz + 5 GHz",
+      "Tốc độ tối đa: 3.6 Gbps (BE3600)"
+    ],
+    "link": "/San-pham/thiet-bi-mang/TP-LINK/Routerwifi/deco-be22-3-pack/deco-be22-3-pack.html",
+    "image": "/img/thiet-bi-mang/TP-LINK/Routerwifi/deco-be22-3-pack/deco-be22-3-pack.jpg",
+    "thumbnail": "/img/thiet-bi-mang/TP-LINK/Routerwifi/deco-be22-3-pack/deco-be22-3-pack.jpg"
+  },
+  "C1300-48T-4G": {
+    "name": "48-port GE, 4x1G SFP Switch Cisco C1300-48T-4G",
+    "model": "C1300-48T-4G",
+    "code": "NET-CIS-SWT-0075",
+    "brand": "Cisco",
+    "category": "Switch",
+    "productType": "Switch mạng",
+    "industry": "Thiết bị mạng",
+    "price": 27920000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Số cổng",
+        "48 x Gigabit Ethernet"
+      ],
+      [
+        "Uplink",
+        "4 x SFP"
+      ],
+      [
+        "Tổng số cổng",
+        "52 cổng"
+      ],
+      [
+        "Switching capacity",
+        "104 Gbps"
+      ],
+      [
+        "Forwarding rate",
+        "77.38 Mpps"
+      ],
+      [
+        "Layer hỗ trợ",
+        "Layer 2 / Layer 3"
+      ],
+      [
+        "VLAN",
+        "Hỗ trợ tối đa 4094 VLAN"
+      ],
+      [
+        "Routing",
+        "Static, RIP v2"
+      ],
+      [
+        "Bảo mật",
+        "802.1X, DHCP Snooping, ARP Inspection"
+      ],
+      [
+        "Quản lý",
+        "Web GUI, CLI, SNMP, Cisco Dashboard"
+      ],
+      [
+        "Hỗ trợ IPv6",
+        "Có"
+      ],
+      [
+        "PoE",
+        "Không hỗ trợ"
+      ],
+      [
+        "Nguồn điện tiêu thụ",
+        "~38W"
+      ],
+      [
+        "MTU",
+        "Lên đến 9000 bytes"
+      ],
+      [
+        "Bảng MAC",
+        "16K địa chỉ"
+      ]
+    ],
+    "description": [
+      "Số cổng: 48 x Gigabit Ethernet",
+      "Uplink: 4 x SFP",
+      "Tổng số cổng: 52 cổng",
+      "Switching capacity: 104 Gbps",
+      "Forwarding rate: 77.38 Mpps"
+    ],
+    "link": "/San-pham/thiet-bi-mang/Cisco/Switch/c1300-48t-4g/c1300-48t-4g.html",
+    "image": "/img/thiet-bi-mang/Cisco/Switch/c1300-48t-4g/c1300-48t-4g.jpg",
+    "thumbnail": "/img/thiet-bi-mang/Cisco/Switch/c1300-48t-4g/c1300-48t-4g.jpg"
+  },
+  "DH-P5I-PV": {
+    "name": "Camera IP PT WiFi 5MP Dahua DH-P5I-PV",
+    "model": "DH-P5I-PV",
+    "code": "CAM-DAH-PTZ-0119",
+    "brand": "Dahua",
+    "category": "PTZ",
+    "productType": "Camera PTZ IP",
+    "industry": "Camera giám sát",
+    "price": 800000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "36 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Độ phân giải",
+        "5 MP (2880 × 1620)"
+      ],
+      [
+        "Cảm biến hình ảnh",
+        "1/3.2” CMOS"
+      ],
+      [
+        "Ống kính",
+        "2.8 mm / 3.6 mm"
+      ],
+      [
+        "Góc nhìn",
+        "2.8 mm: 95° (H)"
+      ],
+      [
+        "Góc quay",
+        "Pan 0°–350°, Tilt 0°–90°"
+      ],
+      [
+        "Quan sát ban đêm",
+        "IR + LED, tầm xa 30m"
+      ],
+      [
+        "Đèn chiếu sáng",
+        "2 IR + 2 LED ánh sáng trắng"
+      ],
+      [
+        "AI",
+        "Phát hiện người và phương tiện"
+      ],
+      [
+        "Tính năng thông minh",
+        "Auto Tracking, cảnh báo âm thanh và ánh sáng"
+      ],
+      [
+        "Chuẩn nén",
+        "H.265"
+      ],
+      [
+        "Âm thanh",
+        "Mic và loa (đàm thoại 2 chiều)"
+      ],
+      [
+        "Lưu trữ",
+        "Khe thẻ MicroSD tối đa 256 GB"
+      ],
+      [
+        "Kết nối",
+        "WiFi 6 (2.4GHz), LAN, Bluetooth pairing"
+      ],
+      [
+        "Nguồn điện",
+        "12V DC"
+      ],
+      [
+        "Công suất",
+        "Max 11.3W"
+      ],
+      [
+        "Chuẩn bảo vệ",
+        "IP66 (chống bụi, nước)"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-30°C ~ +50°C"
+      ],
+      [
+        "Chất liệu",
+        "Nhựa"
+      ],
+      [
+        "Kích thước",
+        "136 × 105 × 135 mm"
+      ],
+      [
+        "Trọng lượng",
+        "336g"
+      ]
+    ],
+    "resolution": "5MP",
+    "description": [
+      "Độ phân giải: 5 MP (2880 × 1620)",
+      "Âm thanh: Mic và loa (đàm thoại 2 chiều)",
+      "Lưu trữ: Khe thẻ MicroSD tối đa 256 GB",
+      "Công suất: Max 11.3W",
+      "Chuẩn bảo vệ: IP66 (chống bụi, nước)"
+    ],
+    "link": "/San-pham/Camera/Camera-Dahua/PTZ/dh-p5i-pv/dh-p5i-pv.html",
+    "image": "/img/Camera/Camera-Dahua/PTZ/dh-p5i-pv/dh-p5i-pv.jpg",
+    "thumbnail": "/img/Camera/Camera-Dahua/PTZ/dh-p5i-pv/dh-p5i-pv.jpg"
+  },
+  "DH-P3I-PV": {
+    "name": "Camera IP PT WiFi 3MP Dahua DH-P3I-PV",
+    "model": "DH-P3I-PV",
+    "code": "CAM-DAH-PTZ-0120",
+    "brand": "Dahua",
+    "category": "PTZ",
+    "productType": "Camera PTZ IP",
+    "industry": "Camera giám sát",
+    "price": 670000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "36 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Độ phân giải",
+        "3 MP"
+      ],
+      [
+        "Cảm biến hình ảnh",
+        "1/3.2” CMOS"
+      ],
+      [
+        "Tốc độ khung hình",
+        "25/30 fps@3 MP"
+      ],
+      [
+        "Chuẩn nén",
+        "H.265+"
+      ],
+      [
+        "Ống kính",
+        "2.8 mm"
+      ],
+      [
+        "Quay quét",
+        "Xoay dọc 90 độ, Xoay ngang 350 độ"
+      ],
+      [
+        "Quan sát ban đêm",
+        "IR + LED, tầm xa 30m"
+      ],
+      [
+        "Chế độ đêm",
+        "4 chế độ"
+      ],
+      [
+        "AI",
+        "Phát hiện người & phương tiện"
+      ],
+      [
+        "Tính năng thông minh",
+        "Auto Tracking, phát hiện âm thanh"
+      ],
+      [
+        "Âm thanh",
+        "Mic & loa (đàm thoại 2 chiều)"
+      ],
+      [
+        "Lưu trữ",
+        "Khe thẻ MicroSD tối đa 256 GB"
+      ],
+      [
+        "Kết nối",
+        "WiFi 6 (2.4GHz), LAN"
+      ],
+      [
+        "Chuẩn bảo vệ",
+        "IP66 (Chống bụi, nước)"
+      ],
+      [
+        "Nguồn điện",
+        "12V DC"
+      ]
+    ],
+    "resolution": "3MP",
+    "description": [
+      "Độ phân giải: 3 MP",
+      "Âm thanh: Mic & loa (đàm thoại 2 chiều)",
+      "Lưu trữ: Khe thẻ MicroSD tối đa 256 GB",
+      "Chuẩn bảo vệ: IP66 (Chống bụi, nước)",
+      "Cảm biến hình ảnh: 1/3.2” CMOS"
+    ],
+    "link": "/San-pham/Camera/Camera-Dahua/PTZ/dh-p3i-pv/dh-p3i-pv.html",
+    "image": "/img/Camera/Camera-Dahua/PTZ/dh-p3i-pv/dh-p3i-pv.jpg",
+    "thumbnail": "/img/Camera/Camera-Dahua/PTZ/dh-p3i-pv/dh-p3i-pv.jpg"
+  },
+  "LS1024G": {
+    "name": "24-Port GE Unmanaged Switch TP-Link LS1024G",
+    "model": "LS1024G",
+    "code": "NET-TPL-SWT-0072",
+    "brand": "TP-LINK",
+    "category": "Switch",
+    "productType": "Switch mạng",
+    "industry": "Thiết bị mạng",
+    "price": 1910000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "36 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Chuẩn & Giao thức",
+        "IEEE 802.3, 802.3i, 802.3u, 802.3ab, 802.3x, 802.3p"
+      ],
+      [
+        "Giao diện",
+        "24 × RJ45 10/100/1000 Mbps (Auto Negotiation / Auto MDI/MDIX)"
+      ],
+      [
+        "Loại cáp mạng",
+        "10BASE-T: Cat 3/4/5 (≤200m), 100BASE-TX: Cat 5+ (≤170m), 1000BASE-T: Cat 5e+ (≤160m)"
+      ],
+      [
+        "Switching Capacity",
+        "48 Gbps"
+      ],
+      [
+        "Tốc độ chuyển gói",
+        "35.712 Mpps"
+      ],
+      [
+        "Bảng địa chỉ MAC",
+        "8K"
+      ],
+      [
+        "Jumbo Frame",
+        "10KB"
+      ],
+      [
+        "Phương thức chuyển",
+        "Store-and-Forward"
+      ],
+      [
+        "Số lượng quạt",
+        "Không quạt (Fanless)"
+      ],
+      [
+        "Nguồn cấp",
+        "100–240V ~ 50/60Hz"
+      ],
+      [
+        "Công suất tiêu thụ tối đa",
+        "12.6W"
+      ],
+      [
+        "Tản nhiệt tối đa",
+        "42.77 BTU/h"
+      ],
+      [
+        "Kích thước",
+        "294 × 140 × 44 mm"
+      ],
+      [
+        "Chứng chỉ",
+        "FCC, CE, RoHS"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "0℃ ~ 45℃"
+      ],
+      [
+        "Độ ẩm hoạt động",
+        "10% ~ 90% (không ngưng tụ)"
+      ]
+    ],
+    "description": [
+      "Nguồn cấp: 100–240V ~ 50/60Hz",
+      "Công suất tiêu thụ tối đa: 12.6W",
+      "Chuẩn & Giao thức: IEEE 802.3, 802.3i, 802.3u, 802.3ab, 802.3x, 802.3p",
+      "Giao diện: 24 × RJ45 10/100/1000 Mbps (Auto Negotiation / Auto MDI/MDIX)",
+      "Loại cáp mạng: 10BASE-T: Cat 3/4/5 (≤200m), 100BASE-TX: Cat 5+ (≤170m), 1000BASE-T: Cat 5e+ (≤160m)"
+    ],
+    "link": "/San-pham/thiet-bi-mang/TP-LINK/Switch/ls1024g/ls1024g.html",
+    "image": "/img/thiet-bi-mang/TP-LINK/Switch/ls1024g/ls1024g.jpg",
+    "thumbnail": "/img/thiet-bi-mang/TP-LINK/Switch/ls1024g/ls1024g.jpg"
+  },
+  "VigorSwitch Q2300x": {
+    "name": "24-Port 2.5GbE Switch DrayTek VigorSwitch Q2300x",
+    "model": "VigorSwitch Q2300x",
+    "code": "NET-DRA-SWT-0012",
+    "brand": "DrayTek",
+    "category": "Switch",
+    "productType": "Switch mạng",
+    "industry": "Thiết bị mạng",
+    "price": 16690000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Cổng mạng",
+        "24 x 10/100/1000/2500 Mbps RJ-45"
+      ],
+      [
+        "Cổng quang",
+        "6 x SFP+ 10 Gbps"
+      ],
+      [
+        "Tốc độ chuyển mạch",
+        "240 Gbps"
+      ],
+      [
+        "Tốc độ chuyển gói",
+        "178.56 Mpps (64 bytes)"
+      ],
+      [
+        "Bảng MAC",
+        "32K"
+      ],
+      [
+        "Jumbo Frame",
+        "Lên đến 12 KB"
+      ],
+      [
+        "Tính năng Layer 3",
+        "Static Route, VLAN Routing, DHCP Server"
+      ],
+      [
+        "Số VLAN tối đa",
+        "512"
+      ],
+      [
+        "QoS",
+        "8 hàng đợi (SPQ, WRR)"
+      ],
+      [
+        "Stacking",
+        "Tối đa 4 thiết bị (Line, Ring)"
+      ],
+      [
+        "Nguồn điện",
+        "AC 100-240V @ 0.7A"
+      ],
+      [
+        "Công suất tiêu thụ tối đa",
+        "60W"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "0 ~ 50°C"
+      ],
+      [
+        "Kích thước",
+        "440 x 281 x 44 (mm)"
+      ]
+    ],
+    "description": [
+      "Cổng mạng: 24 x 10/100/1000/2500 Mbps RJ-45",
+      "Cổng quang: 6 x SFP+ 10 Gbps",
+      "Công suất tiêu thụ tối đa: 60W",
+      "Tốc độ chuyển mạch: 240 Gbps",
+      "Tốc độ chuyển gói: 178.56 Mpps (64 bytes)"
+    ],
+    "link": "/San-pham/thiet-bi-mang/Draytek/Switch/vigorswitch-q2300x/vigorswitch-q2300x.html",
+    "image": "/img/thiet-bi-mang/Draytek/Switch/vigorswitch-q2300x/vigorswitch-q2300x.jpg",
+    "thumbnail": "/img/thiet-bi-mang/Draytek/Switch/vigorswitch-q2300x/vigorswitch-q2300x.jpg"
+  },
+  "VigorSwitch PQ1070x": {
+    "name": "5-Port 2.5GE PoE Switch Draytek VigorSwitch PQ1070x",
+    "model": "VigorSwitch PQ1070x",
+    "code": "NET-DRA-SWT-0013",
+    "brand": "DrayTek",
+    "category": "Switch",
+    "productType": "Switch PoE",
+    "industry": "Thiết bị mạng",
+    "price": 3570000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại switch",
+        "Smart Lite Managed"
+      ],
+      [
+        "Cổng mạng",
+        "5 × 2.5GbE RJ-45 PoE/PoE+"
+      ],
+      [
+        "Cổng uplink",
+        "2 × SFP+ 10 Gbps"
+      ],
+      [
+        "Công suất PoE",
+        "75W"
+      ],
+      [
+        "Tốc độ chuyển mạch",
+        "65 Gbps"
+      ],
+      [
+        "Tốc độ chuyển gói",
+        "48.36 Mpps"
+      ],
+      [
+        "Bảng MAC",
+        "16K địa chỉ"
+      ],
+      [
+        "Jumbo Frame",
+        "10 KB"
+      ],
+      [
+        "QoS",
+        "4 hàng đợi, SPQ/WRR"
+      ],
+      [
+        "VLAN",
+        "Port-based, 802.1Q, Management VLAN"
+      ],
+      [
+        "Nguồn điện",
+        "DC 56V @ 1.6A"
+      ],
+      [
+        "Công suất tiêu thụ tối đa",
+        "89.6W"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "0 ~ 45°C"
+      ],
+      [
+        "Độ ẩm",
+        "10 to 90%, không ngưng tụ"
+      ],
+      [
+        "Kích thước",
+        "175 x 114 x 32"
+      ]
+    ],
+    "description": [
+      "Cổng mạng: 5 × 2.5GbE RJ-45 PoE/PoE+",
+      "Cổng uplink: 2 × SFP+ 10 Gbps",
+      "Công suất PoE: 75W",
+      "Công suất tiêu thụ tối đa: 89.6W",
+      "Loại switch: Smart Lite Managed"
+    ],
+    "link": "/San-pham/thiet-bi-mang/Draytek/Switch/vigorswitch-pq1070x/vigorswitch-pq1070x.html",
+    "image": "/img/thiet-bi-mang/Draytek/Switch/vigorswitch-pq1070x/vigorswitch-pq1070x.jpg",
+    "thumbnail": "/img/thiet-bi-mang/Draytek/Switch/vigorswitch-pq1070x/vigorswitch-pq1070x.jpg"
+  },
+  "VigorSwitch P2542X": {
+    "name": "48-port GE PoE Switch DrayTek VigorSwitch P2542X",
+    "model": "VigorSwitch P2542X",
+    "code": "NET-DRA-SWT-0014",
+    "brand": "DrayTek",
+    "category": "Switch",
+    "productType": "Switch PoE",
+    "industry": "Thiết bị mạng",
+    "price": 20360000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Cổng mạng",
+        "48 cổng 10/100/1000 Mbps PoE/PoE+"
+      ],
+      [
+        "Cổng uplink",
+        "6 cổng SFP+ 1G/10 Gbps"
+      ],
+      [
+        "Tổng công suất PoE",
+        "400 W"
+      ],
+      [
+        "Tốc độ chuyển mạch",
+        "216 Gbps"
+      ],
+      [
+        "Tốc độ chuyển gói",
+        "160.7 Mpps"
+      ],
+      [
+        "Bảng MAC",
+        "32.000 địa chỉ"
+      ],
+      [
+        "Jumbo Frame",
+        "Lên đến 12 KB"
+      ],
+      [
+        "Tính năng",
+        "VLAN, QoS, Link Aggregation, STP/ RSTP/ MSTP, IGMP Snooping, MLD Snooping, Static Routing, DHCP Server"
+      ],
+      [
+        "Stacking",
+        "Tối đa 4 thiết bị, Line/Ring"
+      ],
+      [
+        "Nguồn điện",
+        "AC 100-240V @ 5.8A"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "0 ~ 50°C"
+      ],
+      [
+        "Độ ẩm hoạt động",
+        "10 ~ 90% (không ngưng tụ)"
+      ],
+      [
+        "Kích thước",
+        "440 x 346 x 44 (mm)"
+      ],
+      [
+        "Trọng lượng",
+        "5.49 kg"
+      ]
+    ],
+    "description": [
+      "Cổng mạng: 48 cổng 10/100/1000 Mbps PoE/PoE+",
+      "Cổng uplink: 6 cổng SFP+ 1G/10 Gbps",
+      "Tổng công suất PoE: 400 W",
+      "Tốc độ chuyển mạch: 216 Gbps",
+      "Tốc độ chuyển gói: 160.7 Mpps"
+    ],
+    "link": "/San-pham/thiet-bi-mang/Draytek/Switch/vigorswitch-p2542x/vigorswitch-p2542x.html",
+    "image": "/img/thiet-bi-mang/Draytek/Switch/vigorswitch-p2542x/vigorswitch-p2542x.jpg",
+    "thumbnail": "/img/thiet-bi-mang/Draytek/Switch/vigorswitch-p2542x/vigorswitch-p2542x.jpg"
+  },
+  "RG-NBS3100-48GT4SFP-P-V2": {
+    "name": "48-Port GE PoE Switch Ruijie RG-NBS3100-48GT4SFP-P-V2",
+    "model": "RG-NBS3100-48GT4SFP-P-V2",
+    "code": "NET-RUI-SWT-0116",
+    "brand": "Ruijie",
+    "category": "Switch",
+    "productType": "Switch PoE",
+    "industry": "Thiết bị mạng",
+    "price": 15480000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "60 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại thiết bị",
+        "Switch Layer 2 Managed PoE"
+      ],
+      [
+        "Cổng RJ45",
+        "48 x 10/100/1000BASE-T"
+      ],
+      [
+        "Cổng quang uplink",
+        "4 x 1GE SFP"
+      ],
+      [
+        "Chuẩn PoE",
+        "IEEE 802.3af / 802.3at"
+      ],
+      [
+        "Công suất PoE",
+        "370 W"
+      ],
+      [
+        "Băng thông chuyển mạch",
+        "104 Gbps"
+      ],
+      [
+        "Tốc độ chuyển tiếp",
+        "77.38 Mpps"
+      ],
+      [
+        "RAM / Flash",
+        "512 MB / 256 MB"
+      ],
+      [
+        "VLAN",
+        "Tối đa 4094 VLAN"
+      ],
+      [
+        "Nguồn điện",
+        "100–240V AC, nguồn cố định"
+      ],
+      [
+        "Kích thước",
+        "440 × 293 × 44 mm"
+      ],
+      [
+        "Trọng lượng",
+        "4.32 kg"
+      ],
+      [
+        "Quản lý",
+        "Ruijie Cloud, Web, SNMP"
+      ]
+    ],
+    "description": [
+      "Cổng RJ45: 48 x 10/100/1000BASE-T",
+      "Cổng quang uplink: 4 x 1GE SFP",
+      "Công suất PoE: 370 W",
+      "Loại thiết bị: Switch Layer 2 Managed PoE",
+      "Chuẩn PoE: IEEE 802.3af / 802.3at"
+    ],
+    "link": "/San-pham/thiet-bi-mang/Ruijie/Switch/rg-nbs3100-48gt4sfp-p-v2/rg-nbs3100-48gt4sfp-p-v2.html",
+    "image": "/img/thiet-bi-mang/Ruijie/Switch/rg-nbs3100-48gt4sfp-p-v2/rg-nbs3100-48gt4sfp-p-v2.jpg",
+    "thumbnail": "/img/thiet-bi-mang/Ruijie/Switch/rg-nbs3100-48gt4sfp-p-v2/rg-nbs3100-48gt4sfp-p-v2.jpg"
+  },
+  "C1300-16FP-2G": {
+    "name": "16-Ports GE PoE+ Switch Cisco C1300-16FP-2G",
+    "model": "C1300-16FP-2G",
+    "code": "NET-CIS-SWT-0076",
+    "brand": "Cisco",
+    "category": "Switch",
+    "productType": "Switch PoE",
+    "industry": "Thiết bị mạng",
+    "price": 26950000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại switch",
+        "Switch quản lý Layer 3"
+      ],
+      [
+        "Cổng mạng",
+        "16 x Gigabit Ethernet (10/100/1000 Mbps)"
+      ],
+      [
+        "Cổng uplink",
+        "2 x Gbps SFP"
+      ],
+      [
+        "Chuẩn PoE",
+        "IEEE 802.3af / 802.3at (PoE / PoE+)"
+      ],
+      [
+        "Tổng công suất PoE",
+        "240W"
+      ],
+      [
+        "Tốc độ chuyển mạch",
+        "36 Gbps"
+      ],
+      [
+        "Tốc độ chuyển gói",
+        "26.78 Mpps"
+      ],
+      [
+        "Bảng MAC",
+        "16.000 địa chỉ"
+      ],
+      [
+        "Bộ nhớ đệm (Packet Buffer)",
+        "1.5 MB"
+      ],
+      [
+        "Tính năng",
+        "VLAN, Static Routing, RIP v2, QoS, STP, RSTP, MSTP, Link Aggregation, IGMP Snooping v1/v2/v3"
+      ],
+      [
+        "Bảo mật",
+        "802.1X, ACL, DHCP Snooping, IP Source Guard, Dynamic ARP Inspection"
+      ],
+      [
+        "Quản lý",
+        "Web GUI, CLI, SNMP v1/v2c/v3"
+      ],
+      [
+        "Nguồn điện",
+        "AC 100–240V, 50/60Hz"
+      ],
+      [
+        "Công suất tiêu thụ",
+        "~22W (không PoE), ~275W (tối đa PoE)"
+      ],
+      [
+        "Lắp đặt",
+        "Tủ rack 19 inch"
+      ],
+      [
+        "Thiết kế",
+        "Kim loại, độ bền cao"
+      ],
+      [
+        "Kích thước",
+        "268 x 323.3 x 43.94 mm"
+      ],
+      [
+        "Trọng lượng",
+        "2.49 kg"
+      ]
+    ],
+    "description": [
+      "Cổng mạng: 16 x Gigabit Ethernet (10/100/1000 Mbps)",
+      "Cổng uplink: 2 x Gbps SFP",
+      "Công suất tiêu thụ: ~22W (không PoE), ~275W (tối đa PoE)",
+      "Loại switch: Switch quản lý Layer 3",
+      "Chuẩn PoE: IEEE 802.3af / 802.3at (PoE / PoE+)"
+    ],
+    "link": "/San-pham/thiet-bi-mang/Cisco/Switch/c1300-16fp-2g/c1300-16fp-2g.html",
+    "image": "/img/thiet-bi-mang/Cisco/Switch/c1300-16fp-2g/c1300-16fp-2g.jpg",
+    "thumbnail": "/img/thiet-bi-mang/Cisco/Switch/c1300-16fp-2g/c1300-16fp-2g.jpg"
+  },
+  "C1300-48P-4X": {
+    "name": "48-Port GE PoE+, 4 SFP Uplink Switch Cisco C1300-48P-4X",
+    "model": "C1300-48P-4X",
+    "code": "NET-CIS-SWT-0077",
+    "brand": "Cisco",
+    "category": "Switch",
+    "productType": "Switch PoE",
+    "industry": "Thiết bị mạng",
+    "price": 52110000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Cổng downlink",
+        "48 × 10/100/1000 Mbps RJ-45"
+      ],
+      [
+        "Cổng uplink",
+        "4 × 10 Gb SFP+"
+      ],
+      [
+        "Chuẩn PoE",
+        "802.3af / 802.3at (PoE+)"
+      ],
+      [
+        "Công suất PoE tối đa",
+        "375W"
+      ],
+      [
+        "Hiệu năng switching",
+        "176 Gbps"
+      ],
+      [
+        "Forwarding rate",
+        "130.94 Mpps"
+      ],
+      [
+        "Stacking",
+        "Hỗ trợ stacking lên đến 8 thiết bị"
+      ],
+      [
+        "Routing Layer 3",
+        "IPv4/IPv6, RIP v2, static routing, PBR"
+      ],
+      [
+        "Bảo mật",
+        "802.1X, DHCP Snooping, DAI, IPSG, Private VLAN"
+      ],
+      [
+        "Quản lý",
+        "Web GUI, CLI, SNMP, Cisco Business Dashboard, PnP"
+      ],
+      [
+        "Kích thước",
+        "Chuẩn rack 1U"
+      ],
+      [
+        "Ứng dụng phù hợp",
+        "Văn phòng, doanh nghiệp SMB, tòa nhà, camera IP, Wi-Fi"
+      ]
+    ],
+    "description": [
+      "Cổng downlink: 48 × 10/100/1000 Mbps RJ-45",
+      "Cổng uplink: 4 × 10 Gb SFP+",
+      "Công suất PoE tối đa: 375W",
+      "Chuẩn PoE: 802.3af / 802.3at (PoE+)",
+      "Hiệu năng switching: 176 Gbps"
+    ],
+    "link": "/San-pham/thiet-bi-mang/Cisco/Switch/c1300-48p-4x/c1300-48p-4x.html",
+    "image": "/img/thiet-bi-mang/Cisco/Switch/c1300-48p-4x/c1300-48p-4x.jpg",
+    "thumbnail": "/img/thiet-bi-mang/Cisco/Switch/c1300-48p-4x/c1300-48p-4x.jpg"
+  },
+  "C1200-24P-4X": {
+    "name": "24-Ports GE PoE+ Switch Cisco C1200-24P-4X",
+    "model": "C1200-24P-4X",
+    "code": "NET-CIS-SWT-0078",
+    "brand": "Cisco",
+    "category": "Switch",
+    "productType": "Switch PoE",
+    "industry": "Thiết bị mạng",
+    "price": 21550000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Cổng mạng",
+        "24x GE RJ45"
+      ],
+      [
+        "Cổng uplink",
+        "4x 10G SFP+"
+      ],
+      [
+        "PoE",
+        "24 PoE+ ports, tổng công suất 195W"
+      ],
+      [
+        "Tốc độ chuyển mạch",
+        "128 Gbps"
+      ],
+      [
+        "Tốc độ chuyển gói",
+        "95.23 Mpps"
+      ],
+      [
+        "Bộ nhớ",
+        "512 MB Flash, 1 GB DDR4, Packet Buffer 1.5 MB"
+      ],
+      [
+        "Tính năng",
+        "VLAN 255, STP/RSTP/MSTP, LACP, IGMP Snooping, IPv4/IPv6 static routing, DHCP relay, QoS, Spanning Tree Protocol (STP), Link Aggregation"
+      ],
+      [
+        "Bảo mật",
+        "802.1X, ACL 512 rule, DoS Prevention, Port Security"
+      ],
+      [
+        "Quản lý",
+        "Web GUI, Cisco Business Dashboard, CLI, SNMP, SSH/SSL"
+      ],
+      [
+        "Nguồn cấp",
+        "100–240V AC, internal PSU"
+      ],
+      [
+        "Kích thước",
+        "445 × 299 × 44 mm"
+      ],
+      [
+        "Trọng lượng",
+        "3.68 kg"
+      ],
+      [
+        "Thiết kế",
+        "Fanless (không quạt), vận hành êm"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-5°C đến 50°C"
+      ],
+      [
+        "Độ ẩm",
+        "10% đến 90% không ngưng tụ"
+      ]
+    ],
+    "description": [
+      "Cổng mạng: 24x GE RJ45",
+      "Cổng uplink: 4x 10G SFP+",
+      "Nguồn cấp: 100–240V AC, internal PSU",
+      "PoE: 24 PoE+ ports, tổng công suất 195W",
+      "Tốc độ chuyển mạch: 128 Gbps"
+    ],
+    "link": "/San-pham/thiet-bi-mang/Cisco/Switch/c1200-24p-4x/c1200-24p-4x.html",
+    "image": "/img/thiet-bi-mang/Cisco/Switch/c1200-24p-4x/c1200-24p-4x.jpg",
+    "thumbnail": "/img/thiet-bi-mang/Cisco/Switch/c1200-24p-4x/c1200-24p-4x.jpg"
+  },
+  "C1300-48T-4X": {
+    "name": "48-Port GE Switch Cisco C1300-48T-4X",
+    "model": "C1300-48T-4X",
+    "code": "NET-CIS-SWT-0079",
+    "brand": "Cisco",
+    "category": "Switch",
+    "productType": "Switch mạng",
+    "industry": "Thiết bị mạng",
+    "price": 40930000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Cổng downlink",
+        "48 × 10/100/1000 Mbps RJ-45"
+      ],
+      [
+        "Uplink",
+        "4 × 10G SFP+"
+      ],
+      [
+        "Hiệu năng switching",
+        "176 Gbps"
+      ],
+      [
+        "Tốc độ chuyển gói",
+        "130,94 Mpps"
+      ],
+      [
+        "Packet Buffer",
+        "1.5 MB"
+      ],
+      [
+        "MAC Address",
+        "16.000 entries"
+      ],
+      [
+        "Stacking",
+        "Tối đa 8 switch"
+      ],
+      [
+        "Routing Layer 3",
+        "IPv4/IPv6, Static, RIP"
+      ],
+      [
+        "Bảo mật",
+        "802.1X, DHCP Snooping, DAI, IP Source Guard"
+      ],
+      [
+        "Quản lý",
+        "Web GUI, CLI, SNMP, Cisco Business Dashboard"
+      ],
+      [
+        "Nhiệt tỏa (BTU/h)",
+        "136.5 BTU/h"
+      ],
+      [
+        "Công suất hoạt động",
+        "~40W (không PoE)"
+      ],
+      [
+        "Kích thước",
+        "Chuẩn rack 1U"
+      ]
+    ],
+    "description": [
+      "Cổng downlink: 48 × 10/100/1000 Mbps RJ-45",
+      "Công suất hoạt động: ~40W (không PoE)",
+      "Uplink: 4 × 10G SFP+",
+      "Hiệu năng switching: 176 Gbps",
+      "Tốc độ chuyển gói: 130,94 Mpps"
+    ],
+    "link": "/San-pham/thiet-bi-mang/Cisco/Switch/c1300-48t-4x/c1300-48t-4x.html",
+    "image": "/img/thiet-bi-mang/Cisco/Switch/c1300-48t-4x/c1300-48t-4x.jpg",
+    "thumbnail": "/img/thiet-bi-mang/Cisco/Switch/c1300-48t-4x/c1300-48t-4x.jpg"
+  },
+  "USW-PRO-MAX-16": {
+    "name": "16-Port GE Switch UBIQUITI UniFi USW-PRO-MAX-16",
+    "model": "USW-PRO-MAX-16",
+    "code": "NET-UBI-SWT-0009",
+    "brand": "UniFi",
+    "category": "Switch",
+    "productType": "Switch mạng",
+    "industry": "Thiết bị mạng",
+    "price": 12370000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Cổng mạng",
+        "12 x 1 GbE RJ45 (1G/100M/10M), 4 x 2.5 GbE RJ45 (2.5G/1G/100M/10M), 2 x 10G SFP+ (10G/1G)"
+      ],
+      [
+        "Tốc độ chuyển mạch",
+        "84 Gbps"
+      ],
+      [
+        "Tổng băng thông không chặn",
+        "42 Gbps"
+      ],
+      [
+        "Tốc độ chuyển gói",
+        "62 Mpps"
+      ],
+      [
+        "VLAN",
+        "1.000 VLANs"
+      ],
+      [
+        "Bảng MAC",
+        "16.000"
+      ],
+      [
+        "L3 Table / ARP Entries",
+        "6.000"
+      ],
+      [
+        "IPv4 Routes",
+        "512"
+      ],
+      [
+        "Packet Buffer Size",
+        "1.5 MB"
+      ],
+      [
+        "Access Lists",
+        "IPv4 128, MAC 128"
+      ],
+      [
+        "Layer 3 Features",
+        "DHCP Server/Relay, Inter-VLAN Routing, Static Routing"
+      ],
+      [
+        "Layer 2 Features",
+        "LACP, STP/RSTP, QoS (DSCP), IGMP Snooping & Querier, 802.1X, MAC & IP ACLs, Port Isolation, Jumbo Frames, LLDP-MED, Voice VLAN, Pro AV Profiles (Play, Dante, Q-SYS, NDI, SDVoE, Shure, AES67, Crestron)"
+      ],
+      [
+        "Quản lý & hiển thị",
+        "UniFi Network App, 1.3” touchscreen LCM"
+      ],
+      [
+        "Công suất tiêu thụ tối đa",
+        "25 W"
+      ],
+      [
+        "Nguồn điện",
+        "AC/DC Type-C adapter (đã bao gồm)"
+      ],
+      [
+        "Phạm vi điện áp hỗ trợ",
+        "4.8–5.2V DC/USB"
+      ],
+      [
+        "Nhiệt độ",
+        "-5 đến 40°C, độ ẩm 10–90% (không ngưng tụ)"
+      ],
+      [
+        "Form Factor",
+        "Rack 1U, desktop, wall-mount"
+      ],
+      [
+        "Vật liệu vỏ & khung",
+        "Thép SGCC"
+      ],
+      [
+        "Kích thước",
+        "325.1 x 160 x 43.7 mm"
+      ],
+      [
+        "Trọng lượng",
+        "1,95 kg"
+      ]
+    ],
+    "description": [
+      "Cổng mạng: 12 x 1 GbE RJ45 (1G/100M/10M), 4 x 2.5 GbE RJ45 (2.5G/1G/100M/10M), 2 x 10G SFP+ (10G/1G)",
+      "Công suất tiêu thụ tối đa: 25 W",
+      "Tốc độ chuyển mạch: 84 Gbps",
+      "Tổng băng thông không chặn: 42 Gbps",
+      "Tốc độ chuyển gói: 62 Mpps"
+    ],
+    "link": "/San-pham/thiet-bi-mang/Unifi/Switch/usw-pro-max-16/usw-pro-max-16.html",
+    "image": "/img/thiet-bi-mang/Unifi/Switch/usw-pro-max-16/usw-pro-max-16.jpg",
+    "thumbnail": "/img/thiet-bi-mang/Unifi/Switch/usw-pro-max-16/usw-pro-max-16.jpg"
+  },
+  "USW-PRO-MAX-24": {
+    "name": "24-Port GE Switch UBIQUITI UniFi USW-PRO-MAX-24",
+    "model": "USW-PRO-MAX-24",
+    "code": "NET-UBI-SWT-0010",
+    "brand": "UniFi",
+    "category": "Switch",
+    "productType": "Switch mạng",
+    "industry": "Thiết bị mạng",
+    "price": 19030000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Cổng kết nối",
+        "16 x 1 GbE RJ45, 8 x 2.5 GbE RJ45, 2 x 10G SFP+"
+      ],
+      [
+        "Tốc độ chuyển mạch",
+        "112 Gbps"
+      ],
+      [
+        "Băng thông không chặn",
+        "56 Gbps"
+      ],
+      [
+        "Tốc độ chuyển gói",
+        "83 Mpps"
+      ],
+      [
+        "Số VLAN hỗ trợ",
+        "1,000"
+      ],
+      [
+        "Bảng MAC",
+        "16,000"
+      ],
+      [
+        "Bảng định tuyến Layer 3 / ARP",
+        "6,000"
+      ],
+      [
+        "Danh sách kiểm soát truy cập",
+        "IPv4: 128, MAC: 128"
+      ],
+      [
+        "Tính năng Layer 3",
+        "DHCP Server/Relay, Định tuyến Inter-VLAN, Định tuyến tĩnh"
+      ],
+      [
+        "Tính năng Layer 2",
+        "LACP, STP/RSTP, QoS DSCP, IGMP Snooping/Querier, Jumbo Frames, ACL, Port Mirroring, Etherlighting"
+      ],
+      [
+        "Công suất tiêu thụ tối đa",
+        "50W"
+      ],
+      [
+        "Nguồn điện",
+        "AC/DC internal 60W, AC 100–240V, DC input USP-RPS"
+      ],
+      [
+        "Form Factor",
+        "Rackmount 1U"
+      ],
+      [
+        "Màn hình",
+        "1.3” cảm ứng LCM"
+      ],
+      [
+        "Kích thước",
+        "442 x 325 x 44 mm"
+      ],
+      [
+        "Vật liệu",
+        "Vỏ & khung: Thép SGCC"
+      ],
+      [
+        "Bảo vệ ESD",
+        "Không khí ±16kV, tiếp xúc ±12kV"
+      ],
+      [
+        "Nhiệt độ",
+        "-5–40°C, độ ẩm 10–90% không ngưng tụ"
+      ]
+    ],
+    "description": [
+      "Cổng kết nối: 16 x 1 GbE RJ45, 8 x 2.5 GbE RJ45, 2 x 10G SFP+",
+      "Công suất tiêu thụ tối đa: 50W",
+      "Tốc độ chuyển mạch: 112 Gbps",
+      "Băng thông không chặn: 56 Gbps",
+      "Tốc độ chuyển gói: 83 Mpps"
+    ],
+    "link": "/San-pham/thiet-bi-mang/Unifi/Switch/usw-pro-max-24/usw-pro-max-24.html",
+    "image": "/img/thiet-bi-mang/Unifi/Switch/usw-pro-max-24/usw-pro-max-24.jpg",
+    "thumbnail": "/img/thiet-bi-mang/Unifi/Switch/usw-pro-max-24/usw-pro-max-24.jpg"
+  },
+  "USW-PRO-MAX-24-POE": {
+    "name": "24-Port PoE Switch UBIQUITI UniFi USW-PRO-MAX-24-POE",
+    "model": "USW-PRO-MAX-24-POE",
+    "code": "NET-UBI-SWT-0011",
+    "brand": "UniFi",
+    "category": "Switch",
+    "productType": "Switch PoE",
+    "industry": "Thiết bị mạng",
+    "price": 34400000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Cổng mạng",
+        "16 x 1GbE RJ45 (8 PoE+/8 PoE++), 8 x 2.5GbE RJ45 (tất cả PoE++), 2 x 10G SFP+"
+      ],
+      [
+        "Tốc độ hỗ trợ",
+        "10M/100M/1G/2.5G/10G"
+      ],
+      [
+        "Tổng công suất PoE",
+        "400W"
+      ],
+      [
+        "Chuẩn PoE hỗ trợ",
+        "PoE (15.4W), PoE+ (32W), PoE++ (64W)"
+      ],
+      [
+        "Tốc độ chuyển mạch",
+        "112 Gbps"
+      ],
+      [
+        "Tốc độ xử lý không chặn",
+        "56 Gbps"
+      ],
+      [
+        "Tốc độ chuyển gói",
+        "83 Mpps"
+      ],
+      [
+        "Bảng MAC",
+        "16.000 địa chỉ"
+      ],
+      [
+        "Bảng VLAN",
+        "1.000 VLAN"
+      ],
+      [
+        "Bộ nhớ đệm gói tin",
+        "1.5 MB"
+      ],
+      [
+        "Etherlighting",
+        "Hỗ trợ trên cổng Ethernet và SFP+"
+      ],
+      [
+        "Tính năng Layer 3",
+        "DHCP Server, DHCP Relay, Static Routing, Inter-VLAN Routing"
+      ],
+      [
+        "Tính năng Layer 2",
+        "LACP, STP/RSTP, QoS, IGMP Snooping, ACLs, Port Mirroring, Jumbo Frame, LLDP-MED, Voice VLAN, Loop Protection"
+      ],
+      [
+        "Phần mềm quản lý",
+        "UniFi Network (v8.0.24 trở lên)"
+      ],
+      [
+        "Nguồn điện",
+        "AC/DC nội bộ 550W, ngõ vào 100–240V AC, hỗ trợ nguồn dự phòng USP-RPS"
+      ],
+      [
+        "Công suất tiêu thụ tối đa",
+        "450W (khi bật PoE)"
+      ],
+      [
+        "Tản nhiệt",
+        "119 BTU/giờ (không tính PoE)"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-5 đến 40°C"
+      ],
+      [
+        "Độ ẩm hoạt động",
+        "10 – 90% không ngưng tụ"
+      ],
+      [
+        "Vật liệu",
+        "Thép SGCC"
+      ],
+      [
+        "Trọng lượng",
+        "5.1 kg"
+      ],
+      [
+        "Hiển thị",
+        "Màn hình cảm ứng LCM 1.3”"
+      ],
+      [
+        "Kích thước",
+        "442 x 325 x 44 mm (17.4 x 12.8 x 1.7"
+      ],
+      [
+        "Kiểu lắp đặt",
+        "Rackmount 1U"
+      ]
+    ],
+    "description": [
+      "Cổng mạng: 16 x 1GbE RJ45 (8 PoE+/8 PoE++), 8 x 2.5GbE RJ45 (tất cả PoE++), 2 x 10G SFP+",
+      "Công suất tiêu thụ tối đa: 450W (khi bật PoE)",
+      "Tốc độ hỗ trợ: 10M/100M/1G/2.5G/10G",
+      "Tổng công suất PoE: 400W",
+      "Chuẩn PoE hỗ trợ: PoE (15.4W), PoE+ (32W), PoE++ (64W)"
+    ],
+    "link": "/San-pham/thiet-bi-mang/Unifi/Switch/usw-pro-max-24-poe/usw-pro-max-24-poe.html",
+    "image": "/img/thiet-bi-mang/Unifi/Switch/usw-pro-max-24-poe/usw-pro-max-24-poe.jpg",
+    "thumbnail": "/img/thiet-bi-mang/Unifi/Switch/usw-pro-max-24-poe/usw-pro-max-24-poe.jpg"
+  },
+  "USW-48": {
+    "name": "48-Port GE Switch UBIQUITI UniFi USW-48",
+    "model": "USW-48",
+    "code": "NET-UBI-SWT-0012",
+    "brand": "UniFi",
+    "category": "Switch",
+    "productType": "Switch mạng",
+    "industry": "Thiết bị mạng",
+    "price": 15860000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại thiết bị",
+        "Layer 2 Managed Switch"
+      ],
+      [
+        "Cổng RJ45",
+        "48 cổng 10/100/1000 Mbps"
+      ],
+      [
+        "Cổng quang SFP",
+        "4 cổng (1 Gbps)"
+      ],
+      [
+        "Tốc độ chuyển mạch",
+        "104 Gbps"
+      ],
+      [
+        "Thông lượng không chặn (Non-Blocking Throughput)",
+        "52 Gbps"
+      ],
+      [
+        "Tốc độ chuyển gói",
+        "77 Mpps"
+      ],
+      [
+        "Bảng MAC",
+        "16,000 địa chỉ"
+      ],
+      [
+        "Bộ đệm gói tin",
+        "1.5 MB"
+      ],
+      [
+        "Tính năng",
+        "LACP, STP/RSTP, IGMP Snooping, IGMP Querier, DHCP Snooping, Port Mirroring, Voice VLAN, Loop Protection, Jumbo Frame"
+      ],
+      [
+        "Bảo mật",
+        "802.1X, ACL theo MAC/IP, MAC Blocking, Port Isolation, Egress Rate Limit, Storm Control, Flow Control"
+      ],
+      [
+        "Quản lý",
+        "Qua phần mềm UniFi Network (phiên bản 7.2.94 trở lên)"
+      ],
+      [
+        "Phương thức cấp nguồn",
+        "AC/DC nội bộ"
+      ],
+      [
+        "Nguồn điện hỗ trợ",
+        "100–240V AC, 50/60 Hz"
+      ],
+      [
+        "Công suất tiêu thụ tối đa",
+        "40W"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-15 đến 40°C"
+      ],
+      [
+        "Độ ẩm hoạt động",
+        "10–90% không ngưng tụ"
+      ],
+      [
+        "Kích thước thiết bị (R x S x C)",
+        "442 x 285 x 44 mm"
+      ],
+      [
+        "Kiểu dáng lắp đặt",
+        "Rackmount (1U)"
+      ],
+      [
+        "Trọng lượng",
+        "3.9 kg"
+      ],
+      [
+        "Chất liệu vỏ thiết bị",
+        "Thép SGCC cao cấp"
+      ],
+      [
+        "Chất liệu khung gắn rack",
+        "Thép SGCC"
+      ],
+      [
+        "Màn hình hiển thị",
+        "LCD cảm ứng 1.3” hiển thị trạng thái cổng"
+      ]
+    ],
+    "description": [
+      "Cổng RJ45: 48 cổng 10/100/1000 Mbps",
+      "Cổng quang SFP: 4 cổng (1 Gbps)",
+      "Công suất tiêu thụ tối đa: 40W",
+      "Loại thiết bị: Layer 2 Managed Switch",
+      "Tốc độ chuyển mạch: 104 Gbps"
+    ],
+    "link": "/San-pham/thiet-bi-mang/Unifi/Switch/usw-48/usw-48.html",
+    "image": "/img/thiet-bi-mang/Unifi/Switch/usw-48/usw-48.jpg",
+    "thumbnail": "/img/thiet-bi-mang/Unifi/Switch/usw-48/usw-48.jpg"
+  },
+  "U7-Pro-XG": {
+    "name": "Bộ phát Wifi UBIQUITI UniFi U7-Pro-XG",
+    "model": "U7-Pro-XG",
+    "code": "NET-UBI-AP-0009",
+    "brand": "UniFi",
+    "category": "AP",
+    "productType": "Access Point",
+    "industry": "Thiết bị mạng",
+    "price": 8070000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Chuẩn WiFi",
+        "WiFi 7 (802.11be)"
+      ],
+      [
+        "Số luồng không gian",
+        "6 luồng"
+      ],
+      [
+        "Số lượng người dùng tối đa",
+        "Hơn 300 thiết bị"
+      ],
+      [
+        "Phạm vi phủ sóng",
+        "140 m² (1,500 ft²)"
+      ],
+      [
+        "Công nghệ MIMO",
+        "2x2 (DL/UL MU-MIMO) cho từng băng tần 2.4 GHz, 5 GHz và 6 GHz"
+      ],
+      [
+        "Băng thông kênh hỗ trợ",
+        "20 / 40 / 80 / 160 / 240 / 320 MHz"
+      ],
+      [
+        "Tốc độ truyền dữ liệu tối đa",
+        "6 GHz: 5.8 Gbps; 5 GHz: 4.3 Gbps; 2.4 GHz: 688 Mbps"
+      ],
+      [
+        "Công suất phát tối đa (TX Power)",
+        "6 GHz: 24 dBm; 5 GHz: 26 dBm; 2.4 GHz: 23 dBm"
+      ],
+      [
+        "Cổng mạng",
+        "1 × RJ45 tốc độ 10 Gigabit Ethernet"
+      ],
+      [
+        "Nguồn cấp",
+        "PoE+ (802.3at)"
+      ],
+      [
+        "Dải điện áp hỗ trợ",
+        "42.5 – 57V DC"
+      ],
+      [
+        "Công suất tiêu thụ tối đa",
+        "22W"
+      ],
+      [
+        "Tính năng mạng nâng cao",
+        "Band Steering, Fast Roaming (802.11r), Mesh không dây, Radio Resource Management (802.11k/v), quản lý chuyển vùng thông minh"
+      ],
+      [
+        "Bảo mật",
+        "WPA2/WPA3, PPSK, RADIUS/RadSec, VLAN động, cô lập thiết bị, giới hạn tốc độ, mạng khách, Captive Portal, Voucher, xác thực mật khẩu, cổng thanh toán"
+      ],
+      [
+        "Tính năng phần mềm nổi bật",
+        "Tạo mạng khách, WiFi theo lịch, giới hạn tốc độ, xác thực qua cổng, VLAN động, Passpoint (Hotspot 2.0)"
+      ],
+      [
+        "Quản lý",
+        "Quản lý tập trung qua UniFi Network Controller"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-30°C đến 40°C (-22°F đến 104°F)"
+      ],
+      [
+        "Độ ẩm hoạt động",
+        "5% – 95% (không ngưng tụ)"
+      ],
+      [
+        "Kích thước",
+        "Ø206 x 32.5 mm (Ø8.1 x 1.3 inch)"
+      ],
+      [
+        "Trọng lượng",
+        "750 g (1.7 lb)"
+      ],
+      [
+        "Vật liệu vỏ ngoài",
+        "Polycarbonate chống tia UV, khung hợp kim nhôm"
+      ],
+      [
+        "Vật liệu khung gắn",
+        "Thép không gỉ SUS304, thép mạ kẽm SGCC"
+      ],
+      [
+        "Kiểu lắp đặt",
+        "Trần hoặc tường (kèm giá treo Lite Mount)"
+      ],
+      [
+        "Phụ kiện",
+        "Không bao gồm nguồn, đã bao gồm phụ kiện lắp đặt"
+      ],
+      [
+        "Màu LED hiển thị",
+        "Trắng / Xanh dương"
+      ]
+    ],
+    "description": [
+      "Chuẩn WiFi: WiFi 7 (802.11be)",
+      "Công nghệ MIMO: 2x2 (DL/UL MU-MIMO) cho từng băng tần 2.4 GHz, 5 GHz và 6 GHz",
+      "Công suất phát tối đa (TX Power): 6 GHz: 24 dBm; 5 GHz: 26 dBm; 2.4 GHz: 23 dBm",
+      "Cổng mạng: 1 × RJ45 tốc độ 10 Gigabit Ethernet",
+      "Nguồn cấp: PoE+ (802.3at)"
+    ],
+    "link": "/San-pham/thiet-bi-mang/Unifi/AP/u7-pro-xg/u7-pro-xg.html",
+    "image": "/img/thiet-bi-mang/Unifi/AP/u7-pro-xg/u7-pro-xg.jpg",
+    "thumbnail": "/img/thiet-bi-mang/Unifi/AP/u7-pro-xg/u7-pro-xg.jpg"
+  },
+  "U7-Outdoor": {
+    "name": "Bộ phát Wifi UBIQUITI UniFi U7-Outdoor",
+    "model": "U7-Outdoor",
+    "code": "NET-UBI-AP-0010",
+    "brand": "UniFi",
+    "category": "AP",
+    "productType": "Access Point",
+    "industry": "Thiết bị mạng",
+    "price": 8260000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Chuẩn WiFi",
+        "WiFi 7 (802.11be), tương thích WiFi 6/5/4"
+      ],
+      [
+        "Băng tần hoạt động",
+        "2.4 GHz & 5 GHz"
+      ],
+      [
+        "Tốc độ dữ liệu tối đa",
+        "5 GHz: 4.3 Gbps; 2.4 GHz: 688 Mbps"
+      ],
+      [
+        "Công nghệ MIMO",
+        "2x2 DL/UL MU-MIMO cho cả hai băng tần"
+      ],
+      [
+        "Phủ sóng tối đa",
+        "465 m² (5,000 ft²)"
+      ],
+      [
+        "Số lượng người dùng đồng thời",
+        "250+ thiết bị"
+      ],
+      [
+        "Ăng-ten",
+        "1 ăng-ten định hướng nội bộ, 2 ăng-ten omni ngoài, 2 cổng RP-SMA"
+      ],
+      [
+        "Độ lợi ăng-ten (Gain)",
+        "5 GHz: 12.5 dBi (Directional) / 4 dBi (Omni); 2.4 GHz: 8 dBi (Directional) / 3 dBi (Omni)"
+      ],
+      [
+        "Băng thông kênh",
+        "HT 20/40, VHT 20/40/80/160, HE 20/40/80/160, EHT 20/40/80/160/240 MHz"
+      ],
+      [
+        "Chuẩn bảo mật WiFi",
+        "WPA2-PSK, WPA3, PPSK, RADIUS over TLS (RadSec)"
+      ],
+      [
+        "Cổng mạng",
+        "1 × 1/2.5 GbE RJ45"
+      ],
+      [
+        "Tín hiệu LED hiển thị",
+        "Power: Trắng/Xanh; System: Trắng/Xanh; Mesh Signal: Xanh"
+      ],
+      [
+        "Tính năng không dây hỗ trợ",
+        "Mesh WiFi, Band Steering, Fast Roaming (802.11r), BSS Transition (802.11v), RRM (802.11k)"
+      ],
+      [
+        "Quản lý và điều khiển",
+        "UniFi Network Controller (v8.2.93 trở lên)"
+      ],
+      [
+        "Các tính năng mở rộng",
+        "Guest Network Isolation, WiFi Speed Limiting, Dynamic VLAN, WiFi Schedule"
+      ],
+      [
+        "Chuẩn cấp nguồn",
+        "PoE+ (Power over Ethernet)"
+      ],
+      [
+        "Điện áp hỗ trợ",
+        "42.5 – 57V DC"
+      ],
+      [
+        "Công suất tiêu thụ tối đa",
+        "19W"
+      ],
+      [
+        "Chống nước – chống bụi",
+        "IPX6"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-30 đến 60°C (-22 đến 140°F)"
+      ],
+      [
+        "Độ ẩm hoạt động",
+        "5% – 95% không ngưng tụ"
+      ],
+      [
+        "Vật liệu vỏ",
+        "Nhựa polycarbonate ổn định UV, hợp kim nhôm"
+      ],
+      [
+        "Vật liệu gá lắp",
+        "Polycarbonate, thép SGCC"
+      ],
+      [
+        "Kiểu lắp đặt",
+        "Gắn tường hoặc gắn cột"
+      ],
+      [
+        "Phụ kiện",
+        "Không bao gồm nguồn, có bao gồm phụ kiện lắp đặt"
+      ],
+      [
+        "Kích thước",
+        "170 × 208 × 54.5 mm (6.7 × 8.2 × 2.1"
+      ],
+      [
+        "Trọng lượng",
+        "1.2 kg (2.6 lb)"
+      ]
+    ],
+    "description": [
+      "Chuẩn WiFi: WiFi 7 (802.11be), tương thích WiFi 6/5/4",
+      "Công nghệ MIMO: 2x2 DL/UL MU-MIMO cho cả hai băng tần",
+      "Cổng mạng: 1 × 1/2.5 GbE RJ45",
+      "Công suất tiêu thụ tối đa: 19W",
+      "Băng tần hoạt động: 2.4 GHz & 5 GHz"
+    ],
+    "link": "/San-pham/thiet-bi-mang/Unifi/AP/u7-outdoor/u7-outdoor.html",
+    "image": "/img/thiet-bi-mang/Unifi/AP/u7-outdoor/u7-outdoor.jpg",
+    "thumbnail": "/img/thiet-bi-mang/Unifi/AP/u7-outdoor/u7-outdoor.jpg"
+  },
+  "RG-EW7200BE PRO": {
+    "name": "Gaming Router RUIJIE RG-EW7200BE PRO",
+    "model": "RG-EW7200BE PRO",
+    "code": "NET-RUI-WRT-0012",
+    "brand": "Ruijie",
+    "category": "RouterWifi",
+    "productType": "Router WiFi",
+    "industry": "Thiết bị mạng",
+    "price": 4670000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "36 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Chuẩn Wi-Fi",
+        "Wi-Fi 7 (IEEE 802.11be)"
+      ],
+      [
+        "Băng tần hoạt động",
+        "2.4GHz, 5GHz"
+      ],
+      [
+        "Tốc độ tối đa",
+        "2.4GHz: 1377 Mbps, 5GHz: 5765 Mbps, tổng cộng 7200 Mbps"
+      ],
+      [
+        "Công nghệ MIMO",
+        "4x4 MU-MIMO"
+      ],
+      [
+        "Ăng-ten",
+        "9 ăng-ten ngoài, độ lợi 4 dBi (2.4GHz), 5 dBi (5GHz)"
+      ],
+      [
+        "Cổng WAN",
+        "2 x 10/100/1000/2500BASE-T"
+      ],
+      [
+        "Cổng LAN",
+        "3 x 10/100/1000/2500BASE-T + 4 x 10/100/1000BASE-T"
+      ],
+      [
+        "RAM",
+        "1 GB"
+      ],
+      [
+        "Nguồn cấp",
+        "DC 12V 3A"
+      ],
+      [
+        "Công suất tiêu thụ",
+        "Tối đa 36W"
+      ],
+      [
+        "Chế độ hoạt động",
+        "Router, AP, Repeater, WISP"
+      ],
+      [
+        "Quản lý",
+        "Ứng dụng Ruijie Reyee App, giao diện eWeb, Ruijie Cloud"
+      ],
+      [
+        "Tính năng",
+        "Link Aggregation, Reyee Mesh 3.0, VLAN-based IPTV, IGMP Proxy, IGMP Snooping, PPPoE, DHCP, Static IP, L2TP, WISP, VPN"
+      ],
+      [
+        "Tính năng game",
+        "Game Mode ưu tiên băng thông, giảm độ trễ và tăng tốc gói tin trò chơi"
+      ],
+      [
+        "Số lượng thiết bị tối đa",
+        "256 thiết bị (5GHz) + 128 thiết bị (2.4GHz)"
+      ],
+      [
+        "Số lượng thiết bị khuyến nghị",
+        "64 thiết bị (5GHz) + 16 thiết bị (2.4GHz)"
+      ],
+      [
+        "Giới hạn thiết bị camera khuyến nghị",
+        "16 camera (5GHz), 6 camera (2.4GHz)"
+      ],
+      [
+        "Tính năng bảo mật",
+        "WPA2, WPA3, chặn MAC, kiểm soát truy cập, bảo vệ DDNS"
+      ],
+      [
+        "Kích thước (W x D x H)",
+        "259 × 248 × 153 mm"
+      ],
+      [
+        "Trọng lượng",
+        "0.739 kg"
+      ],
+      [
+        "Đèn hiển thị",
+        "5 đèn LED trang trí + 1 đèn trạng thái hệ thống"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "0°C đến +40°C, độ ẩm: 5% RH đến 95% RH (không ngưng tụ)"
+      ]
+    ],
+    "description": [
+      "Chuẩn Wi-Fi: Wi-Fi 7 (IEEE 802.11be)",
+      "Công nghệ MIMO: 4x4 MU-MIMO",
+      "Cổng WAN: 2 x 10/100/1000/2500BASE-T",
+      "Cổng LAN: 3 x 10/100/1000/2500BASE-T + 4 x 10/100/1000BASE-T",
+      "Nguồn cấp: DC 12V 3A"
+    ],
+    "link": "/San-pham/thiet-bi-mang/Ruijie/Routerwifi/rg-ew7200be-pro/rg-ew7200be-pro.html",
+    "image": "/img/thiet-bi-mang/Ruijie/Routerwifi/rg-ew7200be-pro/rg-ew7200be-pro.jpg",
+    "thumbnail": "/img/thiet-bi-mang/Ruijie/Routerwifi/rg-ew7200be-pro/rg-ew7200be-pro.jpg"
+  },
+  "RG-NBS3200-48GT4XS-P-V2": {
+    "name": "48-Port GE PoE Switch RUIJIE RG-NBS3200-48GT4XS-P-V2",
+    "model": "RG-NBS3200-48GT4XS-P-V2",
+    "code": "NET-RUI-SWT-0117",
+    "brand": "Ruijie",
+    "category": "Switch",
+    "productType": "Switch PoE",
+    "industry": "Thiết bị mạng",
+    "price": 17470000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "60 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Cổng downlink",
+        "48 × 10/100/1000BASE-T (PoE/PoE+)"
+      ],
+      [
+        "Cổng uplink",
+        "4 × 10G SFP+"
+      ],
+      [
+        "Tổng công suất PoE",
+        "370 W"
+      ],
+      [
+        "Chuẩn PoE",
+        "IEEE 802.3af/at"
+      ],
+      [
+        "Băng thông chuyển mạch",
+        "216 Gbps"
+      ],
+      [
+        "Tốc độ chuyển tiếp",
+        "132 Mpps"
+      ],
+      [
+        "RAM / Flash",
+        "512 MB / 256 MB"
+      ],
+      [
+        "VLAN tối đa",
+        "4094"
+      ],
+      [
+        "Bảng MAC",
+        "16.000"
+      ],
+      [
+        "Quản lý",
+        "Ruijie Cloud, Reyee App, eWeb, SNMPv1/v2c/v3"
+      ],
+      [
+        "Kích thước (W×D×H)",
+        "440 × 300.6 × 44 mm"
+      ],
+      [
+        "Khối lượng",
+        "4.32 kg"
+      ],
+      [
+        "Nguồn điện vào",
+        "100 – 240 V AC, 50/60 Hz"
+      ],
+      [
+        "Tiêu thụ điện tối đa",
+        "450 W (PoE đầy tải)"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "0 – 50 °C"
+      ],
+      [
+        "Độ ồn",
+        "30 dB (23 °C) / 48 dB (50 °C)"
+      ],
+      [
+        "Tuổi thọ (MTBF)",
+        "400.000 giờ"
+      ],
+      [
+        "Chứng nhận",
+        "CE, FCC, IEC 62368-1"
+      ]
+    ],
+    "description": [
+      "Cổng downlink: 48 × 10/100/1000BASE-T (PoE/PoE+)",
+      "Cổng uplink: 4 × 10G SFP+",
+      "Tổng công suất PoE: 370 W",
+      "Chuẩn PoE: IEEE 802.3af/at",
+      "Băng thông chuyển mạch: 216 Gbps"
+    ],
+    "link": "/San-pham/thiet-bi-mang/Ruijie/Switch/rg-nbs3200-48gt4xs-p-v2/rg-nbs3200-48gt4xs-p-v2.html",
+    "image": "/img/thiet-bi-mang/Ruijie/Switch/rg-nbs3200-48gt4xs-p-v2/rg-nbs3200-48gt4xs-p-v2.jpg",
+    "thumbnail": "/img/thiet-bi-mang/Ruijie/Switch/rg-nbs3200-48gt4xs-p-v2/rg-nbs3200-48gt4xs-p-v2.jpg"
+  },
+  "C1200-48P-4G": {
+    "name": "48-Port GE PoE+ Switch Cisco C1200-48P-4G",
+    "model": "C1200-48P-4G",
+    "code": "NET-CIS-SWT-0080",
+    "brand": "Cisco",
+    "category": "Switch",
+    "productType": "Switch PoE",
+    "industry": "Thiết bị mạng",
+    "price": 30220000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Cổng mạng",
+        "48 x Gigabit Ethernet PoE+ (802.3af/at)"
+      ],
+      [
+        "Cổng uplink",
+        "4 x Gigabit SFP"
+      ],
+      [
+        "Tổng công suất PoE",
+        "375W (tối đa 30W mỗi cổng)"
+      ],
+      [
+        "Hiệu năng chuyển mạch",
+        "104 Gbps / 77.38 Mpps"
+      ],
+      [
+        "Định tuyến Layer 3",
+        "Hỗ trợ đến 32 route tĩnh, 16 IP interface"
+      ],
+      [
+        "Bảo mật",
+        "802.1X, RADIUS, ACL (512 rule), DoS protection"
+      ],
+      [
+        "QoS & VLAN",
+        "8 queue phần cứng, Voice/Surveillance VLAN, 255 VLAN"
+      ],
+      [
+        "Quản lý & giao diện",
+        "Cisco Business Dashboard, Web UI, CLI, SNMP, SSH/SSL"
+      ],
+      [
+        "Tự động triển khai",
+        "Cisco Network Plug and Play (PnP), Auto Smartports"
+      ],
+      [
+        "Bộ nhớ / CPU",
+        "Flash 512 MB, DDR4 1 GB, CPU ARM 1.4GHz"
+      ],
+      [
+        "Nguồn điện",
+        "100–240V AC, 50/60Hz, công suất tối đa 450.65W"
+      ],
+      [
+        "Kích thước (RxSxC)",
+        "445 x 350 x 44 mm"
+      ],
+      [
+        "Trọng lượng",
+        "5.43 kg"
+      ],
+      [
+        "Tiêu chuẩn môi trường",
+        "IEEE 802.3az Energy Efficient Ethernet"
+      ]
+    ],
+    "description": [
+      "Cổng mạng: 48 x Gigabit Ethernet PoE+ (802.3af/at)",
+      "Cổng uplink: 4 x Gigabit SFP",
+      "Tổng công suất PoE: 375W (tối đa 30W mỗi cổng)",
+      "Hiệu năng chuyển mạch: 104 Gbps / 77.38 Mpps",
+      "Định tuyến Layer 3: Hỗ trợ đến 32 route tĩnh, 16 IP interface"
+    ],
+    "link": "/San-pham/thiet-bi-mang/Cisco/Switch/c1200-48p-4g/c1200-48p-4g.html",
+    "image": "/img/thiet-bi-mang/Cisco/Switch/c1200-48p-4g/c1200-48p-4g.jpg",
+    "thumbnail": "/img/thiet-bi-mang/Cisco/Switch/c1200-48p-4g/c1200-48p-4g.jpg"
+  },
+  "C1300-24P-4X": {
+    "name": "24-Port GE PoE+ Switch Cisco C1300-24P-4X",
+    "model": "C1300-24P-4X",
+    "code": "NET-CIS-SWT-0081",
+    "brand": "Cisco",
+    "category": "Switch",
+    "productType": "Switch PoE",
+    "industry": "Thiết bị mạng",
+    "price": 34830000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Cổng mạng",
+        "24 x Gigabit Ethernet RJ-45 (PoE+), 4 x SFP+ 10G uplink"
+      ],
+      [
+        "Tổng công suất PoE",
+        "370W (IEEE 802.3af/at)"
+      ],
+      [
+        "Hiệu năng chuyển mạch / Xử lý",
+        "128 Gbps / 95.23 Mpps"
+      ],
+      [
+        "Bộ nhớ & CPU",
+        "ARM Dual-Core 1.4GHz / RAM 1 GB DDR4 / Flash 512MB"
+      ],
+      [
+        "Bộ nhớ đệm gói (Packet Buffer)",
+        "1.5 MB"
+      ],
+      [
+        "Định tuyến Layer 3",
+        "IPv4/IPv6 Static Routing, RIP v2, Policy-Based Routing"
+      ],
+      [
+        "Bảo mật",
+        "802.1X, RADIUS/TACACS+, DHCP Snooping, DAI, IP Source Guard, ACLs, WebAuth"
+      ],
+      [
+        "QoS (Chất lượng dịch vụ)",
+        "8 hàng đợi phần cứng, 802.1p, DSCP, WRR, ưu tiên thoại & video"
+      ],
+      [
+        "Multicast & VLAN",
+        "IGMP v1/v2/v3, MLD Snooping, MVR, tối đa 4093 VLAN, Voice VLAN"
+      ],
+      [
+        "Quản lý & Giám sát",
+        "Web GUI, CLI, SNMP v1/v2/v3, SSH, Syslog, Cisco Business Dashboard, Cisco PnP"
+      ],
+      [
+        "Tiết kiệm năng lượng",
+        "IEEE 802.3az EEE, Auto Power-Down, Time-Based PoE"
+      ],
+      [
+        "Nguồn điện",
+        "100–240V AC, 50–60Hz"
+      ],
+      [
+        "Công suất tiêu thụ tối đa",
+        "400W (PoE đầy tải) / 24W (không PoE)"
+      ],
+      [
+        "Kích thước (W × D × H)",
+        "445 × 308 × 44 mm"
+      ],
+      [
+        "Trọng lượng",
+        "4.65 kg"
+      ],
+      [
+        "Thiết kế tản nhiệt",
+        "Có quạt – hoạt động êm, độ bền cao"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-5°C đến 50°C / Độ ẩm 10–90% (không ngưng tụ)"
+      ]
+    ],
+    "description": [
+      "Cổng mạng: 24 x Gigabit Ethernet RJ-45 (PoE+), 4 x SFP+ 10G uplink",
+      "Công suất tiêu thụ tối đa: 400W (PoE đầy tải) / 24W (không PoE)",
+      "Tổng công suất PoE: 370W (IEEE 802.3af/at)",
+      "Hiệu năng chuyển mạch / Xử lý: 128 Gbps / 95.23 Mpps",
+      "Bộ nhớ & CPU: ARM Dual-Core 1.4GHz / RAM 1 GB DDR4 / Flash 512MB"
+    ],
+    "link": "/San-pham/thiet-bi-mang/Cisco/Switch/c1300-24p-4x/c1300-24p-4x.html",
+    "image": "/img/thiet-bi-mang/Cisco/Switch/c1300-24p-4x/c1300-24p-4x.jpg",
+    "thumbnail": "/img/thiet-bi-mang/Cisco/Switch/c1300-24p-4x/c1300-24p-4x.jpg"
+  },
+  "C1300-24FP-4G": {
+    "name": "24-Port GE PoE+ Switch Cisco C1300-24FP-4G",
+    "model": "C1300-24FP-4G",
+    "code": "NET-CIS-SWT-0082",
+    "brand": "Cisco",
+    "category": "Switch",
+    "productType": "Switch PoE",
+    "industry": "Thiết bị mạng",
+    "price": 36130000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại thiết bị",
+        "Managed Gigabit Ethernet Switch (Layer 3 Lite)"
+      ],
+      [
+        "Cổng mạng",
+        "24 x 10/100/1000BASE-T PoE+"
+      ],
+      [
+        "Cổng uplink quang",
+        "4 x SFP Gigabit"
+      ],
+      [
+        "Tổng công suất PoE",
+        "375W"
+      ],
+      [
+        "Hiệu suất chuyển mạch",
+        "56 Gbps"
+      ],
+      [
+        "Tốc độ xử lý gói tin",
+        "41.66 Mpps"
+      ],
+      [
+        "Nguồn cấp",
+        "100–240V AC, 50–60Hz (nguồn trong)"
+      ],
+      [
+        "Công suất tiêu thụ tối đa (PoE full load)",
+        "437W (220V)"
+      ],
+      [
+        "Kích thước (W x D x H)",
+        "444.3 x 350 x 43.94 mm"
+      ],
+      [
+        "Trọng lượng",
+        "4.6 kg"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-5°C đến 50°C"
+      ],
+      [
+        "Tính năng Layer 2",
+        "VLAN (4093), STP/RSTP/MSTP, LACP, QoS, IGMP Snooping, Port Security, Private VLAN, Loop Detection"
+      ],
+      [
+        "Tính năng Layer 3",
+        "IPv4/IPv6 Routing, Static Route, RIP v2, Inter-VLAN Routing, DHCP Server/Relay, Policy-Based Routing, ACLs"
+      ],
+      [
+        "Bảo mật & quản lý",
+        "802.1X, SSH/HTTPS, Cisco Business Dashboard, SNMP v1/v2/v3, RMON, IPv6 First Hop Security"
+      ],
+      [
+        "Chứng nhận",
+        "UL, CE, FCC Class A"
+      ]
+    ],
+    "description": [
+      "Cổng mạng: 24 x 10/100/1000BASE-T PoE+",
+      "Cổng uplink quang: 4 x SFP Gigabit",
+      "Nguồn cấp: 100–240V AC, 50–60Hz (nguồn trong)",
+      "Công suất tiêu thụ tối đa (PoE full load): 437W (220V)",
+      "Loại thiết bị: Managed Gigabit Ethernet Switch (Layer 3 Lite)"
+    ],
+    "link": "/San-pham/thiet-bi-mang/Cisco/Switch/c1300-24fp-4g/c1300-24fp-4g.html",
+    "image": "/img/thiet-bi-mang/Cisco/Switch/c1300-24fp-4g/c1300-24fp-4g.jpg",
+    "thumbnail": "/img/thiet-bi-mang/Cisco/Switch/c1300-24fp-4g/c1300-24fp-4g.jpg"
+  },
+  "RG-RAP72Pro": {
+    "name": "WiFi 7 Access Point RUIJIE Reyee RG-RAP72Pro",
+    "model": "RG-RAP72Pro",
+    "code": "NET-RUI-AP-0052",
+    "brand": "Ruijie",
+    "category": "AP",
+    "productType": "Access Point",
+    "industry": "Thiết bị mạng",
+    "price": 5020000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "36 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Chuẩn Wi-Fi",
+        "Wi-Fi 4/5/6/7 (802.11 a/b/g/n/ac/ax/be)"
+      ],
+      [
+        "Băng tần",
+        "2.4 GHz (2x2 MIMO), 5 GHz (3x3 MIMO)"
+      ],
+      [
+        "Tốc độ tối đa",
+        "Lên đến 5011 Mbps (5 GHz: 4323 Mbps, 2.4 GHz: 688 Mbps)"
+      ],
+      [
+        "Ăng-ten",
+        "Đa hướng, 2.4 GHz: 3 dBi / 5 GHz: 2 dBi"
+      ],
+      [
+        "Cổng mạng",
+        "1 x 1GbE RJ45 + 1 x 2.5GbE RJ45"
+      ],
+      [
+        "Nguồn cấp",
+        "PoE 802.3af/at hoặc DC 12V/2.5A"
+      ],
+      [
+        "Công suất tiêu thụ",
+        "< 30W"
+      ],
+      [
+        "Kích thước",
+        "208 × 208 × 40 mm"
+      ],
+      [
+        "Trọng lượng",
+        "≤ 0.65 kg"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "0°C đến +40°C"
+      ],
+      [
+        "Chuẩn bảo vệ",
+        "IP41, chống sét ±2KV"
+      ],
+      [
+        "Quản lý",
+        "Ruijie Cloud, Web, App, SNMP"
+      ],
+      [
+        "Bảo mật",
+        "WPA3, WPA2, OWE, VLAN, Client Isolation"
+      ]
+    ],
+    "description": [
+      "Chuẩn Wi-Fi: Wi-Fi 4/5/6/7 (802.11 a/b/g/n/ac/ax/be)",
+      "Cổng mạng: 1 x 1GbE RJ45 + 1 x 2.5GbE RJ45",
+      "Nguồn cấp: PoE 802.3af/at hoặc DC 12V/2.5A",
+      "Công suất tiêu thụ: < 30W",
+      "Chuẩn bảo vệ: IP41, chống sét ±2KV"
+    ],
+    "link": "/San-pham/thiet-bi-mang/Ruijie/AP/rg-rap72pro/rg-rap72pro.html",
+    "image": "/img/thiet-bi-mang/Ruijie/AP/rg-rap72pro/rg-rap72pro.jpg",
+    "thumbnail": "/img/thiet-bi-mang/Ruijie/AP/rg-rap72pro/rg-rap72pro.jpg"
+  },
+  "GWN7700MP": {
+    "name": "5-Port GE Unmanaged Switch Grandstream GWN7700MP",
+    "model": "GWN7700MP",
+    "code": "NET-GRA-SWT-0015",
+    "brand": "Grandstream",
+    "category": "Switch",
+    "productType": "Switch mạng",
+    "industry": "Thiết bị mạng",
+    "price": 2300000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "2.5 Gigabit Ports",
+        "5"
+      ],
+      [
+        "PoE Ports",
+        "4"
+      ],
+      [
+        "Enclosure",
+        "Metal"
+      ],
+      [
+        "Mounting",
+        "Desktop/ Wall-Mount"
+      ],
+      [
+        "Standards and Protocols",
+        "IEEE 802.3i, IEEE 802.3u, IEEE 802.3ab, IEEE 802.3bz(2.5GBASE-T), IEEE 802.3x, IEEE 802.1p, IEEE 802.1x, IEEE 802.3ae, IEEE 802.3aq, IEEE 802.3af, IEEE 802.3at"
+      ],
+      [
+        "Port Features",
+        "5× 100/1000/2500 Mbps RJ45 Ports; 1× SFP+ Fiber Port; AUTO Negotiation; AUTO MDI/MDIX"
+      ],
+      [
+        "Network Media",
+        "2.5GBase-T / 1000Base-T / 100Base-TX / 10 Base-Te, Half/Full-Duplex"
+      ],
+      [
+        "LED Indicators",
+        "Per port: Link/Activity Green; Per device: Power Green; Port1~4: PoE output - Yellow"
+      ],
+      [
+        "Mac Address Table",
+        "4K"
+      ],
+      [
+        "Switching Capacity",
+        "45 Gbps"
+      ],
+      [
+        "Jumbo Frame",
+        "9KB"
+      ],
+      [
+        "Power Adapter",
+        "External 53.5V/1.22A"
+      ],
+      [
+        "Max Power Consumption by Base System",
+        "7.2W"
+      ],
+      [
+        "Environmental",
+        "Operating Temperature: 0 to 40 °C; Operating Humidity: 10% to 90% Non-condensing"
+      ],
+      [
+        "Dimensions (L x W x H)",
+        "145 x 80 x 27 mm"
+      ],
+      [
+        "Weight",
+        "0.31KG"
+      ],
+      [
+        "Compliance",
+        "FCC, CE, RCM, IC"
+      ]
+    ],
+    "description": [
+      "2.5 Gigabit Ports: 5",
+      "PoE Ports: 4",
+      "Enclosure: Metal",
+      "Mounting: Desktop/ Wall-Mount",
+      "Port Features: 5× 100/1000/2500 Mbps RJ45 Ports; 1× SFP+ Fiber Port; AUTO Negotiation; AUTO MDI/MDIX"
+    ],
+    "link": "/San-pham/thiet-bi-mang/Grandstream/Switch/gwn7700mp/gwn7700mp.html",
+    "image": "/img/thiet-bi-mang/Grandstream/Switch/gwn7700mp/gwn7700mp.jpg",
+    "thumbnail": "/img/thiet-bi-mang/Grandstream/Switch/gwn7700mp/gwn7700mp.jpg"
+  },
+  "GAC2570": {
+    "name": "Điện thoại hội nghị Grandstream GAC2570",
+    "model": "GAC2570",
+    "code": "PBX-GRA-TEL-0067",
+    "brand": "Grandstream",
+    "category": "Phone",
+    "productType": "Điện thoại hội nghị",
+    "industry": "Tổng đài",
+    "price": 17820000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Hệ điều hành",
+        "Android 10"
+      ],
+      [
+        "Màn hình",
+        "7” IPS cảm ứng, 1280 x 800"
+      ],
+      [
+        "Micro",
+        "12 micro đa hướng (MMAD)"
+      ],
+      [
+        "Phạm vi thu âm",
+        "5 mét"
+      ],
+      [
+        "Mở rộng",
+        "2 micro không dây GMD1208 (tối đa 20m)"
+      ],
+      [
+        "Loa",
+        "10W, dải tần 100Hz – 20kHz"
+      ],
+      [
+        "Hội nghị",
+        "Tối đa 12 bên"
+      ],
+      [
+        "Kết nối mạng",
+        "10/100/1000 Mbps, PoE+"
+      ],
+      [
+        "Wi-Fi",
+        "Wi-Fi 6 (2.4GHz & 5GHz)"
+      ],
+      [
+        "Bluetooth",
+        "5.0"
+      ],
+      [
+        "Giao thức",
+        "SIP, RTP, SRTP, TLS..."
+      ],
+      [
+        "Codec",
+        "G.711, G.722, Opus, G.729…"
+      ],
+      [
+        "Cổng kết nối",
+        "HDMI IN, USB, Line-out, Micro-USB"
+      ],
+      [
+        "Pin",
+        "3300mAh (~4 giờ đàm thoại)"
+      ],
+      [
+        "Kích thước",
+        "419.7 x 218.5 x 78.6 mm"
+      ],
+      [
+        "Trọng lượng",
+        "1.38 kg"
+      ]
+    ],
+    "description": [
+      "Cổng kết nối: HDMI IN, USB, Line-out, Micro-USB",
+      "Hệ điều hành: Android 10",
+      "Màn hình: 7” IPS cảm ứng, 1280 x 800",
+      "Micro: 12 micro đa hướng (MMAD)",
+      "Phạm vi thu âm: 5 mét"
+    ],
+    "link": "/San-pham/tong-dai/Grandsteam/phone/gac2570/gac2570.html",
+    "image": "/img/tong-dai/Grandsteam/phone/gac2570/gac2570.jpg",
+    "thumbnail": "/img/tong-dai/Grandsteam/phone/gac2570/gac2570.jpg"
+  },
+  "GAC2500": {
+    "name": "Điện thoại hội nghị Grandstream GAC2500",
+    "model": "GAC2500",
+    "code": "PBX-GRA-TEL-0068",
+    "brand": "Grandstream",
+    "category": "Phone",
+    "productType": "Điện thoại hội nghị",
+    "industry": "Tổng đài",
+    "price": 10210000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Hệ điều hành",
+        "Android 4.4"
+      ],
+      [
+        "Màn hình",
+        "4.3” cảm ứng, 800 x 480"
+      ],
+      [
+        "Tài khoản SIP",
+        "Tối đa 6"
+      ],
+      [
+        "Hội nghị",
+        "7 bên"
+      ],
+      [
+        "Công nghệ âm thanh",
+        "HD Audio, Full-duplex"
+      ],
+      [
+        "Micro",
+        "3 micro định hướng (360°)"
+      ],
+      [
+        "Phạm vi thu âm",
+        "~3.6 mét"
+      ],
+      [
+        "Loa",
+        "220 Hz – 18 kHz, tối đa 86 dB"
+      ],
+      [
+        "Kết nối mạng",
+        "Gigabit Ethernet, PoE+"
+      ],
+      [
+        "Wi-Fi",
+        "802.11 b/g/n"
+      ],
+      [
+        "Bluetooth",
+        "4.0"
+      ],
+      [
+        "Cổng kết nối",
+        "3.5 mm, USB Micro-B, RJ48 (daisy-chain)"
+      ],
+      [
+        "Giao thức",
+        "SIP, RTP, SRTP, TLS…"
+      ],
+      [
+        "Codec",
+        "G.711, G.722, Opus, G.729…"
+      ],
+      [
+        "Bảo mật",
+        "TLS, SRTP, AES"
+      ],
+      [
+        "Kích thước",
+        "280 x 285 x 60 mm"
+      ],
+      [
+        "Trọng lượng",
+        "1.34 kg"
+      ]
+    ],
+    "description": [
+      "Công nghệ âm thanh: HD Audio, Full-duplex",
+      "Cổng kết nối: 3.5 mm, USB Micro-B, RJ48 (daisy-chain)",
+      "Hệ điều hành: Android 4.4",
+      "Màn hình: 4.3” cảm ứng, 800 x 480",
+      "Tài khoản SIP: Tối đa 6"
+    ],
+    "link": "/San-pham/tong-dai/Grandsteam/phone/gac2500/gac2500.html",
+    "image": "/img/tong-dai/Grandsteam/phone/gac2500/gac2500.jpg",
+    "thumbnail": "/img/tong-dai/Grandsteam/phone/gac2500/gac2500.jpg"
   }
 }

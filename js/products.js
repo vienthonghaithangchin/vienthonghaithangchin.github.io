@@ -27,7 +27,7 @@ async function initializeProducts() {
       fetch("/data/products-import-20261030.json?v=20261210-images"),
       fetch("/data/products-manual-20261102.json?v=20261109-2"),
       fetch("/data/products-rack-20261119.json?v=20261119-3"),
-      fetch("/data/products-new-20261127.json?v=20261210-g3").catch(() => null),
+      fetch("/data/products-new-20261127.json?v=20261210-brands").catch(() => null),
       fetch("/data/price-overrides-20261030.json?v=20261109-2"),
       fetch("/data/specifications-nano-20261127.json?v=20261127-1").catch(() => null),
     ]);
@@ -263,12 +263,12 @@ function initializeDynamicCatalog() {
   const container = document.querySelector(".products[data-catalog]");
   if (!container) return;
 
-  const brand = normalize(container.dataset.brand);
+  const brand = normalizeCatalogBrand(container.dataset.brand);
   const category = normalize(container.dataset.category);
   const industry = normalize(container.dataset.industry);
 
   catalogState.visibleProducts = catalogState.allProducts.filter((product) => {
-    const matchesBrand = !brand || normalize(product.brand) === brand;
+    const matchesBrand = !brand || normalizeCatalogBrand(product.brand) === brand;
     const matchesCategory = !category || normalize(product.category) === category;
     const matchesIndustry = !industry || normalize(product.industry) === industry;
     return matchesBrand && matchesCategory && matchesIndustry;
@@ -699,6 +699,11 @@ function numericPrice(price) {
   return Number.isFinite(value) ? value : 0;
 }
 
+function normalizeCatalogBrand(value) {
+  const key = normalize(value).replace(/\s+/g, " ");
+  return key === "ubiquiti unifi" ? "unifi" : key;
+}
+
 function normalize(value) {
   return String(value ?? "").trim().toLowerCase();
 }
@@ -733,11 +738,11 @@ function initializeCatalogToolbar() {
     return;
   }
 
-  const pageBrand = normalize(container.dataset.brand);
+  const pageBrand = normalizeCatalogBrand(container.dataset.brand);
   const pageCategory = normalize(container.dataset.category);
   const pageIndustry = normalize(container.dataset.industry);
   const scopedProducts = catalogState.allProducts.filter((product) => {
-    const matchesBrand = !pageBrand || normalize(product.brand) === pageBrand;
+    const matchesBrand = !pageBrand || normalizeCatalogBrand(product.brand) === pageBrand;
     const matchesCategory = !pageCategory || normalize(product.category) === pageCategory;
     const matchesIndustry = !pageIndustry || normalize(product.industry) === pageIndustry;
     return matchesBrand && matchesCategory && matchesIndustry;
@@ -757,7 +762,7 @@ function initializeCatalogToolbar() {
     }
   };
 
-  const brands = [...new Set(scopedProducts.map((product) => product.brand).filter(Boolean))]
+  const brands = [...new Set(scopedProducts.map((product) => normalizeCatalogBrand(product.brand) === "unifi" ? "Ubiquiti UniFi" : product.brand).filter(Boolean))]
     .sort((a, b) => a.localeCompare(b, "vi"));
   if (!pageBrand && brands.length > 1) {
     toolbar.appendChild(createCatalogCheckboxGroup(
@@ -765,7 +770,7 @@ function initializeCatalogToolbar() {
       "Thương hiệu",
       brands.map((brand) => [brand, brand]),
       (values) => {
-        catalogState.selectedBrands = new Set(values.map(normalize));
+        catalogState.selectedBrands = new Set(values.map(normalizeCatalogBrand));
         renderTechnicalFilters();
         applyCatalogFilter();
       },
@@ -1026,7 +1031,7 @@ function rackFacetValues(product) {
 
 function renderRackFilters(scopedProducts, host) {
   const products = scopedProducts.filter((product) =>
-    (!catalogState.selectedBrands.size || catalogState.selectedBrands.has(normalize(product.brand))) &&
+    (!catalogState.selectedBrands.size || catalogState.selectedBrands.has(normalizeCatalogBrand(product.brand))) &&
     (!catalogState.selectedProductTypes.size || catalogState.selectedProductTypes.has(normalize(product.productType || product.category))),
   ).map(rackFacetValues);
   host.replaceChildren();
@@ -1063,7 +1068,7 @@ function renderCatalogTechnicalFilter(scopedProducts, host) {
   host.replaceChildren();
   if (!kind) return;
   const brandScopedProducts = catalogState.selectedBrands.size > 0
-    ? scopedProducts.filter((product) => catalogState.selectedBrands.has(normalize(product.brand)))
+    ? scopedProducts.filter((product) => catalogState.selectedBrands.has(normalizeCatalogBrand(product.brand)))
     : scopedProducts;
   const eligibleProducts = catalogState.selectedProductTypes.size > 0
     ? brandScopedProducts.filter((product) => catalogState.selectedProductTypes.has(normalize(product.productType || product.category)))
@@ -1135,17 +1140,17 @@ function applyCatalogFilter(options = {}) {
     catalogState.selectedTechnicalValues = value ? new Set([value]) : new Set();
   }
 
-  const pageBrand = normalize(container.dataset.brand);
+  const pageBrand = normalizeCatalogBrand(container.dataset.brand);
   const pageCategory = normalize(container.dataset.category);
   const pageIndustry = normalize(container.dataset.industry);
   const keyword = normalize(catalogState.keyword);
   const keywordTokens = keyword.split(/\s+/).filter(Boolean);
 
   catalogState.visibleProducts = catalogState.allProducts.filter((product) => {
-    const matchesBrand = !pageBrand || normalize(product.brand) === pageBrand;
+    const matchesBrand = !pageBrand || normalizeCatalogBrand(product.brand) === pageBrand;
     const matchesSelectedBrand =
       catalogState.selectedBrands.size === 0 ||
-      catalogState.selectedBrands.has(normalize(product.brand));
+      catalogState.selectedBrands.has(normalizeCatalogBrand(product.brand));
     const matchesPageCategory = !pageCategory || normalize(product.category) === pageCategory;
     const matchesCategory =
       catalogState.selectedCategory === "all" ||

@@ -7513,5 +7513,3381 @@
     "hidden": false,
     "image": "/img/bao-trom/Karassn/accessory/ks-71be/ks-71be.jpg",
     "thumbnail": "/img/bao-trom/Karassn/accessory/ks-71be/ks-71be.jpg"
+  },
+  "DS-2CD1023G3-LIU": {
+    "name": "Camera IP 2MP Hikvision DS-2CD1023G3-LIU",
+    "model": "DS-2CD1023G3-LIU",
+    "code": "CAM-HIK-BUL-0123",
+    "brand": "Hikvision",
+    "category": "Bullet",
+    "productType": "Camera Thân IP",
+    "industry": "Camera giám sát",
+    "resolution": "2MP",
+    "price": 1190000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "description": [
+      "Độ phân giải tối đa: 1920 × 1080 pixel (2 MP)",
+      "Tầm chiếu sáng bổ trợ: Tối đa 30 m",
+      "Âm thanh: Micro tích hợp",
+      "Chuẩn bảo vệ: IP67 (chống bụi, nước)",
+      "Cảm biến hình ảnh: 1/2.9” Progressive Scan CMOS"
+    ],
+    "specifications": [
+      [
+        "Cảm biến hình ảnh",
+        "1/2.9” Progressive Scan CMOS"
+      ],
+      [
+        "Độ phân giải tối đa",
+        "1920 × 1080 pixel (2 MP)"
+      ],
+      [
+        "Độ nhạy sáng tối thiểu",
+        "0.003 Lux @ F1.6, AGC ON; 0 Lux với hồng ngoại"
+      ],
+      [
+        "Ống kính cố định",
+        "4 mm (tùy chọn 2.8 mm)"
+      ],
+      [
+        "Khẩu độ",
+        "F1.6"
+      ],
+      [
+        "Góc quan sát ngang",
+        "82° (4 mm); 103° (2.8 mm)"
+      ],
+      [
+        "Tầm chiếu sáng bổ trợ",
+        "Tối đa 30 m"
+      ],
+      [
+        "Công nghệ chiếu sáng",
+        "Smart Hybrid Light, hồng ngoại và ánh sáng trắng"
+      ],
+      [
+        "Chuẩn nén video",
+        "H.265+, H.265, H.264+, H.264"
+      ],
+      [
+        "Tốc độ khung hình luồng chính",
+        "25 fps ở 1920 × 1080 (50 Hz); 30 fps (60 Hz)"
+      ],
+      [
+        "Âm thanh",
+        "Micro tích hợp"
+      ],
+      [
+        "Phát hiện sự kiện",
+        "Phát hiện chuyển động, phân loại người/phương tiện/động vật"
+      ],
+      [
+        "Cổng mạng",
+        "1 cổng RJ45 Ethernet 10/100 Mbps"
+      ],
+      [
+        "Nguồn cấp",
+        "12 VDC hoặc PoE IEEE 802.3af"
+      ],
+      [
+        "Chuẩn bảo vệ",
+        "IP67 (chống bụi, nước)"
+      ],
+      [
+        "Kích thước",
+        "69.1 × 66.9 × 172.9 mm"
+      ],
+      [
+        "Trọng lượng",
+        "~310g"
+      ]
+    ],
+    "hidden": false,
+    "link": "/San-pham/Camera/Camera-Hikvision/Bullet/ds-2cd1023g3-liu/ds-2cd1023g3-liu.html",
+    "thumbnail": "/img/Camera/Camera-Hikvision/Bullet/ds-2cd1023g3-liu/ds-2cd1023g3-liu.jpg",
+    "image": "/img/Camera/Camera-Hikvision/Bullet/ds-2cd1023g3-liu/ds-2cd1023g3-liu.jpg"
+  },
+  "DS-2CD1027G3-LIUF": {
+    "name": "Camera IP 2MP Hikvision DS-2CD1027G3-LIUF",
+    "model": "DS-2CD1027G3-LIUF",
+    "code": "CAM-HIK-BUL-0124",
+    "brand": "Hikvision",
+    "category": "Bullet",
+    "productType": "Camera Thân IP",
+    "industry": "Camera giám sát",
+    "resolution": "2MP",
+    "price": 1710000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "description": [
+      "Độ phân giải: 2 MP (1920 × 1080)",
+      "Tầm chiếu sáng: Tối đa 30m (IR và ánh sáng trắng)",
+      "Âm thanh: 1 micro tích hợp, âm thanh Mono",
+      "Lưu trữ: Khe thẻ microSD/microSDHC/microSDXC, tối đa 512 GB",
+      "Chuẩn bảo vệ: IP67 (chống bụi, nước)"
+    ],
+    "specifications": [
+      [
+        "Cảm biến hình ảnh",
+        "1/2.8” CMOS quét liên tục"
+      ],
+      [
+        "Độ phân giải",
+        "2 MP (1920 × 1080)"
+      ],
+      [
+        "Độ nhạy sáng tối thiểu",
+        "0,0005 lux (F1.0, AGC ON); 0 lux khi bật đèn"
+      ],
+      [
+        "Ống kính",
+        "Tiêu cự cố định 2,8 mm hoặc 4 mm"
+      ],
+      [
+        "Góc quan sát ngang",
+        "106° (2,8 mm); 88° (4 mm)"
+      ],
+      [
+        "Tầm chiếu sáng",
+        "Tối đa 30m (IR và ánh sáng trắng)"
+      ],
+      [
+        "Chuẩn nén video",
+        "H.265+, H.265, H.264+, H.264; luồng phụ hỗ trợ MJPEG"
+      ],
+      [
+        "Tốc độ khung hình",
+        "Tối đa 25 fps (50 Hz), 30 fps (60 Hz)"
+      ],
+      [
+        "Chống ngược sáng",
+        "WDR 120 dB; hỗ trợ BLC, HLC, 3D DNR"
+      ],
+      [
+        "Âm thanh",
+        "1 micro tích hợp, âm thanh Mono"
+      ],
+      [
+        "Phát hiện chuyển động",
+        "Motion Detection 3.0, phân loại người và phương tiện"
+      ],
+      [
+        "Lưu trữ",
+        "Khe thẻ microSD/microSDHC/microSDXC, tối đa 512 GB"
+      ],
+      [
+        "Giao diện mạng",
+        "1 cổng RJ45 10/100 Mbps"
+      ],
+      [
+        "Chuẩn tích hợp",
+        "ONVIF Profile S/G/T, ISAPI, SDK"
+      ],
+      [
+        "Nguồn điện",
+        "DC 12V ±25% hoặc PoE IEEE 802.3af Class 3"
+      ],
+      [
+        "Công suất tối đa",
+        "6,9 W (DC); 8,5 W (PoE)"
+      ],
+      [
+        "Chuẩn bảo vệ",
+        "IP67 (chống bụi, nước)"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-30°C đến 60°C"
+      ],
+      [
+        "Kích thước",
+        "69,1 × 66,9 × 172,9 mm"
+      ],
+      [
+        "Khối lượng",
+        "Khoảng 335 g"
+      ]
+    ],
+    "hidden": false,
+    "link": "/San-pham/Camera/Camera-Hikvision/Bullet/ds-2cd1027g3-liuf/ds-2cd1027g3-liuf.html",
+    "thumbnail": "/img/Camera/Camera-Hikvision/Bullet/ds-2cd1027g3-liuf/ds-2cd1027g3-liuf.jpg",
+    "image": "/img/Camera/Camera-Hikvision/Bullet/ds-2cd1027g3-liuf/ds-2cd1027g3-liuf.jpg"
+  },
+  "DS-2CD1047G3-LIUF": {
+    "name": "Camera IP 4MP Hikvision DS-2CD1047G3-LIUF",
+    "model": "DS-2CD1047G3-LIUF",
+    "code": "CAM-HIK-BUL-0125",
+    "brand": "Hikvision",
+    "category": "Bullet",
+    "productType": "Camera Thân IP",
+    "industry": "Camera giám sát",
+    "resolution": "4MP",
+    "price": 1770000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "description": [
+      "Độ phân giải tối đa: 4 MP (2560 × 1440)",
+      "Tầm chiếu sáng: Tối đa 30 m",
+      "Lưu trữ: Khe thẻ microSD/microSDHC/microSDXC, tối đa 512 GB",
+      "Chuẩn bảo vệ: IP67 (chống bụi nước)",
+      "Cảm biến hình ảnh: 1/3” Progressive Scan CMOS"
+    ],
+    "specifications": [
+      [
+        "Cảm biến hình ảnh",
+        "1/3” Progressive Scan CMOS"
+      ],
+      [
+        "Độ phân giải tối đa",
+        "4 MP (2560 × 1440)"
+      ],
+      [
+        "Độ nhạy sáng màu",
+        "0,0005 lux @ F1.0, AGC ON"
+      ],
+      [
+        "Công nghệ hình ảnh",
+        "ColorVu 3.0, HikAI-ISP"
+      ],
+      [
+        "Ống kính",
+        "Cố định, 2,8 mm hoặc 4 mm"
+      ],
+      [
+        "Góc nhìn ngang",
+        "95,7° (2,8 mm); 79,6° (4 mm)"
+      ],
+      [
+        "Đèn hỗ trợ ban đêm",
+        "Hồng ngoại IR và ánh sáng trắng"
+      ],
+      [
+        "Tầm chiếu sáng",
+        "Tối đa 30 m"
+      ],
+      [
+        "Tính năng phát hiện",
+        "Motion Detection 3.0, phân loại người và phương tiện"
+      ],
+      [
+        "Tính năng âm thanh",
+        "Micro, loa tích hợp, đàm thoại hai chiều"
+      ],
+      [
+        "Lưu trữ",
+        "Khe thẻ microSD/microSDHC/microSDXC, tối đa 512 GB"
+      ],
+      [
+        "Chuẩn nén video",
+        "H.265+, H.265, H.264+, H.264"
+      ],
+      [
+        "Tốc độ khung hình",
+        "Tối đa 25 fps ở 50 Hz"
+      ],
+      [
+        "Cổng mạng",
+        "1 × RJ45 10/100 Mbps"
+      ],
+      [
+        "Cấp nguồn",
+        "12 VDC ±25% hoặc PoE IEEE 802.3af"
+      ],
+      [
+        "Công suất tiêu thụ",
+        "Tối đa 8,9 W (12 VDC); 10,5 W (PoE)"
+      ],
+      [
+        "Chuẩn bảo vệ",
+        "IP67 (chống bụi nước)"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-30°C đến 60°C"
+      ],
+      [
+        "Kích thước",
+        "69,1 × 67,4 × 179 mm"
+      ],
+      [
+        "Khối lượng",
+        "Khoảng 450 g"
+      ]
+    ],
+    "hidden": false,
+    "link": "/San-pham/Camera/Camera-Hikvision/Bullet/ds-2cd1047g3-liuf/ds-2cd1047g3-liuf.html",
+    "thumbnail": "/img/Camera/Camera-Hikvision/Bullet/ds-2cd1047g3-liuf/ds-2cd1047g3-liuf.jpg",
+    "image": "/img/Camera/Camera-Hikvision/Bullet/ds-2cd1047g3-liuf/ds-2cd1047g3-liuf.jpg"
+  },
+  "DS-2CD1047G3H-LIU/SRB": {
+    "name": "Camera IP 4MP Hikvision DS-2CD1047G3H-LIU/SRB",
+    "model": "DS-2CD1047G3H-LIU/SRB",
+    "code": "CAM-HIK-BUL-0126",
+    "brand": "Hikvision",
+    "category": "Bullet",
+    "productType": "Camera Thân IP",
+    "industry": "Camera giám sát",
+    "resolution": "4MP",
+    "price": 2320000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "description": [
+      "Độ phân giải: 4 MP (2560 × 1440)",
+      "Tầm chiếu sáng: Tối đa 30m",
+      "Âm thanh: Micro tích hợp",
+      "Chuẩn bảo vệ: IP67 (chống bụi nước)",
+      "Cảm biến hình ảnh: 1/1.8” Progressive Scan CMOS"
+    ],
+    "specifications": [
+      [
+        "Độ phân giải",
+        "4 MP (2560 × 1440)"
+      ],
+      [
+        "Cảm biến hình ảnh",
+        "1/1.8” Progressive Scan CMOS"
+      ],
+      [
+        "Công nghệ hình ảnh",
+        "ColorVu 3.0, HikAI-ISP"
+      ],
+      [
+        "Ống kính",
+        "2.8 mm (104°) / 4 mm (89.3°)"
+      ],
+      [
+        "Khẩu độ",
+        "F1.0"
+      ],
+      [
+        "Tầm chiếu sáng",
+        "Tối đa 30m"
+      ],
+      [
+        "Chuẩn nén",
+        "H.265+/H.265/H.264+/H.264"
+      ],
+      [
+        "Phát hiện thông minh",
+        "Người & phương tiện (Motion Detection 3.0)"
+      ],
+      [
+        "Âm thanh",
+        "Micro tích hợp"
+      ],
+      [
+        "Khe cắm thẻ nhớ",
+        "Không hỗ trợ"
+      ],
+      [
+        "Chống ngược sáng WDR",
+        "120dB"
+      ],
+      [
+        "Chuẩn bảo vệ",
+        "IP67 (chống bụi nước)"
+      ],
+      [
+        "Nguồn điện",
+        "12VDC hoặc PoE 802.3af"
+      ],
+      [
+        "Công suất tối đa",
+        "10W"
+      ],
+      [
+        "Kích thước",
+        "69.1 × 67.4 × 179 mm"
+      ],
+      [
+        "Trọng lượng",
+        "~315g"
+      ]
+    ],
+    "hidden": false,
+    "link": "/San-pham/Camera/Camera-Hikvision/Bullet/ds-2cd1047g3h-liu-srb/ds-2cd1047g3h-liu-srb.html",
+    "thumbnail": "/img/Camera/Camera-Hikvision/Bullet/ds-2cd1047g3h-liu-srb/ds-2cd1047g3h-liu-srb.jpg",
+    "image": "/img/Camera/Camera-Hikvision/Bullet/ds-2cd1047g3h-liu-srb/ds-2cd1047g3h-liu-srb.jpg"
+  },
+  "DS-2CD1067G3-LIUF": {
+    "name": "Camera IP 6MP Hikvision DS-2CD1067G3-LIUF",
+    "model": "DS-2CD1067G3-LIUF",
+    "code": "CAM-HIK-BUL-0127",
+    "brand": "Hikvision",
+    "category": "Bullet",
+    "productType": "Camera Thân IP",
+    "industry": "Camera giám sát",
+    "resolution": "6MP",
+    "price": 2160000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "description": [
+      "Độ phân giải tối đa: 3200 × 1800 (6 MP)",
+      "Tầm xa chiếu sáng: Lên đến 30 m",
+      "Âm thanh: 1 micro tích hợp, hỗ trợ lọc nhiễu môi trường",
+      "Lưu trữ: Khe thẻ microSD/microSDHC/microSDXC, tối đa 512 GB",
+      "Chuẩn bảo vệ: IP67 (chống bụi, nước)"
+    ],
+    "specifications": [
+      [
+        "Cảm biến hình ảnh",
+        "1/2.4” Progressive Scan CMOS"
+      ],
+      [
+        "Độ phân giải tối đa",
+        "3200 × 1800 (6 MP)"
+      ],
+      [
+        "Độ nhạy sáng tối thiểu",
+        "0.0005 Lux @ F1.0, AGC ON; 0 Lux khi bật đèn hỗ trợ"
+      ],
+      [
+        "Ống kính",
+        "Tiêu cự cố định 2.8 mm hoặc 4 mm"
+      ],
+      [
+        "Góc nhìn ngang",
+        "109° (2.8 mm); 89° (4 mm)"
+      ],
+      [
+        "Công nghệ hình ảnh",
+        "ColorVu 3.0, HikAI-ISP, WDR 120 dB"
+      ],
+      [
+        "Công nghệ chiếu sáng",
+        "Smart Hybrid Light, hồng ngoại và ánh sáng trắng"
+      ],
+      [
+        "Tầm xa chiếu sáng",
+        "Lên đến 30 m"
+      ],
+      [
+        "Tốc độ khung hình",
+        "20 fps tại độ phân giải 3200 × 1800"
+      ],
+      [
+        "Chuẩn nén video",
+        "H.265+, H.265, H.264+, H.264"
+      ],
+      [
+        "Phát hiện thông minh",
+        "Motion Detection 3.0, phân loại người và phương tiện"
+      ],
+      [
+        "Âm thanh",
+        "1 micro tích hợp, hỗ trợ lọc nhiễu môi trường"
+      ],
+      [
+        "Lưu trữ",
+        "Khe thẻ microSD/microSDHC/microSDXC, tối đa 512 GB"
+      ],
+      [
+        "Giao diện mạng",
+        "1 cổng RJ45 10/100 Mbps"
+      ],
+      [
+        "Nguồn cấp",
+        "12V DC ±25% hoặc PoE IEEE 802.3af"
+      ],
+      [
+        "Công suất tiêu thụ",
+        "Tối đa 7.1 W (DC); 8.6 W (PoE)"
+      ],
+      [
+        "Chuẩn bảo vệ",
+        "IP67 (chống bụi, nước)"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-30°C đến 60°C"
+      ],
+      [
+        "Kích thước",
+        "172.9 × 69.8 × 67.9 mm"
+      ],
+      [
+        "Trọng lượng",
+        "Khoảng 330 g"
+      ]
+    ],
+    "hidden": false,
+    "link": "/San-pham/Camera/Camera-Hikvision/Bullet/ds-2cd1067g3-liuf/ds-2cd1067g3-liuf.html",
+    "thumbnail": "/img/Camera/Camera-Hikvision/Bullet/ds-2cd1067g3-liuf/ds-2cd1067g3-liuf.jpg",
+    "image": "/img/Camera/Camera-Hikvision/Bullet/ds-2cd1067g3-liuf/ds-2cd1067g3-liuf.jpg"
+  },
+  "DS-2CD1127G3-LIUF": {
+    "name": "Camera IP 2MP Hikvision DS-2CD1127G3-LIUF",
+    "model": "DS-2CD1127G3-LIUF",
+    "code": "CAM-HIK-DOM-0080",
+    "brand": "Hikvision",
+    "category": "Dome",
+    "productType": "Camera Dome IP",
+    "industry": "Camera giám sát",
+    "resolution": "2MP",
+    "price": 1710000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "description": [
+      "Độ phân giải: 2 MP (1920 × 1080)",
+      "Tầm chiếu sáng: Tối đa 30m (hồng ngoại và ánh sáng trắng)",
+      "Âm thanh: Micro tích hợp",
+      "Lưu trữ: Khe thẻ nhớ microSD tối đa 512 GB",
+      "Chuẩn bảo vệ: IP67, IK08"
+    ],
+    "specifications": [
+      [
+        "Cảm biến hình ảnh",
+        "1/2.8” Progressive Scan CMOS"
+      ],
+      [
+        "Độ phân giải",
+        "2 MP (1920 × 1080)"
+      ],
+      [
+        "Độ nhạy sáng tối thiểu",
+        "0,0005 lux @ F1.0, AGC bật; 0 lux khi bật đèn"
+      ],
+      [
+        "Ống kính",
+        "Cố định, 2.8 mm (hoặc tùy chọn 4 mm)"
+      ],
+      [
+        "Góc nhìn ngang",
+        "106°"
+      ],
+      [
+        "Công nghệ hình ảnh",
+        "ColorVu 3.0, HikAI-ISP, WDR 120 dB"
+      ],
+      [
+        "Tầm chiếu sáng",
+        "Tối đa 30m (hồng ngoại và ánh sáng trắng)"
+      ],
+      [
+        "Tốc độ khung hình tối đa",
+        "25 fps (50 Hz); 30 fps (60 Hz) ở Full HD"
+      ],
+      [
+        "Chuẩn nén video",
+        "H.265+, H.265, H.264+, H.264; luồng phụ hỗ trợ MJPEG"
+      ],
+      [
+        "Âm thanh",
+        "Micro tích hợp"
+      ],
+      [
+        "Phát hiện chuyển động",
+        "Motion Detection 3.0, phân loại người và phương tiện"
+      ],
+      [
+        "Lưu trữ",
+        "Khe thẻ nhớ microSD tối đa 512 GB"
+      ],
+      [
+        "Cổng mạng",
+        "1 × RJ45 10/100 Mbps"
+      ],
+      [
+        "Giao thức tích hợp",
+        "ONVIF Profile S/T; Profile G"
+      ],
+      [
+        "Nguồn cấp",
+        "12 VDC ±25%, tối đa 6W; PoE IEEE 802.3af, tối đa 7.5W"
+      ],
+      [
+        "Chuẩn bảo vệ",
+        "IP67, IK08"
+      ],
+      [
+        "Kích thước",
+        "Ø121.5 × 97.6 mm"
+      ],
+      [
+        "Trọng lượng",
+        "Khoảng 550 g"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-30°C đến 60°C"
+      ]
+    ],
+    "hidden": false,
+    "link": "/San-pham/Camera/Camera-Hikvision/Dome/ds-2cd1127g3-liuf/ds-2cd1127g3-liuf.html",
+    "thumbnail": "/img/Camera/Camera-Hikvision/Dome/ds-2cd1127g3-liuf/ds-2cd1127g3-liuf.jpg",
+    "image": "/img/Camera/Camera-Hikvision/Dome/ds-2cd1127g3-liuf/ds-2cd1127g3-liuf.jpg"
+  },
+  "DS-2CD1167G3-LIUF": {
+    "name": "Camera IP 6MP Hikvision DS-2CD1167G3-LIUF",
+    "model": "DS-2CD1167G3-LIUF",
+    "code": "CAM-HIK-DOM-0081",
+    "brand": "Hikvision",
+    "category": "Dome",
+    "productType": "Camera Dome IP",
+    "industry": "Camera giám sát",
+    "resolution": "6MP",
+    "price": 2160000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "description": [
+      "Độ phân giải tối đa: 3200 × 1800 (6 MP)",
+      "Tầm chiếu sáng bổ trợ: Lên đến 30 m, hồng ngoại và ánh sáng trắng",
+      "Âm thanh: Micro tích hợp",
+      "Lưu trữ trên camera: Khe thẻ microSD/microSDHC/microSDXC tối đa 512 GB",
+      "Chuẩn bảo vệ: IP67 chống bụi, nước; IK08 chống va đập"
+    ],
+    "specifications": [
+      [
+        "Cảm biến hình ảnh",
+        "1/2.4” Progressive Scan CMOS"
+      ],
+      [
+        "Độ phân giải tối đa",
+        "3200 × 1800 (6 MP)"
+      ],
+      [
+        "Công nghệ hình ảnh",
+        "ColorVu 3.0, HikAI-ISP, WDR 120 dB, 3D DNR"
+      ],
+      [
+        "Ống kính",
+        "Tiêu cự cố định 2,8 mm hoặc 4 mm"
+      ],
+      [
+        "Góc nhìn ngang",
+        "109° (2,8 mm); 89° (4 mm)"
+      ],
+      [
+        "Tầm chiếu sáng bổ trợ",
+        "Lên đến 30 m, hồng ngoại và ánh sáng trắng"
+      ],
+      [
+        "Tốc độ khung hình",
+        "Tối đa 20 fps"
+      ],
+      [
+        "Chuẩn nén video",
+        "H.265+, H.265, H.264+, H.264"
+      ],
+      [
+        "Phát hiện chuyển động",
+        "Motion Detection 3.0, phân loại người và phương tiện"
+      ],
+      [
+        "Âm thanh",
+        "Micro tích hợp"
+      ],
+      [
+        "Lưu trữ trên camera",
+        "Khe thẻ microSD/microSDHC/microSDXC tối đa 512 GB"
+      ],
+      [
+        "Giao tiếp mạng",
+        "1 cổng RJ45 10/100 Mbps"
+      ],
+      [
+        "Giao thức tương thích",
+        "ONVIF, ISAPI, Hikvision SDK"
+      ],
+      [
+        "Nguồn cấp",
+        "12 VDC ± 25% hoặc PoE IEEE 802.3af"
+      ],
+      [
+        "Công suất tiêu thụ",
+        "Tối đa 6 W (12 VDC); 7,5 W (PoE)"
+      ],
+      [
+        "Chuẩn bảo vệ",
+        "IP67 chống bụi, nước; IK08 chống va đập"
+      ],
+      [
+        "Chất liệu",
+        "Đế kim loại, nắp nhựa"
+      ],
+      [
+        "Kích thước",
+        "Ø121,5 × 97,6 mm"
+      ],
+      [
+        "Trọng lượng",
+        "Khoảng 550 g"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-30°C đến 60°C"
+      ]
+    ],
+    "hidden": false,
+    "link": "/San-pham/Camera/Camera-Hikvision/Dome/ds-2cd1167g3-liuf/ds-2cd1167g3-liuf.html",
+    "thumbnail": "/img/Camera/Camera-Hikvision/Dome/ds-2cd1167g3-liuf/ds-2cd1167g3-liuf.jpg",
+    "image": "/img/Camera/Camera-Hikvision/Dome/ds-2cd1167g3-liuf/ds-2cd1167g3-liuf.jpg"
+  },
+  "DS-2CD1323G3-LIU": {
+    "name": "Camera IP 2MP Hikvision DS-2CD1323G3-LIU",
+    "model": "DS-2CD1323G3-LIU",
+    "code": "CAM-HIK-DOM-0082",
+    "brand": "Hikvision",
+    "category": "Dome",
+    "productType": "Camera Dome IP",
+    "industry": "Camera giám sát",
+    "resolution": "2MP",
+    "price": 1190000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "description": [
+      "Độ phân giải: 2 MP (1920 × 1080)",
+      "Tầm chiếu sáng: Lên đến 30 m",
+      "Micro tích hợp: Có, hỗ trợ thu âm",
+      "Chuẩn bảo vệ: IP67 (chống bụi, nước)",
+      "Cảm biến hình ảnh: 1/2.9\" Progressive Scan CMOS"
+    ],
+    "specifications": [
+      [
+        "Cảm biến hình ảnh",
+        "1/2.9\" Progressive Scan CMOS"
+      ],
+      [
+        "Độ phân giải",
+        "2 MP (1920 × 1080)"
+      ],
+      [
+        "Độ nhạy sáng tối thiểu",
+        "0.003 Lux @ F1.6, AGC bật; 0 Lux khi sử dụng hồng ngoại"
+      ],
+      [
+        "Ống kính",
+        "Ống kính cố định, 2.8 mm, 4 mm, F1.6"
+      ],
+      [
+        "Góc quan sát ngang",
+        "103° (2.8 mm) / 82° (4 mm)"
+      ],
+      [
+        "Ánh sáng hỗ trợ",
+        "Hồng ngoại IR và ánh sáng trắng"
+      ],
+      [
+        "Tầm chiếu sáng",
+        "Lên đến 30 m"
+      ],
+      [
+        "Tính năng hình ảnh",
+        "Digital WDR, BLC, HLC, 3D DNR, che vùng riêng tư"
+      ],
+      [
+        "Chuẩn nén video",
+        "H.265+, H.265, H.264+, H.264"
+      ],
+      [
+        "Micro tích hợp",
+        "Có, hỗ trợ thu âm"
+      ],
+      [
+        "Cổng mạng",
+        "RJ45 10/100 Mbps"
+      ],
+      [
+        "Nguồn cấp",
+        "12 VDC hoặc PoE IEEE 802.3af"
+      ],
+      [
+        "Công suất tiêu thụ tối đa",
+        "6 W (DC) / 7 W (PoE)"
+      ],
+      [
+        "Chuẩn bảo vệ",
+        "IP67 (chống bụi, nước)"
+      ],
+      [
+        "Kích thước",
+        "Ø 110 × 93 mm, trọng lượng: khoảng 385 g"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-30°C đến 60°C, độ ẩm: tối đa 95%(không ngưng tụ)"
+      ],
+      [
+        "Chất liệu",
+        "Vỏ nhựa, thân chính bằng kim loại"
+      ]
+    ],
+    "hidden": false,
+    "link": "/San-pham/Camera/Camera-Hikvision/Dome/ds-2cd1323g3-liu/ds-2cd1323g3-liu.html",
+    "thumbnail": "/img/Camera/Camera-Hikvision/Dome/ds-2cd1323g3-liu/ds-2cd1323g3-liu.jpg",
+    "image": "/img/Camera/Camera-Hikvision/Dome/ds-2cd1323g3-liu/ds-2cd1323g3-liu.jpg"
+  },
+  "DS-2CD1327G3-LIUF": {
+    "name": "Camera IP 2MP Hikvision DS-2CD1327G3-LIUF",
+    "model": "DS-2CD1327G3-LIUF",
+    "code": "CAM-HIK-DOM-0083",
+    "brand": "Hikvision",
+    "category": "Dome",
+    "productType": "Camera Dome IP",
+    "industry": "Camera giám sát",
+    "resolution": "2MP",
+    "price": 1710000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "description": [
+      "Độ phân giải tối đa: 1920 × 1080 (2 MP)",
+      "Tầm chiếu sáng: Lên đến 30 m",
+      "Âm thanh: Micro tích hợp",
+      "Lưu trữ: Khe thẻ microSD/microSDHC/microSDXC tối đa 512 GB",
+      "Chuẩn bảo vệ: IP67 (chống bụi và nước)"
+    ],
+    "specifications": [
+      [
+        "Cảm biến hình ảnh",
+        "1/2.8” Progressive Scan CMOS"
+      ],
+      [
+        "Độ phân giải tối đa",
+        "1920 × 1080 (2 MP)"
+      ],
+      [
+        "Ống kính",
+        "Tiêu cự cố định 2,8 mm hoặc 4 mm"
+      ],
+      [
+        "Góc nhìn ngang",
+        "106° (2,8 mm); 88° (4 mm)"
+      ],
+      [
+        "Đèn hỗ trợ",
+        "Hồng ngoại IR và ánh sáng trắng"
+      ],
+      [
+        "Tầm chiếu sáng",
+        "Lên đến 30 m"
+      ],
+      [
+        "Tốc độ khung hình",
+        "25 fps ở 50 Hz; 30 fps ở 60 Hz tại 1920 × 1080"
+      ],
+      [
+        "Chuẩn nén video",
+        "H.265+, H.265, H.264+, H.264"
+      ],
+      [
+        "Công nghệ hình ảnh",
+        "ColorVu 3.0, HikAI-ISP, WDR 120 dB, 3D DNR"
+      ],
+      [
+        "Phát hiện chuyển động",
+        "Motion Detection 3.0, phân loại người và phương tiện"
+      ],
+      [
+        "Âm thanh",
+        "Micro tích hợp"
+      ],
+      [
+        "Lưu trữ",
+        "Khe thẻ microSD/microSDHC/microSDXC tối đa 512 GB"
+      ],
+      [
+        "Giao tiếp mạng",
+        "1 cổng RJ45 10/100 Mbps"
+      ],
+      [
+        "Giao thức tương thích",
+        "ONVIF Profile S/G/T, ISAPI, SDK"
+      ],
+      [
+        "Nguồn cấp",
+        "12 VDC ± 25% hoặc PoE IEEE 802.3af"
+      ],
+      [
+        "Công suất tiêu thụ",
+        "Tối đa 6,2 W (12 VDC); 7,5 W (PoE)"
+      ],
+      [
+        "Chuẩn bảo vệ",
+        "IP67 (chống bụi và nước)"
+      ],
+      [
+        "Kích thước",
+        "Ø110 × 102,7 mm"
+      ],
+      [
+        "Trọng lượng",
+        "Khoảng 380 g"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-30°C đến 60°C"
+      ]
+    ],
+    "hidden": false,
+    "link": "/San-pham/Camera/Camera-Hikvision/Dome/ds-2cd1327g3-liuf/ds-2cd1327g3-liuf.html",
+    "thumbnail": "/img/Camera/Camera-Hikvision/Dome/ds-2cd1327g3-liuf/ds-2cd1327g3-liuf.jpg",
+    "image": "/img/Camera/Camera-Hikvision/Dome/ds-2cd1327g3-liuf/ds-2cd1327g3-liuf.jpg"
+  },
+  "DS-2CD1343G3-LIU": {
+    "name": "Camera IP 4MP Hikvision DS-2CD1343G3-LIU",
+    "model": "DS-2CD1343G3-LIU",
+    "code": "CAM-HIK-DOM-0084",
+    "brand": "Hikvision",
+    "category": "Dome",
+    "productType": "Camera Dome IP",
+    "industry": "Camera giám sát",
+    "resolution": "4MP",
+    "price": 1520000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "description": [
+      "Độ phân giải tối đa: 2688 × 1520 (4 MP)",
+      "Tầm xa chiếu sáng: Lên đến 30 m",
+      "Âm thanh: 1 micro tích hợp",
+      "Chuẩn bảo vệ: IP67 (chống bụi, nước)",
+      "Cảm biến hình ảnh: 1/3” Progressive Scan CMOS"
+    ],
+    "specifications": [
+      [
+        "Cảm biến hình ảnh",
+        "1/3” Progressive Scan CMOS"
+      ],
+      [
+        "Độ phân giải tối đa",
+        "2688 × 1520 (4 MP)"
+      ],
+      [
+        "Ống kính",
+        "Tiêu cự cố định 2.8 mm hoặc 4 mm"
+      ],
+      [
+        "Góc nhìn ngang",
+        "103° (2.8 mm); 83° (4 mm)"
+      ],
+      [
+        "Tầm xa chiếu sáng",
+        "Lên đến 30 m"
+      ],
+      [
+        "Công nghệ chiếu sáng",
+        "Smart Hybrid Light 3.0, hồng ngoại và ánh sáng trắng"
+      ],
+      [
+        "Tốc độ khung hình",
+        "Tối đa 25 fps (50 Hz); 24 fps (60 Hz) ở độ phân giải 4 MP"
+      ],
+      [
+        "Chuẩn nén video",
+        "H.265+, H.265, H.264+, H.264"
+      ],
+      [
+        "Chống ngược sáng",
+        "WDR 120 dB; hỗ trợ BLC, HLC, 3D DNR"
+      ],
+      [
+        "Phát hiện thông minh",
+        "Motion Detection 3.0, phân loại người và phương tiện"
+      ],
+      [
+        "Âm thanh",
+        "1 micro tích hợp"
+      ],
+      [
+        "Giao diện mạng",
+        "1 cổng RJ45 10/100 Mbps"
+      ],
+      [
+        "Nguồn cấp",
+        "12V DC ±25% hoặc PoE IEEE 802.3af"
+      ],
+      [
+        "Công suất tiêu thụ",
+        "Tối đa 6.5 W (DC); 7.5 W (PoE)"
+      ],
+      [
+        "Chuẩn bảo vệ",
+        "IP67 (chống bụi, nước)"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-30°C đến 60°C"
+      ],
+      [
+        "Kích thước",
+        "Ø110 × 93 mm"
+      ],
+      [
+        "Trọng lượng",
+        "Khoảng 385 g"
+      ]
+    ],
+    "hidden": false,
+    "link": "/San-pham/Camera/Camera-Hikvision/Dome/ds-2cd1343g3-liu/ds-2cd1343g3-liu.html",
+    "thumbnail": "/img/Camera/Camera-Hikvision/Dome/ds-2cd1343g3-liu/ds-2cd1343g3-liu.jpg",
+    "image": "/img/Camera/Camera-Hikvision/Dome/ds-2cd1343g3-liu/ds-2cd1343g3-liu.jpg"
+  },
+  "DS-2CD1347G3-LIUF": {
+    "name": "Camera IP 4MP Hikvision DS-2CD1347G3-LIUF",
+    "model": "DS-2CD1347G3-LIUF",
+    "code": "CAM-HIK-DOM-0085",
+    "brand": "Hikvision",
+    "category": "Dome",
+    "productType": "Camera Dome IP",
+    "industry": "Camera giám sát",
+    "resolution": "4MP",
+    "price": 1810000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "description": [
+      "Độ phân giải tối đa: 2560 × 1440 (4 MP)",
+      "Tầm chiếu sáng: Lên đến 30 m",
+      "Âm thanh: Micro tích hợp",
+      "Lưu trữ: Khe thẻ microSD/microSDHC/microSDXC tối đa 512 GB",
+      "Chuẩn bảo vệ: IP67 chống bụi và nước"
+    ],
+    "specifications": [
+      [
+        "Cảm biến hình ảnh",
+        "1/3” Progressive Scan CMOS"
+      ],
+      [
+        "Độ phân giải tối đa",
+        "2560 × 1440 (4 MP)"
+      ],
+      [
+        "Công nghệ hình ảnh",
+        "ColorVu 3.0, HikAI-ISP, WDR 120 dB, 3D DNR"
+      ],
+      [
+        "Ống kính",
+        "Tiêu cự cố định 2,8 mm hoặc 4 mm"
+      ],
+      [
+        "Góc nhìn ngang",
+        "101,5° (2,8 mm); 84,1° (4 mm)"
+      ],
+      [
+        "Đèn hỗ trợ",
+        "Hồng ngoại IR và ánh sáng trắng"
+      ],
+      [
+        "Tầm chiếu sáng",
+        "Lên đến 30 m"
+      ],
+      [
+        "Tốc độ khung hình",
+        "25 fps (50 Hz); 24 fps (60 Hz) tại 2560 × 1440"
+      ],
+      [
+        "Chuẩn nén video",
+        "H.265+, H.265, H.264+, H.264"
+      ],
+      [
+        "Phát hiện chuyển động",
+        "Motion Detection 3.0, phân loại người và phương tiện"
+      ],
+      [
+        "Âm thanh",
+        "Micro tích hợp"
+      ],
+      [
+        "Lưu trữ",
+        "Khe thẻ microSD/microSDHC/microSDXC tối đa 512 GB"
+      ],
+      [
+        "Giao tiếp mạng",
+        "1 cổng RJ45 10/100 Mbps"
+      ],
+      [
+        "Giao thức tương thích",
+        "ONVIF Profile S/G, ISAPI, SDK"
+      ],
+      [
+        "Nguồn cấp",
+        "12 VDC ± 25% hoặc PoE IEEE 802.3af"
+      ],
+      [
+        "Công suất tiêu thụ",
+        "Tối đa 6,2 W (12 VDC); 7,5 W (PoE)"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-30°C đến 60°C"
+      ],
+      [
+        "Chuẩn bảo vệ",
+        "IP67 chống bụi và nước"
+      ],
+      [
+        "Kích thước",
+        "Ø110 × 102,7 mm"
+      ],
+      [
+        "Trọng lượng",
+        "Khoảng 380 g"
+      ]
+    ],
+    "hidden": false,
+    "link": "/San-pham/Camera/Camera-Hikvision/Dome/ds-2cd1347g3-liuf/ds-2cd1347g3-liuf.html",
+    "thumbnail": "/img/Camera/Camera-Hikvision/Dome/ds-2cd1347g3-liuf/ds-2cd1347g3-liuf.jpg",
+    "image": "/img/Camera/Camera-Hikvision/Dome/ds-2cd1347g3-liuf/ds-2cd1347g3-liuf.jpg"
+  },
+  "DS-2CD1367G3-LIUF": {
+    "name": "Camera IP 6MP Hikvision DS-2CD1367G3-LIUF",
+    "model": "DS-2CD1367G3-LIUF",
+    "code": "CAM-HIK-DOM-0086",
+    "brand": "Hikvision",
+    "category": "Dome",
+    "productType": "Camera Dome IP",
+    "industry": "Camera giám sát",
+    "resolution": "6MP",
+    "price": 2160000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "description": [
+      "Độ phân giải tối đa: 3200 × 1800 (6 MP)",
+      "Tầm chiếu sáng bổ trợ: Lên đến 30m, IR và ánh sáng trắng",
+      "Âm thanh: Micro tích hợp",
+      "Lưu trữ: Khe thẻ microSD/microSDHC/microSDXC, tối đa 512 GB",
+      "Chuẩn bảo vệ: IP67 (chống bụi, nước)"
+    ],
+    "specifications": [
+      [
+        "Cảm biến hình ảnh",
+        "1/2.4” Progressive Scan CMOS"
+      ],
+      [
+        "Độ phân giải tối đa",
+        "3200 × 1800 (6 MP)"
+      ],
+      [
+        "Ống kính",
+        "Tiêu cự cố định 2.8 mm hoặc 4 mm"
+      ],
+      [
+        "Góc quan sát",
+        "109° (2.8 mm); 89° (4 mm)"
+      ],
+      [
+        "Tầm chiếu sáng bổ trợ",
+        "Lên đến 30m, IR và ánh sáng trắng"
+      ],
+      [
+        "Tốc độ khung hình",
+        "Tối đa 20 fps tại độ phân giải 6 MP"
+      ],
+      [
+        "Chuẩn nén video",
+        "H.265+, H.265, H.264+, H.264; luồng phụ hỗ trợ MJPEG"
+      ],
+      [
+        "Chống ngược sáng",
+        "WDR 120 dB, BLC, HLC"
+      ],
+      [
+        "Giảm nhiễu",
+        "3D DNR"
+      ],
+      [
+        "Âm thanh",
+        "Micro tích hợp"
+      ],
+      [
+        "Lưu trữ",
+        "Khe thẻ microSD/microSDHC/microSDXC, tối đa 512 GB"
+      ],
+      [
+        "Giao tiếp mạng",
+        "1 cổng RJ45 10/100 Mbps"
+      ],
+      [
+        "Giao thức tích hợp",
+        "ONVIF Profile S/G/T, ISAPI, SDK"
+      ],
+      [
+        "Phát hiện sự kiện",
+        "Phát hiện chuyển động, phân loại người và phương tiện, cảnh báo giả mạo video"
+      ],
+      [
+        "Nguồn cấp",
+        "12V DC ±25% hoặc PoE IEEE 802.3af Class 3"
+      ],
+      [
+        "Công suất tiêu thụ tối đa",
+        "6,5W (12V DC); 7,8W (PoE)"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-30°C đến 60°C"
+      ],
+      [
+        "Chuẩn bảo vệ",
+        "IP67 (chống bụi, nước)"
+      ],
+      [
+        "Kích thước",
+        "Ø110 × 102,7 mm"
+      ],
+      [
+        "Trọng lượng",
+        "Khoảng 400g"
+      ]
+    ],
+    "hidden": false,
+    "link": "/San-pham/Camera/Camera-Hikvision/Dome/ds-2cd1367g3-liuf/ds-2cd1367g3-liuf.html",
+    "thumbnail": "/img/Camera/Camera-Hikvision/Dome/ds-2cd1367g3-liuf/ds-2cd1367g3-liuf.jpg",
+    "image": "/img/Camera/Camera-Hikvision/Dome/ds-2cd1367g3-liuf/ds-2cd1367g3-liuf.jpg"
+  },
+  "DS-2CD1B47G3-LIUF/LSRB": {
+    "name": "Camera IP 4MP Hikvision DS-2CD1B47G3-LIUF/LSRB",
+    "model": "DS-2CD1B47G3-LIUF/LSRB",
+    "code": "CAM-HIK-BUL-0128",
+    "brand": "Hikvision",
+    "category": "Bullet",
+    "productType": "Camera Thân IP",
+    "industry": "Camera giám sát",
+    "resolution": "4MP",
+    "price": 2650000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "description": [
+      "Độ phân giải tối đa: 4 MP (2560 × 1440 pixel)",
+      "Âm thanh và cảnh báo: Micro, loa tích hợp; còi và đèn chớp đỏ xanh",
+      "Lưu trữ: Khe thẻ microSD/microSDHC/microSDXC, tối đa 512 GB",
+      "Chuẩn bảo vệ: IP67 (chống bụi và nước)",
+      "Cảm biến hình ảnh: 1/3” Progressive Scan CMOS"
+    ],
+    "specifications": [
+      [
+        "Cảm biến hình ảnh",
+        "1/3” Progressive Scan CMOS"
+      ],
+      [
+        "Độ phân giải tối đa",
+        "4 MP (2560 × 1440 pixel)"
+      ],
+      [
+        "Độ nhạy sáng tối thiểu",
+        "0,0005 lux @ F1.0, AGC ON; 0 lux khi bật đèn"
+      ],
+      [
+        "Ống kính",
+        "Tiêu cự cố định 2,8 mm hoặc 4 mm"
+      ],
+      [
+        "Góc quan sát",
+        "2,8 mm: ngang 101°, dọc 55° 4 mm: ngang 84°, dọc 46°"
+      ],
+      [
+        "Công nghệ hình ảnh",
+        "ColorVu 3.0, HikAI-ISP, WDR 120 dB, 3D DNR"
+      ],
+      [
+        "Đèn trợ sáng",
+        "Hồng ngoại IR và ánh sáng trắng; tối đa 50m"
+      ],
+      [
+        "Chuẩn nén video",
+        "H.265+, H.265, H.264+, H.264; luồng phụ hỗ trợ MJPEG"
+      ],
+      [
+        "Tốc độ khung hình",
+        "Tối đa 25 fps"
+      ],
+      [
+        "Âm thanh và cảnh báo",
+        "Micro, loa tích hợp; còi và đèn chớp đỏ xanh"
+      ],
+      [
+        "Lưu trữ",
+        "Khe thẻ microSD/microSDHC/microSDXC, tối đa 512 GB"
+      ],
+      [
+        "Kết nối mạng",
+        "RJ45 10/100 Mbps; ONVIF Profile S/G, ISAPI, SDK"
+      ],
+      [
+        "Nguồn cấp",
+        "12 VDC ± 25%, tối đa 13,5 W; PoE IEEE 802.3at, Class 4, tối đa 14,5 W"
+      ],
+      [
+        "Chuẩn bảo vệ",
+        "IP67 (chống bụi và nước)"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-30°C đến 60°C"
+      ],
+      [
+        "Kích thước",
+        "336,8 × 197 × 144,6 mm"
+      ],
+      [
+        "Trọng lượng",
+        "~675 g"
+      ]
+    ],
+    "hidden": false,
+    "link": "/San-pham/Camera/Camera-Hikvision/Bullet/ds-2cd1b47g3-liuf-lsrb/ds-2cd1b47g3-liuf-lsrb.html",
+    "thumbnail": "/img/Camera/Camera-Hikvision/Bullet/ds-2cd1b47g3-liuf-lsrb/ds-2cd1b47g3-liuf-lsrb.jpg",
+    "image": "/img/Camera/Camera-Hikvision/Bullet/ds-2cd1b47g3-liuf-lsrb/ds-2cd1b47g3-liuf-lsrb.jpg"
+  },
+  "DS-2CD1B47G3-LIUF/SRB": {
+    "name": "Camera IP 4MP Hikvision DS-2CD1B47G3-LIUF/SRB",
+    "model": "DS-2CD1B47G3-LIUF/SRB",
+    "code": "CAM-HIK-BUL-0129",
+    "brand": "Hikvision",
+    "category": "Bullet",
+    "productType": "Camera Thân IP",
+    "industry": "Camera giám sát",
+    "resolution": "4MP",
+    "price": 2070000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "description": [
+      "Độ phân giải tối đa: 2560 × 1440 (4 MP)",
+      "Âm thanh: Micro và loa tích hợp",
+      "Lưu trữ: Khe thẻ microSD/microSDHC/microSDXC, tối đa 512 GB",
+      "Chuẩn bảo vệ: IP67 (chống bụi và nước)",
+      "Cảm biến hình ảnh: 1/3” Progressive Scan CMOS"
+    ],
+    "specifications": [
+      [
+        "Cảm biến hình ảnh",
+        "1/3” Progressive Scan CMOS"
+      ],
+      [
+        "Độ phân giải tối đa",
+        "2560 × 1440 (4 MP)"
+      ],
+      [
+        "Độ nhạy sáng tối thiểu",
+        "0,0005 lux @ F1.0, AGC bật"
+      ],
+      [
+        "Ống kính",
+        "Cố định, tùy chọn 2,8 mm hoặc 4 mm"
+      ],
+      [
+        "Góc quan sát (ngang)",
+        "101,5° (2,8 mm); 84,1° (4 mm)"
+      ],
+      [
+        "Đèn trợ sáng",
+        "Hồng ngoại và ánh sáng trắng, tầm chiếu tối đa 50m"
+      ],
+      [
+        "Cảnh báo chủ động",
+        "Đèn chớp đỏ xanh và cảnh báo âm thanh"
+      ],
+      [
+        "Âm thanh",
+        "Micro và loa tích hợp"
+      ],
+      [
+        "Chuẩn nén video",
+        "H.265+, H.265, H.264+, H.264; luồng phụ hỗ trợ MJPEG"
+      ],
+      [
+        "Tính năng hình ảnh",
+        "WDR 120dB, BLC, HLC, 3D DNR"
+      ],
+      [
+        "Phát hiện sự kiện",
+        "Phát hiện chuyển động, phân loại người và phương tiện, cảnh báo can thiệp video"
+      ],
+      [
+        "Lưu trữ",
+        "Khe thẻ microSD/microSDHC/microSDXC, tối đa 512 GB"
+      ],
+      [
+        "Giao tiếp mạng",
+        "RJ45 10/100 Mbps; ONVIF Profile S/G, ISAPI, SDK"
+      ],
+      [
+        "Đàm thoại",
+        "Đàm thoại hai chiều qua camera và Hik-Connect"
+      ],
+      [
+        "Nguồn cấp",
+        "12V DC ±25%, tối đa 8,4W; PoE IEEE 802.3af Class 3, tối đa 10,2W"
+      ],
+      [
+        "Chuẩn bảo vệ",
+        "IP67 (chống bụi và nước)"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-30°C đến 60°C"
+      ],
+      [
+        "Kích thước",
+        "285,8 × 88,1 × 83,4 mm"
+      ],
+      [
+        "Trọng lượng",
+        "Khoảng 690g"
+      ]
+    ],
+    "hidden": false,
+    "link": "/San-pham/Camera/Camera-Hikvision/Bullet/ds-2cd1b47g3-liuf-srb/ds-2cd1b47g3-liuf-srb.html",
+    "thumbnail": "/img/Camera/Camera-Hikvision/Bullet/ds-2cd1b47g3-liuf-srb/ds-2cd1b47g3-liuf-srb.jpg",
+    "image": "/img/Camera/Camera-Hikvision/Bullet/ds-2cd1b47g3-liuf-srb/ds-2cd1b47g3-liuf-srb.jpg"
+  },
+  "DS-2CD1B67G3-LIUF/LSRB": {
+    "name": "Camera IP 6MP Hikvision DS-2CD1B67G3-LIUF/LSRB",
+    "model": "DS-2CD1B67G3-LIUF/LSRB",
+    "code": "CAM-HIK-BUL-0130",
+    "brand": "Hikvision",
+    "category": "Bullet",
+    "productType": "Camera Thân IP",
+    "industry": "Camera giám sát",
+    "resolution": "6MP",
+    "price": 3080000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "description": [
+      "Độ phân giải tối đa: 6 MP (3200 × 1800 pixel)",
+      "Âm thanh: Micro & loa tích hợp, còi SoundMax, đèn chớp đỏ xanh",
+      "Lưu trữ: Khe thẻ microSD/microSDHC/microSDXC, tối đa 512 GB",
+      "Chuẩn bảo vệ: IP67 (chống bụi nước)",
+      "Cảm biến hình ảnh: 1/2.4” Progressive Scan CMOS"
+    ],
+    "specifications": [
+      [
+        "Cảm biến hình ảnh",
+        "1/2.4” Progressive Scan CMOS"
+      ],
+      [
+        "Độ phân giải tối đa",
+        "6 MP (3200 × 1800 pixel)"
+      ],
+      [
+        "Độ nhạy sáng tối thiểu",
+        "0,0005 lux @ F1.0, AGC ON; 0 lux khi bật đèn"
+      ],
+      [
+        "Ống kính",
+        "Tiêu cự cố định 2,8 mm hoặc 4 mm"
+      ],
+      [
+        "Góc quan sát",
+        "2,8 mm: ngang 109°, dọc 60° 4 mm: ngang 89°, dọc 49°"
+      ],
+      [
+        "Công nghệ hình ảnh",
+        "ColorVu 3.0, HikAI-ISP, WDR 120 dB, 3D DNR"
+      ],
+      [
+        "Đèn trợ sáng",
+        "Hồng ngoại IR và ánh sáng trắng, tối đa 50 m"
+      ],
+      [
+        "Chuẩn nén video",
+        "H.265+, H.265, H.264+, H.264; luồng phụ hỗ trợ MJPEG"
+      ],
+      [
+        "Tốc độ khung hình",
+        "Tối đa 20 fps"
+      ],
+      [
+        "Phát hiện sự kiện",
+        "Phát hiện chuyển động, phân loại người/phương tiện, cảnh báo phá hoại video"
+      ],
+      [
+        "Âm thanh",
+        "Micro & loa tích hợp, còi SoundMax, đèn chớp đỏ xanh"
+      ],
+      [
+        "Lưu trữ",
+        "Khe thẻ microSD/microSDHC/microSDXC, tối đa 512 GB"
+      ],
+      [
+        "Kết nối mạng",
+        "RJ45 10/100 Mbps; ONVIF Profile S/G/T, ISAPI, SDK"
+      ],
+      [
+        "Nguồn cấp",
+        "12 VDC ± 25%, tối đa 14 W; PoE IEEE 802.3at Class 4, tối đa 15 W"
+      ],
+      [
+        "Chuẩn bảo vệ",
+        "IP67 (chống bụi nước)"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-30°C đến 60°C"
+      ],
+      [
+        "Kích thước",
+        "336,8 × 197 × 144,6 mm"
+      ],
+      [
+        "Trọng lượng",
+        "~730 g"
+      ]
+    ],
+    "hidden": false,
+    "link": "/San-pham/Camera/Camera-Hikvision/Bullet/ds-2cd1b67g3-liuf-lsrb/ds-2cd1b67g3-liuf-lsrb.html",
+    "thumbnail": "/img/Camera/Camera-Hikvision/Bullet/ds-2cd1b67g3-liuf-lsrb/ds-2cd1b67g3-liuf-lsrb.jpg",
+    "image": "/img/Camera/Camera-Hikvision/Bullet/ds-2cd1b67g3-liuf-lsrb/ds-2cd1b67g3-liuf-lsrb.jpg"
+  },
+  "DS-2CD1T27G3-LIUF": {
+    "name": "Camera IP 2MP Hikvision DS-2CD1T27G3-LIUF",
+    "model": "DS-2CD1T27G3-LIUF",
+    "code": "CAM-HIK-BUL-0131",
+    "brand": "Hikvision",
+    "category": "Bullet",
+    "productType": "Camera Thân IP",
+    "industry": "Camera giám sát",
+    "resolution": "2MP",
+    "price": 1830000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "description": [
+      "Độ phân giải tối đa: 1920 × 1080 (2 MP)",
+      "Âm thanh: Micro tích hợp; hỗ trợ lọc nhiễu môi trường",
+      "Lưu trữ: Khe thẻ microSD/microSDHC/microSDXC, tối đa 512 GB",
+      "Chuẩn bảo vệ: IP67 (chống bụi và nước)",
+      "Cảm biến hình ảnh: 1/2.8” Progressive Scan CMOS"
+    ],
+    "specifications": [
+      [
+        "Cảm biến hình ảnh",
+        "1/2.8” Progressive Scan CMOS"
+      ],
+      [
+        "Độ phân giải tối đa",
+        "1920 × 1080 (2 MP)"
+      ],
+      [
+        "Độ nhạy sáng tối thiểu",
+        "0,0005 lux @ F1.0, AGC bật; 0 lux khi bật đèn"
+      ],
+      [
+        "Ống kính",
+        "Cố định, tùy chọn 2,8 mm hoặc 4 mm"
+      ],
+      [
+        "Góc quan sát (ngang)",
+        "106° (2,8 mm); 88° (4 mm)"
+      ],
+      [
+        "Đèn trợ sáng",
+        "Hồng ngoại và ánh sáng trắng; tối đa 50m"
+      ],
+      [
+        "Tốc độ khung hình",
+        "25 fps ở 50Hz; 30 fps ở 60Hz, độ phân giải tối đa 1080p"
+      ],
+      [
+        "Chuẩn nén video",
+        "H.265+, H.265, H.264+, H.264; luồng phụ hỗ trợ MJPEG"
+      ],
+      [
+        "Tính năng hình ảnh",
+        "WDR 120dB, BLC, HLC, 3D DNR"
+      ],
+      [
+        "Phát hiện sự kiện",
+        "Motion Detection 3.0, phát hiện can thiệp video, sự kiện bất thường"
+      ],
+      [
+        "Âm thanh",
+        "Micro tích hợp; hỗ trợ lọc nhiễu môi trường"
+      ],
+      [
+        "Lưu trữ",
+        "Khe thẻ microSD/microSDHC/microSDXC, tối đa 512 GB"
+      ],
+      [
+        "Giao tiếp mạng",
+        "RJ45 10/100 Mbps; ONVIF Profile S/G/T, ISAPI, SDK"
+      ],
+      [
+        "Nguồn cấp",
+        "12V DC ±25%, tối đa 6,2W; PoE IEEE 802.3af, Class 3, tối đa 7,5W"
+      ],
+      [
+        "Chuẩn bảo vệ",
+        "IP67 (chống bụi và nước)"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-30°C đến 60°C"
+      ],
+      [
+        "Kích thước",
+        "83,7 × 81 × 201,9 mm"
+      ],
+      [
+        "Trọng lượng",
+        "Khoảng 430g"
+      ]
+    ],
+    "hidden": false,
+    "link": "/San-pham/Camera/Camera-Hikvision/Bullet/ds-2cd1t27g3-liuf/ds-2cd1t27g3-liuf.html",
+    "thumbnail": "/img/Camera/Camera-Hikvision/Bullet/ds-2cd1t27g3-liuf/ds-2cd1t27g3-liuf.jpg",
+    "image": "/img/Camera/Camera-Hikvision/Bullet/ds-2cd1t27g3-liuf/ds-2cd1t27g3-liuf.jpg"
+  },
+  "DS-2CD1T47G3-LIUF": {
+    "name": "Camera IP 4MP Hikvision DS-2CD1T47G3-LIUF",
+    "model": "DS-2CD1T47G3-LIUF",
+    "code": "CAM-HIK-BUL-0132",
+    "brand": "Hikvision",
+    "category": "Bullet",
+    "productType": "Camera Thân IP",
+    "industry": "Camera giám sát",
+    "resolution": "4MP",
+    "price": 1910000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "description": [
+      "Độ phân giải tối đa: 2560 × 1440 (4 MP)",
+      "Âm thanh: Micro tích hợp, lọc nhiễu môi trường",
+      "Lưu trữ: Khe microSD/microSDHC/microSDXC, tối đa 512 GB",
+      "Chuẩn bảo vệ: IP67 (chống bụi và nước)",
+      "Cảm biến hình ảnh: 1/3” Progressive Scan CMOS"
+    ],
+    "specifications": [
+      [
+        "Cảm biến hình ảnh",
+        "1/3” Progressive Scan CMOS"
+      ],
+      [
+        "Độ phân giải tối đa",
+        "2560 × 1440 (4 MP)"
+      ],
+      [
+        "Độ nhạy sáng tối thiểu",
+        "0,0005 lux @ F1.0, AGC bật; 0 lux khi bật đèn"
+      ],
+      [
+        "Ống kính",
+        "Ống kính cố định, tùy chọn 2,8 mm hoặc 4 mm"
+      ],
+      [
+        "Góc quan sát (ngang)",
+        "101,5° (2,8 mm); 84,1° (4 mm)"
+      ],
+      [
+        "Đèn trợ sáng",
+        "Hồng ngoại và ánh sáng trắng, tầm chiếu tối đa 50m"
+      ],
+      [
+        "Tốc độ khung hình",
+        "Luồng chính: 25 fps ở 50Hz, 24 fps ở 60Hz; hỗ trợ nhiều độ phân giải"
+      ],
+      [
+        "Chuẩn nén video",
+        "H.265+, H.265, H.264+, H.264; luồng phụ hỗ trợ MJPEG"
+      ],
+      [
+        "Tính năng hình ảnh",
+        "WDR 120dB, BLC, HLC, 3D DNR"
+      ],
+      [
+        "Phát hiện sự kiện",
+        "Phát hiện chuyển động, phân loại người và phương tiện, cảnh báo can thiệp video"
+      ],
+      [
+        "Âm thanh",
+        "Micro tích hợp, lọc nhiễu môi trường"
+      ],
+      [
+        "Lưu trữ",
+        "Khe microSD/microSDHC/microSDXC, tối đa 512 GB"
+      ],
+      [
+        "Giao tiếp mạng",
+        "RJ45 10/100 Mbps; ONVIF Profile S/G, ISAPI, SDK"
+      ],
+      [
+        "Nguồn cấp",
+        "12V DC ±25%, tối đa 6,5W; PoE IEEE 802.3af Class 3, tối đa 7,8W"
+      ],
+      [
+        "Chuẩn bảo vệ",
+        "IP67 (chống bụi và nước)"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-30°C đến 60°C"
+      ],
+      [
+        "Kích thước",
+        "83,7 × 81 × 201,9 mm"
+      ],
+      [
+        "Trọng lượng",
+        "~430g"
+      ]
+    ],
+    "hidden": false,
+    "link": "/San-pham/Camera/Camera-Hikvision/Bullet/ds-2cd1t47g3-liuf/ds-2cd1t47g3-liuf.html",
+    "thumbnail": "/img/Camera/Camera-Hikvision/Bullet/ds-2cd1t47g3-liuf/ds-2cd1t47g3-liuf.jpg",
+    "image": "/img/Camera/Camera-Hikvision/Bullet/ds-2cd1t47g3-liuf/ds-2cd1t47g3-liuf.jpg"
+  },
+  "DS-2CD1T67G3-LIUF": {
+    "name": "Camera IP 6MP Hikvision DS-2CD1T67G3-LIUF",
+    "model": "DS-2CD1T67G3-LIUF",
+    "code": "CAM-HIK-BUL-0133",
+    "brand": "Hikvision",
+    "category": "Bullet",
+    "productType": "Camera Thân IP",
+    "industry": "Camera giám sát",
+    "resolution": "6MP",
+    "price": 2220000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "description": [
+      "Độ phân giải tối đa: 3200 × 1800 pixel (6 MP)",
+      "Tầm chiếu sáng: Lên đến 50m (hồng ngoại và đèn sáng trắng)",
+      "Âm thanh: Micro tích hợp, lọc nhiễu môi trường",
+      "Lưu trữ: Khe thẻ microSD/microSDHC/microSDXC, tối đa 512 GB",
+      "Chuẩn bảo vệ: IP67, chống bụi và nước"
+    ],
+    "specifications": [
+      [
+        "Cảm biến hình ảnh",
+        "1/2.4” Progressive Scan CMOS"
+      ],
+      [
+        "Độ phân giải tối đa",
+        "3200 × 1800 pixel (6 MP)"
+      ],
+      [
+        "Độ nhạy sáng tối thiểu",
+        "0,0005 lux @ F1.0, AGC ON; 0 lux khi bật đèn"
+      ],
+      [
+        "Ống kính",
+        "Tiêu cự cố định 4 mm (tùy chọn 2.8 mm)"
+      ],
+      [
+        "Góc nhìn",
+        "Ngang 89°, dọc 49°, chéo 105°"
+      ],
+      [
+        "Công nghệ hình ảnh",
+        "ColorVu 3.0, HikAI-ISP, WDR 120dB, 3D DNR"
+      ],
+      [
+        "Tầm chiếu sáng",
+        "Lên đến 50m (hồng ngoại và đèn sáng trắng)"
+      ],
+      [
+        "Tốc độ khung hình",
+        "Tối đa 20 fps"
+      ],
+      [
+        "Chuẩn nén video",
+        "H.265+, H.265, H.264+, H.264; luồng phụ hỗ trợ MJPEG"
+      ],
+      [
+        "Âm thanh",
+        "Micro tích hợp, lọc nhiễu môi trường"
+      ],
+      [
+        "Phát hiện sự kiện",
+        "Phát hiện chuyển động, phân loại người và phương tiện, cảnh báo phá hoại video"
+      ],
+      [
+        "Lưu trữ",
+        "Khe thẻ microSD/microSDHC/microSDXC, tối đa 512 GB"
+      ],
+      [
+        "Giao tiếp mạng",
+        "1 cổng RJ45 10/100 Mbps; ONVIF Profile S/G/T, ISAPI, SDK"
+      ],
+      [
+        "Nguồn cấp",
+        "12V DC ±25% hoặc PoE IEEE 802.3af, Class 3"
+      ],
+      [
+        "Công suất tiêu thụ",
+        "Tối đa 6,84W với nguồn DC; 8,3W với PoE"
+      ],
+      [
+        "Kích thước",
+        "81 × 83,7 × 201,9 mm"
+      ],
+      [
+        "Trọng lượng",
+        "khoảng 470g"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-30°C đến 60°C"
+      ],
+      [
+        "Chuẩn bảo vệ",
+        "IP67, chống bụi và nước"
+      ]
+    ],
+    "hidden": false,
+    "link": "/San-pham/Camera/Camera-Hikvision/Bullet/ds-2cd1t67g3-liuf/ds-2cd1t67g3-liuf.html",
+    "thumbnail": "/img/Camera/Camera-Hikvision/Bullet/ds-2cd1t67g3-liuf/ds-2cd1t67g3-liuf.jpg",
+    "image": "/img/Camera/Camera-Hikvision/Bullet/ds-2cd1t67g3-liuf/ds-2cd1t67g3-liuf.jpg"
+  },
+  "DS-2CD2023G3-LI2UY": {
+    "name": "Camera IP 2MP Hikvision DS-2CD2023G3-LI2UY",
+    "model": "DS-2CD2023G3-LI2UY",
+    "code": "CAM-HIK-BUL-0134",
+    "brand": "Hikvision",
+    "category": "Bullet",
+    "productType": "Camera Thân IP",
+    "industry": "Camera giám sát",
+    "resolution": "2MP",
+    "price": 2940000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "description": [
+      "Độ phân giải tối đa: 2 MP (1920 × 1080)",
+      "Âm thanh: 2 micro tích hợp",
+      "Lưu trữ: Khe thẻ microSD/microSDHC/microSDXC tối đa 512 GB; hỗ trợ NAS và ANR",
+      "Chuẩn bảo vệ: IP67; thiết kế chống ăn mòn NEMA 4X",
+      "Cảm biến hình ảnh: 1/2.8” Progressive Scan CMOS"
+    ],
+    "specifications": [
+      [
+        "Cảm biến hình ảnh",
+        "1/2.8” Progressive Scan CMOS"
+      ],
+      [
+        "Độ phân giải tối đa",
+        "2 MP (1920 × 1080)"
+      ],
+      [
+        "Độ nhạy sáng tối thiểu",
+        "0,001 lux @ F1.6, AGC ON; 0 lux khi bật đèn"
+      ],
+      [
+        "Ống kính",
+        "Tiêu cự cố định 2,8 mm (tùy chọn 4 mm/6 mm)"
+      ],
+      [
+        "Góc quan sát",
+        "112° (2,8m); 91° (4 mm)"
+      ],
+      [
+        "Công nghệ hình ảnh",
+        "DarkFighter, WDR 130 dB, AI WDR, 3D DNR, BLC, HLC"
+      ],
+      [
+        "Đèn trợ sáng",
+        "Hồng ngoại và ánh sáng trắng; tối đa 40m"
+      ],
+      [
+        "Chuẩn nén video",
+        "H.265+, H.265, H.264+, H.264; luồng phụ hỗ trợ MJPEG"
+      ],
+      [
+        "Tốc độ khung hình",
+        "25 fps ở 50 Hz; 30 fps ở 60 Hz tại 1920 × 1080"
+      ],
+      [
+        "Phân tích thông minh",
+        "AcuSense; phân loại người, phương tiện và động vật; bảo vệ chu vi"
+      ],
+      [
+        "Âm thanh",
+        "2 micro tích hợp"
+      ],
+      [
+        "Lưu trữ",
+        "Khe thẻ microSD/microSDHC/microSDXC tối đa 512 GB; hỗ trợ NAS và ANR"
+      ],
+      [
+        "Kết nối mạng",
+        "RJ45 10/100 Mbps; ONVIF Profile S/G/T, ISAPI, SDK, ISUP"
+      ],
+      [
+        "Nguồn cấp",
+        "12 VDC ± 25%, tối đa 6,6 W; PoE IEEE 802.3af Class 3, tối đa 7,3 W"
+      ],
+      [
+        "Chuẩn bảo vệ",
+        "IP67; thiết kế chống ăn mòn NEMA 4X"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-30°C đến 60°C"
+      ],
+      [
+        "Chất liệu",
+        "Kim loại"
+      ],
+      [
+        "Kích thước",
+        "Ø74,4 mm × 176,3 mm"
+      ],
+      [
+        "Trọng lượng",
+        "Khoảng 500 g"
+      ]
+    ],
+    "hidden": false,
+    "link": "/San-pham/Camera/Camera-Hikvision/Bullet/ds-2cd2023g3-li2uy/ds-2cd2023g3-li2uy.html",
+    "thumbnail": "/img/Camera/Camera-Hikvision/Bullet/ds-2cd2023g3-li2uy/ds-2cd2023g3-li2uy.jpg",
+    "image": "/img/Camera/Camera-Hikvision/Bullet/ds-2cd2023g3-li2uy/ds-2cd2023g3-li2uy.jpg"
+  },
+  "DS-2CD2043G3-LI2UY": {
+    "name": "Camera IP 4MP Hikvision DS-2CD2043G3-LI2UY",
+    "model": "DS-2CD2043G3-LI2UY",
+    "code": "CAM-HIK-BUL-0135",
+    "brand": "Hikvision",
+    "category": "Bullet",
+    "productType": "Camera Thân IP",
+    "industry": "Camera giám sát",
+    "resolution": "4MP",
+    "price": 3220000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "description": [
+      "Độ phân giải: 4 MP (2688 × 1520)",
+      "Tầm chiếu sáng: Lên đến 40 m",
+      "Âm thanh: Micro kép tích hợp",
+      "Lưu trữ: Khe thẻ nhớ microSD tối đa 512 GB, NAS, ANR",
+      "Chuẩn bảo vệ: IP67 (chống bụi, nước)"
+    ],
+    "specifications": [
+      [
+        "Cảm biến hình ảnh",
+        "1/2.9” Progressive Scan CMOS"
+      ],
+      [
+        "Độ phân giải",
+        "4 MP (2688 × 1520)"
+      ],
+      [
+        "Độ nhạy sáng",
+        "0,001 lux @ F1.6, AGC bật"
+      ],
+      [
+        "Ống kính",
+        "2.8 mm / 4 mm / 6 mm"
+      ],
+      [
+        "Góc nhìn ngang",
+        "104° / 84° / 52° tùy ống kính"
+      ],
+      [
+        "Đèn hỗ trợ",
+        "Hồng ngoại và ánh sáng trắng"
+      ],
+      [
+        "Tầm chiếu sáng",
+        "Lên đến 40 m"
+      ],
+      [
+        "Chống ngược sáng",
+        "WDR 130 dB"
+      ],
+      [
+        "Chuẩn nén video",
+        "H.265, H.264, H.265+, H.264+"
+      ],
+      [
+        "Phân tích thông minh",
+        "AcuSense, bảo vệ chu vi, chụp khuôn mặt"
+      ],
+      [
+        "Âm thanh",
+        "Micro kép tích hợp"
+      ],
+      [
+        "Lưu trữ",
+        "Khe thẻ nhớ microSD tối đa 512 GB, NAS, ANR"
+      ],
+      [
+        "Giao tiếp mạng",
+        "RJ45 10/100 Mbps, ONVIF"
+      ],
+      [
+        "Nguồn cấp",
+        "12V DC hoặc PoE IEEE 802.3af"
+      ],
+      [
+        "Công suất tối đa",
+        "6,6W (DC); 7,3W (PoE)"
+      ],
+      [
+        "Chuẩn bảo vệ",
+        "IP67 (chống bụi, nước)"
+      ],
+      [
+        "Chất liệu",
+        "Kim loại"
+      ],
+      [
+        "Kích thước",
+        "Ø74,4 × 176,3 mm"
+      ],
+      [
+        "Khối lượng",
+        "Khoảng 500g"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-30°C đến 60°C"
+      ]
+    ],
+    "hidden": false,
+    "link": "/San-pham/Camera/Camera-Hikvision/Bullet/ds-2cd2043g3-li2uy/ds-2cd2043g3-li2uy.html",
+    "thumbnail": "/img/Camera/Camera-Hikvision/Bullet/ds-2cd2043g3-li2uy/ds-2cd2043g3-li2uy.jpg",
+    "image": "/img/Camera/Camera-Hikvision/Bullet/ds-2cd2043g3-li2uy/ds-2cd2043g3-li2uy.jpg"
+  },
+  "DS-2CD2047G3-LI2UY/SRB": {
+    "name": "Camera IP 4MP Hikvision DS-2CD2047G3-LI2UY/SRB",
+    "model": "DS-2CD2047G3-LI2UY/SRB",
+    "code": "CAM-HIK-BUL-0136",
+    "brand": "Hikvision",
+    "category": "Bullet",
+    "productType": "Camera Thân IP",
+    "industry": "Camera giám sát",
+    "resolution": "4MP",
+    "price": 4920000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "description": [
+      "Độ phân giải tối đa: 2688 × 1520 (4 MP)",
+      "Lưu trữ: Khe cắm thẻ nhớ microSD/SDHC/SDXC, tối đa 512 GB; hỗ trợ NAS, ANR",
+      "Tiêu chuẩn bảo vệ: IP67 (chống nước, bụi)",
+      "Cảm biến hình ảnh: 1/1.8 inch Progressive Scan CMOS",
+      "Độ nhạy sáng tối thiểu: Màu: 0.0001 Lux @ (F1.0, AGC ON); 0 Lux với đèn trợ sáng"
+    ],
+    "specifications": [
+      [
+        "Cảm biến hình ảnh",
+        "1/1.8 inch Progressive Scan CMOS"
+      ],
+      [
+        "Độ phân giải tối đa",
+        "2688 × 1520 (4 MP)"
+      ],
+      [
+        "Độ nhạy sáng tối thiểu",
+        "Màu: 0.0001 Lux @ (F1.0, AGC ON); 0 Lux với đèn trợ sáng"
+      ],
+      [
+        "Ngày & Đêm",
+        "Bộ lọc hồng ngoại (IR cut filter)"
+      ],
+      [
+        "WDR (Chống ngược sáng)",
+        "130dB"
+      ],
+      [
+        "Ống kính",
+        "Ống kính cố định, tùy chọn: 2.8 mm hoặc 4 mm"
+      ],
+      [
+        "Hỗ trợ ánh sáng",
+        "Hybrid Light: Đèn hồng ngoại (IR) và đèn trắng, tầm quan sát lên đến 40m"
+      ],
+      [
+        "Chuẩn nén video",
+        "H.265, H.265+, H.264, H.264+, MJPEG (Sub-stream)"
+      ],
+      [
+        "API",
+        "ONVIF (Profile S, Profile G, Profile T), ISAPI, SDK, ISUP"
+      ],
+      [
+        "Tính năng hình ảnh",
+        "BLC, HLC, 3D DNR, Defog, Distortion Correction, EIS, ROI, SNR ≥ 52dB"
+      ],
+      [
+        "Hỗ trợ che vùng riêng tư",
+        "4 vùng che (hình đa giác)"
+      ],
+      [
+        "Lưu trữ",
+        "Khe cắm thẻ nhớ microSD/SDHC/SDXC, tối đa 512 GB; hỗ trợ NAS, ANR"
+      ],
+      [
+        "Giao diện mạng",
+        "1 cổng RJ45 10/100 Mbps"
+      ],
+      [
+        "Tích hợp Microphone",
+        "Có, Arrayed dual-microphone"
+      ],
+      [
+        "Tích hợp Loa",
+        "Có, công suất tối đa 2W, áp suất âm 110dB @ 10cm"
+      ],
+      [
+        "Reset Key",
+        "Có"
+      ],
+      [
+        "Sự kiện cơ bản",
+        "Phát hiện chuyển động (hỗ trợ kích hoạt báo động theo các loại mục tiêu được chỉ định (con người và phương tiện)), báo động phá hoại video, lỗi hệ thống"
+      ],
+      [
+        "Sự kiện thông minh",
+        "Phát hiện thay đổi cảnh"
+      ],
+      [
+        "Chức năng liên kết",
+        "Tải lên FTP/NAS/thẻ nhớ, thông báo cho trung tâm giám sát, kích hoạt ghi âm, chụp ảnh, gửi email, cảnh báo bằng âm thanh, đèn nhấp nháy"
+      ],
+      [
+        "Chụp khuôn mặt - Face Capture",
+        "Có hỗ trợ"
+      ],
+      [
+        "Chức năng học sâu - Bảo vệ chu vi",
+        "Vượt qua ranh giới, xâm nhập, vào/ra khu vực - Hỗ trợ kích hoạt báo động theo các loại mục tiêu được chỉ định (con người và phương tiện)"
+      ],
+      [
+        "Nguồn cấp",
+        "12 VDC ± 25%, 1A (tối đa 12W); PoE: IEEE 802.3at, Class 4, max. 16 W"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-30 °C đến 60 °C, độ ẩm ≤ 95% (không ngưng tụ)"
+      ],
+      [
+        "Kích thước",
+        "Ø74.4 mm x 176.3 mm"
+      ],
+      [
+        "Trọng lượng",
+        "~530g"
+      ],
+      [
+        "Tiêu chuẩn bảo vệ",
+        "IP67 (chống nước, bụi)"
+      ],
+      [
+        "Đèn nháy cảnh báo",
+        "Đèn nháy đỏ & xanh dương"
+      ]
+    ],
+    "hidden": false,
+    "link": "/San-pham/Camera/Camera-Hikvision/Bullet/ds-2cd2047g3-li2uy-srb/ds-2cd2047g3-li2uy-srb.html",
+    "thumbnail": "/img/Camera/Camera-Hikvision/Bullet/ds-2cd2047g3-li2uy-srb/ds-2cd2047g3-li2uy-srb.jpg",
+    "image": "/img/Camera/Camera-Hikvision/Bullet/ds-2cd2047g3-li2uy-srb/ds-2cd2047g3-li2uy-srb.jpg"
+  },
+  "DS-2CD2083G3-LI2UY": {
+    "name": "Camera IP 8MP Hikvision DS-2CD2083G3-LI2UY",
+    "model": "DS-2CD2083G3-LI2UY",
+    "code": "CAM-HIK-BUL-0137",
+    "brand": "Hikvision",
+    "category": "Bullet",
+    "productType": "Camera Thân IP",
+    "industry": "Camera giám sát",
+    "resolution": "8MP",
+    "price": 3820000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "description": [
+      "Độ phân giải: 8 MP (3840 × 2160)",
+      "Tầm chiếu sáng: Lên đến 40 m",
+      "Âm thanh: Micro kép tích hợp",
+      "Lưu trữ: Khe thẻ microSD tối đa 512 GB, NAS, ANR",
+      "Chuẩn bảo vệ: IP67 (chống bụi và nước)"
+    ],
+    "specifications": [
+      [
+        "Độ phân giải",
+        "8 MP (3840 × 2160)"
+      ],
+      [
+        "Cảm biến",
+        "1/2.7” Progressive Scan CMOS"
+      ],
+      [
+        "Độ nhạy sáng",
+        "0,003 lux @ F1.6, AGC bật"
+      ],
+      [
+        "Ống kính",
+        "Cố định, tùy chọn 2.8 / 4 / 6 mm"
+      ],
+      [
+        "Góc nhìn ngang",
+        "108° / 88° / 54° tùy ống kính"
+      ],
+      [
+        "Đèn hỗ trợ",
+        "Hồng ngoại và ánh sáng trắng"
+      ],
+      [
+        "Tầm chiếu sáng",
+        "Lên đến 40 m"
+      ],
+      [
+        "Chống ngược sáng",
+        "WDR 130 dB"
+      ],
+      [
+        "Chuẩn nén video",
+        "H.265, H.264, H.265+, H.264+"
+      ],
+      [
+        "Phân tích thông minh",
+        "AcuSense, bảo vệ chu vi, phát hiện khuôn mặt và vật thể"
+      ],
+      [
+        "Âm thanh",
+        "Micro kép tích hợp"
+      ],
+      [
+        "Lưu trữ",
+        "Khe thẻ microSD tối đa 512 GB, NAS, ANR"
+      ],
+      [
+        "Giao tiếp mạng",
+        "RJ45 10/100 Mbps, ONVIF Profile S/G/T"
+      ],
+      [
+        "Nguồn cấp",
+        "12V DC hoặc PoE IEEE 802.3af"
+      ],
+      [
+        "Công suất tối đa",
+        "7,2W (DC); 8,7W (PoE)"
+      ],
+      [
+        "Chuẩn bảo vệ",
+        "IP67 (chống bụi và nước)"
+      ],
+      [
+        "Chất liệu",
+        "Kim loại"
+      ],
+      [
+        "Kích thước",
+        "Ø74,4 × 176,3 mm"
+      ],
+      [
+        "Khối lượng",
+        "Khoảng 515g"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-30°C đến 60°C"
+      ]
+    ],
+    "hidden": false,
+    "link": "/San-pham/Camera/Camera-Hikvision/Bullet/ds-2cd2083g3-li2uy/ds-2cd2083g3-li2uy.html",
+    "thumbnail": "/img/Camera/Camera-Hikvision/Bullet/ds-2cd2083g3-li2uy/ds-2cd2083g3-li2uy.jpg",
+    "image": "/img/Camera/Camera-Hikvision/Bullet/ds-2cd2083g3-li2uy/ds-2cd2083g3-li2uy.jpg"
+  },
+  "DS-2CD2123G3-LIS2UY": {
+    "name": "Camera IP 2MP Hikvision DS-2CD2123G3-LIS2UY",
+    "model": "DS-2CD2123G3-LIS2UY",
+    "code": "CAM-HIK-DOM-0087",
+    "brand": "Hikvision",
+    "category": "Dome",
+    "productType": "Camera Dome IP",
+    "industry": "Camera giám sát",
+    "resolution": "2MP",
+    "price": 3150000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "description": [
+      "Độ phân giải: 2 MP (1920 × 1080)",
+      "Tầm chiếu sáng: Tối đa 30 m",
+      "Âm thanh: Micro kép tích hợp",
+      "Lưu trữ: Khe thẻ nhớ tối đa 512 GB, NAS, ANR",
+      "Chuẩn bảo vệ: IP67, IK10, NEMA 4X"
+    ],
+    "specifications": [
+      [
+        "Cảm biến hình ảnh",
+        "1/2.8” Progressive Scan CMOS"
+      ],
+      [
+        "Độ phân giải",
+        "2 MP (1920 × 1080)"
+      ],
+      [
+        "Độ nhạy sáng",
+        "0,001 lux @ F1.6, AGC ON"
+      ],
+      [
+        "Ống kính",
+        "2.8 mm hoặc 4 mm"
+      ],
+      [
+        "Góc nhìn ngang",
+        "112° (2.8 mm); 91° (4 mm)"
+      ],
+      [
+        "Đèn hỗ trợ",
+        "Hồng ngoại và ánh sáng trắng"
+      ],
+      [
+        "Tầm chiếu sáng",
+        "Tối đa 30 m"
+      ],
+      [
+        "Tốc độ khung hình",
+        "25 fps (50 Hz); 30 fps (60 Hz) ở 1080p"
+      ],
+      [
+        "Chuẩn nén video",
+        "H.265, H.264, H.265+, H.264+"
+      ],
+      [
+        "Công nghệ hình ảnh",
+        "DarkFighter, WDR 130 dB, 3D DNR"
+      ],
+      [
+        "Tính năng AI",
+        "Phân loại người/phương tiện, bảo vệ vành đai"
+      ],
+      [
+        "Âm thanh",
+        "Micro kép tích hợp"
+      ],
+      [
+        "Lưu trữ",
+        "Khe thẻ nhớ tối đa 512 GB, NAS, ANR"
+      ],
+      [
+        "Cổng mạng",
+        "RJ45 10/100 Mbps"
+      ],
+      [
+        "Nguồn cấp",
+        "12 VDC hoặc PoE IEEE 802.3af"
+      ],
+      [
+        "Công suất tối đa",
+        "7,2 W (12 VDC); 8,5 W (PoE)"
+      ],
+      [
+        "Chuẩn bảo vệ",
+        "IP67, IK10, NEMA 4X"
+      ],
+      [
+        "Kích thước",
+        "Ø121,5 × 97,6 mm"
+      ],
+      [
+        "Trong lượng",
+        "~600 g"
+      ]
+    ],
+    "hidden": false,
+    "link": "/San-pham/Camera/Camera-Hikvision/Dome/ds-2cd2123g3-lis2uy/ds-2cd2123g3-lis2uy.html",
+    "thumbnail": "/img/Camera/Camera-Hikvision/Dome/ds-2cd2123g3-lis2uy/ds-2cd2123g3-lis2uy.jpg",
+    "image": "/img/Camera/Camera-Hikvision/Dome/ds-2cd2123g3-lis2uy/ds-2cd2123g3-lis2uy.jpg"
+  },
+  "DS-2CD2143G3-LIS2UY": {
+    "name": "Camera IP 4MP Hikvision DS-2CD2143G3-LIS2UY",
+    "model": "DS-2CD2143G3-LIS2UY",
+    "code": "CAM-HIK-DOM-0088",
+    "brand": "Hikvision",
+    "category": "Dome",
+    "productType": "Camera Dome IP",
+    "industry": "Camera giám sát",
+    "resolution": "4MP",
+    "price": 3190000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "description": [
+      "Độ phân giải: 4 MP (2688 × 1520)",
+      "Tầm chiếu sáng bổ trợ: Lên đến 30 m, hồng ngoại và ánh sáng trắng",
+      "Âm thanh: Micro kép tích hợp; lọc nhiễu môi trường",
+      "Lưu trữ: Khe microSD/microSDHC/microSDXC tối đa 512 GB; hỗ trợ NAS, ANR",
+      "Chuẩn bảo vệ: IP67, IK10, NEMA 4X"
+    ],
+    "specifications": [
+      [
+        "Cảm biến hình ảnh",
+        "1/2.9” Progressive Scan CMOS"
+      ],
+      [
+        "Độ phân giải",
+        "4 MP (2688 × 1520)"
+      ],
+      [
+        "Độ nhạy sáng tối thiểu",
+        "0.001 Lux @ F1.6, AGC ON; 0 Lux khi bật đèn bổ trợ"
+      ],
+      [
+        "Ống kính",
+        "Tiêu cự cố định 2.8 mm hoặc 4 mm"
+      ],
+      [
+        "Góc quan sát",
+        "104° (2.8 mm); 84° (4 mm)"
+      ],
+      [
+        "Tầm chiếu sáng bổ trợ",
+        "Lên đến 30 m, hồng ngoại và ánh sáng trắng"
+      ],
+      [
+        "Tốc độ khung hình",
+        "25 fps ở 50 Hz; 30 fps ở 60 Hz"
+      ],
+      [
+        "Chuẩn nén video",
+        "H.265, H.264, H.264+, H.265+; luồng phụ hỗ trợ MJPEG"
+      ],
+      [
+        "Chống ngược sáng",
+        "WDR 130 dB tích hợp AI"
+      ],
+      [
+        "Tính năng thông minh",
+        "AcuSense; phát hiện vượt hàng rào, xâm nhập, đi vào/ra khu vực"
+      ],
+      [
+        "Âm thanh",
+        "Micro kép tích hợp; lọc nhiễu môi trường"
+      ],
+      [
+        "Lưu trữ",
+        "Khe microSD/microSDHC/microSDXC tối đa 512 GB; hỗ trợ NAS, ANR"
+      ],
+      [
+        "Giao tiếp mạng",
+        "1 cổng RJ45 10/100 Mbps; hỗ trợ ONVIF Profile S/G/T"
+      ],
+      [
+        "Nguồn cấp",
+        "12 VDC ±25%, tối đa 7.2 W; PoE IEEE 802.3af, Class 3, tối đa 8.5 W"
+      ],
+      [
+        "Chuẩn bảo vệ",
+        "IP67, IK10, NEMA 4X"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-30°C đến 60°C"
+      ],
+      [
+        "Kích thước",
+        "Ø121.5 × 97.6 mm"
+      ],
+      [
+        "Trọng lượng",
+        "Khoảng 600 g"
+      ]
+    ],
+    "hidden": false,
+    "link": "/San-pham/Camera/Camera-Hikvision/Dome/ds-2cd2143g3-lis2uy/ds-2cd2143g3-lis2uy.html",
+    "thumbnail": "/img/Camera/Camera-Hikvision/Dome/ds-2cd2143g3-lis2uy/ds-2cd2143g3-lis2uy.jpg",
+    "image": "/img/Camera/Camera-Hikvision/Dome/ds-2cd2143g3-lis2uy/ds-2cd2143g3-lis2uy.jpg"
+  },
+  "DS-2CD2183G3-LIS2UY": {
+    "name": "Camera IP 8MP Hikvision DS-2CD2183G3-LIS2UY",
+    "model": "DS-2CD2183G3-LIS2UY",
+    "code": "CAM-HIK-DOM-0089",
+    "brand": "Hikvision",
+    "category": "Dome",
+    "productType": "Camera Dome IP",
+    "industry": "Camera giám sát",
+    "resolution": "8MP",
+    "price": 4240000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "description": [
+      "Độ phân giải: 8 MP (3840 × 2160), 4K",
+      "Tầm chiếu sáng bổ trợ: Lên đến 30 m, hồng ngoại và ánh sáng trắng",
+      "Âm thanh: Micro kép tích hợp, lọc nhiễu môi trường",
+      "Lưu trữ: Khe thẻ microSD/microSDHC/microSDXC tối đa 512 GB; NAS, ANR",
+      "Chuẩn bảo vệ: IP67, IK10, NEMA 4X"
+    ],
+    "specifications": [
+      [
+        "Độ phân giải",
+        "8 MP (3840 × 2160), 4K"
+      ],
+      [
+        "Cảm biến hình ảnh",
+        "1/2.7” Progressive Scan CMOS"
+      ],
+      [
+        "Ống kính",
+        "Tiêu cự cố định 2.8 mm hoặc 4 mm"
+      ],
+      [
+        "Góc quan sát ngang",
+        "108° (2.8 mm); 88° (4 mm)"
+      ],
+      [
+        "Tầm chiếu sáng bổ trợ",
+        "Lên đến 30 m, hồng ngoại và ánh sáng trắng"
+      ],
+      [
+        "Tốc độ khung hình",
+        "25 fps ở 50 Hz; 30 fps ở 60 Hz tại độ phân giải tối đa 4K"
+      ],
+      [
+        "Chuẩn nén video",
+        "H.265, H.264, H.265+, H.264+; luồng phụ hỗ trợ MJPEG"
+      ],
+      [
+        "Chống ngược sáng",
+        "WDR 130 dB tích hợp AI"
+      ],
+      [
+        "Tính năng thông minh",
+        "AcuSense, phát hiện khuôn mặt, vượt hàng rào ảo, xâm nhập, đi vào/ra khu vực"
+      ],
+      [
+        "Âm thanh",
+        "Micro kép tích hợp, lọc nhiễu môi trường"
+      ],
+      [
+        "Lưu trữ",
+        "Khe thẻ microSD/microSDHC/microSDXC tối đa 512 GB; NAS, ANR"
+      ],
+      [
+        "Giao tiếp mạng",
+        "1 cổng RJ45 10/100 Mbps; ONVIF Profile S/G/T"
+      ],
+      [
+        "Nguồn cấp",
+        "12 VDC ±25%, tối đa 9 W; PoE IEEE 802.3af, tối đa 10.5 W"
+      ],
+      [
+        "Chuẩn bảo vệ",
+        "IP67, IK10, NEMA 4X"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-30°C đến 60°C"
+      ],
+      [
+        "Kích thước",
+        "Ø121.5 × 97.6 mm"
+      ],
+      [
+        "Trọng lượng",
+        "Khoảng 620 g"
+      ]
+    ],
+    "hidden": false,
+    "link": "/San-pham/Camera/Camera-Hikvision/Dome/ds-2cd2183g3-lis2uy/ds-2cd2183g3-lis2uy.html",
+    "thumbnail": "/img/Camera/Camera-Hikvision/Dome/ds-2cd2183g3-lis2uy/ds-2cd2183g3-lis2uy.jpg",
+    "image": "/img/Camera/Camera-Hikvision/Dome/ds-2cd2183g3-lis2uy/ds-2cd2183g3-lis2uy.jpg"
+  },
+  "DS-2CD2643G3-LIZS2UY": {
+    "name": "Camera IP 4MP Hikvision DS-2CD2643G3-LIZS2UY",
+    "model": "DS-2CD2643G3-LIZS2UY",
+    "code": "CAM-HIK-BUL-0138",
+    "brand": "Hikvision",
+    "category": "Bullet",
+    "productType": "Camera Thân IP",
+    "industry": "Camera giám sát",
+    "resolution": "4MP",
+    "price": 5920000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "description": [
+      "Độ phân giải tối đa: 4 MP (2688 × 1520)",
+      "Âm thanh: Micro kép tích hợp; 1 ngõ vào, 1 ngõ ra âm thanh",
+      "Lưu trữ: Khe thẻ microSD tối đa 512 GB, NAS, ANR",
+      "Chuẩn bảo vệ: IP67, IK10, NEMA 4X",
+      "Cảm biến hình ảnh: 1/2.9” Progressive Scan CMOS"
+    ],
+    "specifications": [
+      [
+        "Cảm biến hình ảnh",
+        "1/2.9” Progressive Scan CMOS"
+      ],
+      [
+        "Độ phân giải tối đa",
+        "4 MP (2688 × 1520)"
+      ],
+      [
+        "Độ nhạy sáng tối thiểu",
+        "0.001 Lux @ F1.6; 0 Lux khi bật đèn"
+      ],
+      [
+        "Ống kính",
+        "Varifocal, điều chỉnh tiêu cự bằng động cơ"
+      ],
+      [
+        "Tiêu cự",
+        "2.8–12 mm"
+      ],
+      [
+        "Góc quan sát ngang",
+        "99°–30°"
+      ],
+      [
+        "Công nghệ hình ảnh",
+        "DarkFighter, WDR 130 dB, BLC, HLC, 3D DNR"
+      ],
+      [
+        "Chiếu sáng bổ sung",
+        "Hồng ngoại và ánh sáng trắng, tối đa 60 m"
+      ],
+      [
+        "Chuẩn nén video",
+        "H.265, H.264, H.265+, H.264+"
+      ],
+      [
+        "Tính năng AI",
+        "Phân loại người, phương tiện, động vật; chụp khuôn mặt; bảo vệ vành đai"
+      ],
+      [
+        "Âm thanh",
+        "Micro kép tích hợp; 1 ngõ vào, 1 ngõ ra âm thanh"
+      ],
+      [
+        "Lưu trữ",
+        "Khe thẻ microSD tối đa 512 GB, NAS, ANR"
+      ],
+      [
+        "Cổng mạng",
+        "1 RJ45 10/100 Mbps"
+      ],
+      [
+        "Cổng báo động",
+        "1 ngõ vào, 1 ngõ ra"
+      ],
+      [
+        "Nguồn cấp",
+        "12 VDC ±25% hoặc PoE IEEE 802.3at"
+      ],
+      [
+        "Công suất tiêu thụ",
+        "Tối đa 13 W (12 VDC); 15 W (PoE)"
+      ],
+      [
+        "Chuẩn bảo vệ",
+        "IP67, IK10, NEMA 4X"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-30°C đến 60°C"
+      ],
+      [
+        "Chất liệu vỏ",
+        "Hợp kim nhôm"
+      ],
+      [
+        "Kích thước",
+        "298 × 97.9 × 95.7 mm"
+      ],
+      [
+        "Trọng lượng",
+        "Khoảng 1.495 g"
+      ]
+    ],
+    "hidden": false,
+    "link": "/San-pham/Camera/Camera-Hikvision/Bullet/ds-2cd2643g3-lizs2uy/ds-2cd2643g3-lizs2uy.html",
+    "thumbnail": "/img/Camera/Camera-Hikvision/Bullet/ds-2cd2643g3-lizs2uy/ds-2cd2643g3-lizs2uy.jpg",
+    "image": "/img/Camera/Camera-Hikvision/Bullet/ds-2cd2643g3-lizs2uy/ds-2cd2643g3-lizs2uy.jpg"
+  },
+  "DS-2CD2683G3-LIZS2UY": {
+    "name": "Camera IP 8MP Hikvision DS-2CD2683G3-LIZS2UY",
+    "model": "DS-2CD2683G3-LIZS2UY",
+    "code": "CAM-HIK-BUL-0139",
+    "brand": "Hikvision",
+    "category": "Bullet",
+    "productType": "Camera Thân IP",
+    "industry": "Camera giám sát",
+    "resolution": "8MP",
+    "price": 7400000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "description": [
+      "Độ phân giải tối đa: 8 MP (3840 × 2160)",
+      "Âm thanh: Micro kép tích hợp; 1 ngõ vào, 1 ngõ ra âm thanh",
+      "Lưu trữ: Khe thẻ microSD/microSDHC/microSDXC tối đa 512 GB, NAS, ANR",
+      "Chuẩn bảo vệ: IP67, IK10, NEMA 4X",
+      "Cảm biến hình ảnh: 1/2.7” Progressive Scan CMOS"
+    ],
+    "specifications": [
+      [
+        "Cảm biến hình ảnh",
+        "1/2.7” Progressive Scan CMOS"
+      ],
+      [
+        "Độ phân giải tối đa",
+        "8 MP (3840 × 2160)"
+      ],
+      [
+        "Ống kính",
+        "Varifocal, điều chỉnh tiêu cự bằng động cơ"
+      ],
+      [
+        "Tiêu cự",
+        "2.8–12 mm"
+      ],
+      [
+        "Góc quan sát ngang",
+        "107°–32°"
+      ],
+      [
+        "Công nghệ hình ảnh",
+        "DarkFighter, WDR 130 dB, BLC, HLC, 3D DNR"
+      ],
+      [
+        "Chiếu sáng bổ sung",
+        "Hồng ngoại và ánh sáng trắng, tối đa 60 m"
+      ],
+      [
+        "Chuẩn nén video",
+        "H.265, H.264, H.265+, H.264+"
+      ],
+      [
+        "Tốc độ khung hình tối đa",
+        "25 fps (50 Hz), 30 fps (60 Hz) ở độ phân giải 4K"
+      ],
+      [
+        "Tính năng AI",
+        "Phân loại người, phương tiện, động vật; bảo vệ vành đai"
+      ],
+      [
+        "Âm thanh",
+        "Micro kép tích hợp; 1 ngõ vào, 1 ngõ ra âm thanh"
+      ],
+      [
+        "Lưu trữ",
+        "Khe thẻ microSD/microSDHC/microSDXC tối đa 512 GB, NAS, ANR"
+      ],
+      [
+        "Cổng mạng",
+        "1 RJ45 10/100 Mbps"
+      ],
+      [
+        "Cổng báo động",
+        "1 ngõ vào, 1 ngõ ra"
+      ],
+      [
+        "Nguồn cấp",
+        "12 VDC ±25% hoặc PoE IEEE 802.3at"
+      ],
+      [
+        "Công suất tiêu thụ",
+        "Tối đa 13 W (12 VDC); 15 W (PoE)"
+      ],
+      [
+        "Chuẩn bảo vệ",
+        "IP67, IK10, NEMA 4X"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-30°C đến 60°C"
+      ],
+      [
+        "Chất liệu vỏ",
+        "Hợp kim nhôm"
+      ],
+      [
+        "Kích thước",
+        "332.8 × 97.9 × 94.2 mm"
+      ],
+      [
+        "Trọng lượng",
+        "Khoảng 1.495 g"
+      ]
+    ],
+    "hidden": false,
+    "link": "/San-pham/Camera/Camera-Hikvision/Bullet/ds-2cd2683g3-lizs2uy/ds-2cd2683g3-lizs2uy.html",
+    "thumbnail": "/img/Camera/Camera-Hikvision/Bullet/ds-2cd2683g3-lizs2uy/ds-2cd2683g3-lizs2uy.jpg",
+    "image": "/img/Camera/Camera-Hikvision/Bullet/ds-2cd2683g3-lizs2uy/ds-2cd2683g3-lizs2uy.jpg"
+  },
+  "DS-2CD2743G3-LIZS2UY": {
+    "name": "Camera IP 4MP Hikvision DS-2CD2743G3-LIZS2UY",
+    "model": "DS-2CD2743G3-LIZS2UY",
+    "code": "CAM-HIK-DOM-0090",
+    "brand": "Hikvision",
+    "category": "Dome",
+    "productType": "Camera Dome IP",
+    "industry": "Camera giám sát",
+    "resolution": "4MP",
+    "price": 5890000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "description": [
+      "Độ phân giải tối đa: 4 MP (2688 × 1520)",
+      "Âm thanh: Micro kép tích hợp; 1 ngõ vào, 1 ngõ ra âm thanh",
+      "Lưu trữ: Khe thẻ nhớ microSD tối đa 512 GB, NAS, ANR",
+      "Chuẩn bảo vệ: IP67, IK10, NEMA 4X",
+      "Cảm biến hình ảnh: 1/2.9” Progressive Scan CMOS"
+    ],
+    "specifications": [
+      [
+        "Cảm biến hình ảnh",
+        "1/2.9” Progressive Scan CMOS"
+      ],
+      [
+        "Độ phân giải tối đa",
+        "4 MP (2688 × 1520)"
+      ],
+      [
+        "Ống kính",
+        "Varifocal, điều chỉnh tiêu cự bằng động cơ"
+      ],
+      [
+        "Tiêu cự",
+        "2.8–12 mm"
+      ],
+      [
+        "Góc quan sát ngang",
+        "102.4°–31.2°"
+      ],
+      [
+        "Công nghệ hình ảnh",
+        "DarkFighter, WDR 130 dB, BLC, HLC, 3D DNR"
+      ],
+      [
+        "Chiếu sáng bổ sung",
+        "Hồng ngoại và ánh sáng trắng, tối đa 40 m"
+      ],
+      [
+        "Chuẩn nén video",
+        "H.265, H.264, H.265+, H.264+"
+      ],
+      [
+        "Tốc độ khung hình tối đa",
+        "25 fps (50 Hz), 30 fps (60 Hz) ở độ phân giải 4 MP"
+      ],
+      [
+        "Tính năng AI",
+        "Phân loại người, phương tiện, động vật; chụp khuôn mặt; bảo vệ vành đai"
+      ],
+      [
+        "Âm thanh",
+        "Micro kép tích hợp; 1 ngõ vào, 1 ngõ ra âm thanh"
+      ],
+      [
+        "Lưu trữ",
+        "Khe thẻ nhớ microSD tối đa 512 GB, NAS, ANR"
+      ],
+      [
+        "Cổng mạng",
+        "1 RJ45 10/100 Mbps"
+      ],
+      [
+        "Cổng báo động",
+        "1 ngõ vào, 1 ngõ ra"
+      ],
+      [
+        "Nguồn cấp",
+        "12 VDC ±25% hoặc PoE IEEE 802.3af"
+      ],
+      [
+        "Công suất tiêu thụ",
+        "Tối đa 9.6 W (12 VDC); 12 W (PoE)"
+      ],
+      [
+        "Chuẩn bảo vệ",
+        "IP67, IK10, NEMA 4X"
+      ],
+      [
+        "Kích thước",
+        "Ø121.5 × cao 97.6 mm"
+      ],
+      [
+        "Trọng lượng",
+        "Khoảng 620 g"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-30°C đến 60°C"
+      ]
+    ],
+    "hidden": false,
+    "link": "/San-pham/Camera/Camera-Hikvision/Dome/ds-2cd2743g3-lizs2uy/ds-2cd2743g3-lizs2uy.html",
+    "thumbnail": "/img/Camera/Camera-Hikvision/Dome/ds-2cd2743g3-lizs2uy/ds-2cd2743g3-lizs2uy.jpg",
+    "image": "/img/Camera/Camera-Hikvision/Dome/ds-2cd2743g3-lizs2uy/ds-2cd2743g3-lizs2uy.jpg"
+  },
+  "DS-2CD2T23G3-4LI2UY": {
+    "name": "Camera IP 2MP Hikvision DS-2CD2T23G3-4LI2UY",
+    "model": "DS-2CD2T23G3-4LI2UY",
+    "code": "CAM-HIK-BUL-0140",
+    "brand": "Hikvision",
+    "category": "Bullet",
+    "productType": "Camera Thân IP",
+    "industry": "Camera giám sát",
+    "resolution": "2MP",
+    "price": 3290000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "description": [
+      "Độ phân giải: 2 MP (1920 × 1080)",
+      "Tầm chiếu sáng: Lên đến 80 m",
+      "Âm thanh: Tích hợp hai micro dạng mảng",
+      "Lưu trữ: Khe thẻ nhớ microSD/microSDHC/microSDXC tối đa 512 GB; hỗ trợ NAS",
+      "Chuẩn bảo vệ: IP67; thiết kế chống ăn mòn NEMA 4X"
+    ],
+    "specifications": [
+      [
+        "Độ phân giải",
+        "2 MP (1920 × 1080)"
+      ],
+      [
+        "Cảm biến hình ảnh",
+        "1/2.8” Progressive Scan CMOS"
+      ],
+      [
+        "Ống kính",
+        "Tiêu cự cố định, tùy chọn 2,8 mm / 4 mm / 6 mm"
+      ],
+      [
+        "Góc nhìn ngang",
+        "112° (2,8 mm); 91° (4 mm); 56° (6 mm)"
+      ],
+      [
+        "Công nghệ chiếu sáng",
+        "Smart Hybrid Light, hồng ngoại và ánh sáng trắng"
+      ],
+      [
+        "Tầm chiếu sáng",
+        "Lên đến 80 m"
+      ],
+      [
+        "Tốc độ khung hình",
+        "Tối đa 25 fps (50 Hz) hoặc 30 fps (60 Hz) ở luồng chính"
+      ],
+      [
+        "Chuẩn nén video",
+        "H.265, H.264, H.265+, H.264+"
+      ],
+      [
+        "Chống ngược sáng",
+        "WDR 130 dB, AI WDR"
+      ],
+      [
+        "Phân tích hình ảnh",
+        "AcuSense AI, phân loại người và phương tiện"
+      ],
+      [
+        "Phát hiện thông minh",
+        "Vượt hàng rào ảo, xâm nhập, đi vào và đi ra khỏi khu vực"
+      ],
+      [
+        "Âm thanh",
+        "Tích hợp hai micro dạng mảng"
+      ],
+      [
+        "Lưu trữ",
+        "Khe thẻ nhớ microSD/microSDHC/microSDXC tối đa 512 GB; hỗ trợ NAS"
+      ],
+      [
+        "Giao tiếp mạng",
+        "1 cổng RJ45 10/100 Mbps"
+      ],
+      [
+        "Cấp nguồn",
+        "12 VDC hoặc PoE IEEE 802.3af"
+      ],
+      [
+        "Công suất tiêu thụ tối đa",
+        "11,5 W (12 VDC); 12,5 W (PoE)"
+      ],
+      [
+        "Chuẩn bảo vệ",
+        "IP67; thiết kế chống ăn mòn NEMA 4X"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-30°C đến 60°C"
+      ],
+      [
+        "Chất liệu vỏ",
+        "Kim loại"
+      ],
+      [
+        "Kích thước",
+        "88,7 × 91,2 × 287,2 mm"
+      ],
+      [
+        "Trọng lượng",
+        "Khoảng 1.170 g"
+      ]
+    ],
+    "hidden": false,
+    "link": "/San-pham/Camera/Camera-Hikvision/Bullet/ds-2cd2t23g3-4li2uy/ds-2cd2t23g3-4li2uy.html",
+    "thumbnail": "/img/Camera/Camera-Hikvision/Bullet/ds-2cd2t23g3-4li2uy/ds-2cd2t23g3-4li2uy.jpg",
+    "image": "/img/Camera/Camera-Hikvision/Bullet/ds-2cd2t23g3-4li2uy/ds-2cd2t23g3-4li2uy.jpg"
+  },
+  "DS-2CD2T43G3-4LI2UY": {
+    "name": "Camera IP 4MP Hikvision DS-2CD2T43G3-4LI2UY",
+    "model": "DS-2CD2T43G3-4LI2UY",
+    "code": "CAM-HIK-BUL-0141",
+    "brand": "Hikvision",
+    "category": "Bullet",
+    "productType": "Camera Thân IP",
+    "industry": "Camera giám sát",
+    "resolution": "4MP",
+    "price": 3510000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "description": [
+      "Độ phân giải tối đa: 4 MP (2688 × 1520)",
+      "Tầm chiếu sáng: Lên đến 80 m",
+      "Âm thanh: Tích hợp hai micro dạng mảng",
+      "Lưu trữ: Khe thẻ nhớ microSD tối đa 512 GB; hỗ trợ NAS",
+      "Chuẩn bảo vệ: IP67; thiết kế chống ăn mòn NEMA 4X"
+    ],
+    "specifications": [
+      [
+        "Độ phân giải tối đa",
+        "4 MP (2688 × 1520)"
+      ],
+      [
+        "Cảm biến hình ảnh",
+        "1/2.9” Progressive Scan CMOS"
+      ],
+      [
+        "Ống kính",
+        "Tiêu cự cố định, tùy chọn 2,8 mm / 4 mm / 6 mm"
+      ],
+      [
+        "Góc nhìn ngang",
+        "104° (2,8 mm); 84° (4 mm); 52° (6 mm)"
+      ],
+      [
+        "Công nghệ chiếu sáng",
+        "Smart Hybrid Light, hồng ngoại và ánh sáng trắng"
+      ],
+      [
+        "Tầm chiếu sáng",
+        "Lên đến 80 m"
+      ],
+      [
+        "Tốc độ khung hình luồng chính",
+        "Tối đa 25 fps (50 Hz) hoặc 30 fps (60 Hz) ở độ phân giải 4 MP"
+      ],
+      [
+        "Chuẩn nén video",
+        "H.265, H.264, H.265+, H.264+"
+      ],
+      [
+        "Chống ngược sáng",
+        "WDR 130 dB, AI WDR"
+      ],
+      [
+        "Công nghệ phân tích",
+        "AcuSense AI, phân loại người và phương tiện"
+      ],
+      [
+        "Phát hiện thông minh",
+        "Vượt hàng rào ảo, xâm nhập, đi vào và đi ra khỏi khu vực"
+      ],
+      [
+        "Âm thanh",
+        "Tích hợp hai micro dạng mảng"
+      ],
+      [
+        "Lưu trữ",
+        "Khe thẻ nhớ microSD tối đa 512 GB; hỗ trợ NAS"
+      ],
+      [
+        "Giao tiếp mạng",
+        "1 cổng RJ45 10/100 Mbps"
+      ],
+      [
+        "Cấp nguồn",
+        "12 VDC hoặc PoE IEEE 802.3af"
+      ],
+      [
+        "Công suất tiêu thụ tối đa",
+        "11,5 W (12 VDC); 12,5 W (PoE)"
+      ],
+      [
+        "Chuẩn bảo vệ",
+        "IP67; thiết kế chống ăn mòn NEMA 4X"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-30°C đến 60°C"
+      ],
+      [
+        "Chất liệu vỏ",
+        "Kim loại"
+      ],
+      [
+        "Kích thước",
+        "88,7 × 91,2 × 287,2 mm"
+      ],
+      [
+        "Trọng lượng",
+        "Khoảng 1.170 g"
+      ]
+    ],
+    "hidden": false,
+    "link": "/San-pham/Camera/Camera-Hikvision/Bullet/ds-2cd2t43g3-4li2uy/ds-2cd2t43g3-4li2uy.html",
+    "thumbnail": "/img/Camera/Camera-Hikvision/Bullet/ds-2cd2t43g3-4li2uy/ds-2cd2t43g3-4li2uy.jpg",
+    "image": "/img/Camera/Camera-Hikvision/Bullet/ds-2cd2t43g3-4li2uy/ds-2cd2t43g3-4li2uy.jpg"
+  },
+  "DS-2CD2T47G3-LIS2UY/SRB": {
+    "name": "Camera IP 4MP Hikvision DS-2CD2T47G3-LIS2UY/SRB",
+    "model": "DS-2CD2T47G3-LIS2UY/SRB",
+    "code": "CAM-HIK-BUL-0142",
+    "brand": "Hikvision",
+    "category": "Bullet",
+    "productType": "Camera Thân IP",
+    "industry": "Camera giám sát",
+    "resolution": "4MP",
+    "price": 5890000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "description": [
+      "Độ phân giải tối đa: 2688 × 1520 (4 MP)",
+      "Lưu trữ: Khe cắm thẻ nhớ microSD/SDHC/SDXC, tối đa 512 GB; hỗ trợ NAS, ANR",
+      "Tiêu chuẩn bảo vệ: IP67 (chống nước, bụi)",
+      "Cảm biến hình ảnh: 1/1.8 inch Progressive Scan CMOS",
+      "Độ nhạy sáng tối thiểu: Màu: 0.0001 Lux @ (F1.0, AGC ON); 0 Lux với đèn trợ sáng"
+    ],
+    "specifications": [
+      [
+        "Cảm biến hình ảnh",
+        "1/1.8 inch Progressive Scan CMOS"
+      ],
+      [
+        "Độ phân giải tối đa",
+        "2688 × 1520 (4 MP)"
+      ],
+      [
+        "Độ nhạy sáng tối thiểu",
+        "Màu: 0.0001 Lux @ (F1.0, AGC ON); 0 Lux với đèn trợ sáng"
+      ],
+      [
+        "Ngày & Đêm",
+        "Bộ lọc hồng ngoại (IR cut filter)"
+      ],
+      [
+        "WDR (Chống ngược sáng)",
+        "130dB"
+      ],
+      [
+        "Ống kính",
+        "Ống kính cố định, tùy chọn: 2.8 mm hoặc 4 mm"
+      ],
+      [
+        "Hỗ trợ ánh sáng",
+        "Hybrid Light: Đèn hồng ngoại (IR) và đèn trắng, tầm quan sát lên đến 60m"
+      ],
+      [
+        "Chuẩn nén video",
+        "H.265, H.265+, H.264, H.264+, MJPEG (Sub-stream)"
+      ],
+      [
+        "API",
+        "ONVIF (Profile S, Profile G, Profile T), ISAPI, SDK, ISUP"
+      ],
+      [
+        "Tính năng hình ảnh",
+        "BLC, HLC, 3D DNR, Defog, Distortion Correction, EIS, ROI, SNR ≥ 52dB"
+      ],
+      [
+        "Hỗ trợ che vùng riêng tư",
+        "4 vùng che (hình đa giác)"
+      ],
+      [
+        "Lưu trữ",
+        "Khe cắm thẻ nhớ microSD/SDHC/SDXC, tối đa 512 GB; hỗ trợ NAS, ANR"
+      ],
+      [
+        "Giao diện mạng",
+        "1 cổng RJ45 10/100 Mbps"
+      ],
+      [
+        "Tích hợp Microphone",
+        "Có, Arrayed dual-microphone"
+      ],
+      [
+        "Tích hợp Loa",
+        "Có, công suất tối đa 2W, áp suất âm 110dB @ 10cm"
+      ],
+      [
+        "Ngõ vào ra Audio",
+        "1 ngõ vào, 1 ngõ ra"
+      ],
+      [
+        "Ngõ vào/ra báo động",
+        "2 ngõ vào, 2 ngõ ra (max. 24 VDC/24 VAC, 1A)"
+      ],
+      [
+        "Reset Key",
+        "Có"
+      ],
+      [
+        "Sự kiện cơ bản",
+        "Phát hiện chuyển động (hỗ trợ kích hoạt báo động theo các loại mục tiêu được chỉ định (con người và phương tiện)), báo động phá hoại video, lỗi hệ thống"
+      ],
+      [
+        "Sự kiện thông minh",
+        "Phát hiện thay đổi cảnh"
+      ],
+      [
+        "Chức năng liên kết",
+        "Tải lên FTP/NAS/thẻ nhớ, thông báo cho trung tâm giám sát, kích hoạt ghi âm, chụp ảnh, gửi email, cảnh báo bằng âm thanh, đèn nhấp nháy"
+      ],
+      [
+        "Chụp khuôn mặt - Face Capture",
+        "Có hỗ trợ"
+      ],
+      [
+        "Chức năng học sâu - Bảo vệ chu vi",
+        "Vượt qua ranh giới, xâm nhập, vào/ra khu vực - Hỗ trợ kích hoạt báo động theo các loại mục tiêu được chỉ định (con người và phương tiện)"
+      ],
+      [
+        "Nguồn cấp",
+        "12 VDC ± 25%, 1.41A, max. 17W; PoE: IEEE 802.3at, Class 4, max. 18W"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "-30 °C đến 60 °C, độ ẩm ≤ 95% (không ngưng tụ)"
+      ],
+      [
+        "Kích thước",
+        "286.7 mm x 93.3 mm x 91.2 mm"
+      ],
+      [
+        "Trọng lượng",
+        "~1250g"
+      ],
+      [
+        "Tiêu chuẩn bảo vệ",
+        "IP67 (chống nước, bụi)"
+      ],
+      [
+        "Đèn nháy cảnh báo",
+        "Đèn nháy đỏ & xanh dương"
+      ]
+    ],
+    "hidden": false,
+    "link": "/San-pham/Camera/Camera-Hikvision/Bullet/ds-2cd2t47g3-lis2uy-srb/ds-2cd2t47g3-lis2uy-srb.html",
+    "thumbnail": "/img/Camera/Camera-Hikvision/Bullet/ds-2cd2t47g3-lis2uy-srb/ds-2cd2t47g3-lis2uy-srb.jpg",
+    "image": "/img/Camera/Camera-Hikvision/Bullet/ds-2cd2t47g3-lis2uy-srb/ds-2cd2t47g3-lis2uy-srb.jpg"
+  },
+  "DS-2CD2T83G3-4LI2UY": {
+    "name": "Camera IP 8MP Hikvision DS-2CD2T83G3-4LI2UY",
+    "model": "DS-2CD2T83G3-4LI2UY",
+    "code": "CAM-HIK-BUL-0143",
+    "brand": "Hikvision",
+    "category": "Bullet",
+    "productType": "Camera Thân IP",
+    "industry": "Camera giám sát",
+    "resolution": "8MP",
+    "price": 4590000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "24 tháng",
+    "description": [
+      "Độ phân giải tối đa: 8 MP (3840 × 2160)",
+      "Tầm chiếu sáng: Lên đến 80 m",
+      "Âm thanh: Micro kép tích hợp, hỗ trợ lọc nhiễu môi trường",
+      "Lưu trữ: Khe thẻ microSD/microSDHC/microSDXC tối đa 512 GB; hỗ trợ NAS và ANR",
+      "Chuẩn bảo vệ: IP67; thiết kế chống ăn mòn NEMA 4X"
+    ],
+    "specifications": [
+      [
+        "Độ phân giải tối đa",
+        "8 MP (3840 × 2160)"
+      ],
+      [
+        "Cảm biến hình ảnh",
+        "1/2.7” Progressive Scan CMOS"
+      ],
+      [
+        "Ống kính",
+        "Ống kính tiêu cự cố định 2.8 mm, 4 mm hoặc 6 mm (tùy chọn)"
+      ],
+      [
+        "Góc nhìn ngang",
+        "108° (2.8 mm); 88° (4 mm); 54° (6 mm)"
+      ],
+      [
+        "Công nghệ chiếu sáng",
+        "Smart Hybrid Light, hồng ngoại và ánh sáng trắng"
+      ],
+      [
+        "Tầm chiếu sáng",
+        "Lên đến 80 m"
+      ],
+      [
+        "Tốc độ khung hình luồng chính",
+        "25 fps ở 50 Hz hoặc 30 fps ở 60 Hz"
+      ],
+      [
+        "Chuẩn nén video",
+        "H.265, H.264, H.264+, H.265+; luồng phụ hỗ trợ thêm MJPEG"
+      ],
+      [
+        "Công nghệ xử lý hình ảnh",
+        "DarkFighter, WDR 130 dB, AI WDR, BLC, HLC, 3D DNR"
+      ],
+      [
+        "Tính năng AI",
+        "Phân loại người và phương tiện, bảo vệ chu vi, phát hiện khuôn mặt"
+      ],
+      [
+        "Âm thanh",
+        "Micro kép tích hợp, hỗ trợ lọc nhiễu môi trường"
+      ],
+      [
+        "Kết nối mạng",
+        "1 cổng RJ45 Ethernet 10/100 Mbps"
+      ],
+      [
+        "Lưu trữ",
+        "Khe thẻ microSD/microSDHC/microSDXC tối đa 512 GB; hỗ trợ NAS và ANR"
+      ],
+      [
+        "Tương thích hệ thống",
+        "ONVIF Profile S/G/T, ISAPI, SDK, ISUP"
+      ],
+      [
+        "Nguồn cấp",
+        "12 VDC ±25%, tối đa 11,5 W; PoE IEEE 802.3af, Class 3, tối đa 12,5 W"
+      ],
+      [
+        "Chất liệu",
+        "Vỏ kim loại"
+      ],
+      [
+        "Kích thước",
+        "88,7 × 91,2 × 287,2 mm"
+      ],
+      [
+        "Trọng lượng",
+        "Khoảng 1.170 g"
+      ],
+      [
+        "Chuẩn bảo vệ",
+        "IP67; thiết kế chống ăn mòn NEMA 4X"
+      ]
+    ],
+    "hidden": false,
+    "link": "/San-pham/Camera/Camera-Hikvision/Bullet/ds-2cd2t83g3-4li2uy/ds-2cd2t83g3-4li2uy.html",
+    "thumbnail": "/img/Camera/Camera-Hikvision/Bullet/ds-2cd2t83g3-4li2uy/ds-2cd2t83g3-4li2uy.jpg",
+    "image": "/img/Camera/Camera-Hikvision/Bullet/ds-2cd2t83g3-4li2uy/ds-2cd2t83g3-4li2uy.jpg"
   }
 }

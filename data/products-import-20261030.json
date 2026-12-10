@@ -1,5 +1,7 @@
 {
   "DH-CS4218-16ET-135": {
+    "image": "/img/catalog-recovered/cam-dah-swt-0001.png",
+    "thumbnail": "/img/catalog-recovered/cam-dah-swt-0001.png",
     "name": "16-Port Managed Switch DAHUA DH-CS4218-16ET-135",
     "code": "CAM-DAH-SWT-0001",
     "price": 2950000,
@@ -96,6 +98,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DH-S3016-16GT": {
+    "image": "/img/catalog-recovered/cam-dah-swt-0002.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-dah-swt-0002.jpg",
     "name": "16-Port Unmanaged Gigabit Switch DAHUA DH-S3016-16GT",
     "code": "CAM-DAH-SWT-0002",
     "price": 1440000,
@@ -198,6 +202,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DH-CS4226-24ET-240": {
+    "image": "/img/catalog-recovered/cam-dah-swt-0003.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-dah-swt-0003.jpg",
     "name": "24-Port Managed Switch DAHUA DH-CS4226-24ET-240",
     "code": "CAM-DAH-SWT-0003",
     "price": 4050000,
@@ -302,6 +308,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DH-S3024-24GT": {
+    "image": "/img/catalog-recovered/cam-dah-swt-0004.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-dah-swt-0004.jpg",
     "name": "24-Port Unmanaged Gigabit Switch DAHUA DH-S3024-24GT",
     "code": "CAM-DAH-SWT-0004",
     "price": 1920000,
@@ -416,6 +424,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DH-CS4006-4ET2GT-36": {
+    "image": "/img/catalog-recovered/cam-dah-swt-0005.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-dah-swt-0005.jpg",
     "name": "4-Port FE PoE Managed Switch DAHUA DH-CS4006-4ET2GT-36",
     "code": "CAM-DAH-SWT-0005",
     "price": 610000,
@@ -524,6 +534,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DH-PFS3005-5GT-L": {
+    "image": "/img/catalog-recovered/cam-dah-swt-0006.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-dah-swt-0006.jpg",
     "name": "5-Port Gigabit Switch DAHUA DH-PFS3005-5GT-L",
     "code": "CAM-DAH-SWT-0006",
     "price": 300000,
@@ -616,6 +628,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DHI-HY-1330": {
+    "image": "/img/catalog-recovered/cam-dah-acc-0001.png",
+    "thumbnail": "/img/catalog-recovered/cam-dah-acc-0001.png",
     "name": "Bảng hiển thị phụ địa chỉ DAHUA DHI-HY-1330",
     "code": "CAM-DAH-ACC-0001",
     "price": 840000,
@@ -714,6 +728,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DHI-HY-1025": {
+    "image": "/img/catalog-recovered/cam-dah-acc-0002.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-dah-acc-0002.jpg",
     "name": "Bảng điều khiển báo cháy địa chỉ 2 Loop DAHUA DHI-HY-1025",
     "code": "CAM-DAH-ACC-0002",
     "price": 20200000,
@@ -800,6 +816,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DH-HAC-B1A21P-U-IL-A": {
+    "image": "/img/catalog-recovered/cam-dah-bul-0109.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-dah-bul-0109.jpg",
     "name": "Camera HDCVI 2MP DAHUA DH-HAC-B1A21P-U-IL-A",
     "code": "CAM-DAH-BUL-0109",
     "price": 350000,
@@ -1052,6 +1070,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DH-HAC-HDW1200TQP-IL-T": {
+    "image": "/img/catalog-recovered/cam-dah-dom-0112.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-dah-dom-0112.jpg",
     "name": "Camera HDCVI 2MP DAHUA DH-HAC-HDW1200TQP-IL-T",
     "code": "CAM-DAH-DOM-0112",
     "price": 520000,
@@ -1232,6 +1252,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DH-HAC-HDW1249XP-A-PRO": {
+    "image": "/img/catalog-recovered/cam-dah-dom-0114.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-dah-dom-0114.jpg",
     "name": "Camera HDCVI 2MP DAHUA DH-HAC-HDW1249XP-A-PRO",
     "code": "CAM-DAH-DOM-0114",
     "price": 910000,
@@ -1410,6 +1432,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DH-HAC-HFW1200RLP-IL-T-VN": {
+    "image": "/img/catalog-recovered/cam-dah-bul-0112.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-dah-bul-0112.jpg",
     "name": "Camera HDCVI 2MP DAHUA DH-HAC-HFW1200RLP-IL-T-VN",
     "code": "CAM-DAH-BUL-0112",
     "price": 380000,
@@ -1590,6 +1614,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DH-HAC-HFW1200TLMP-IL-T-VN": {
+    "image": "/img/catalog-recovered/cam-dah-bul-0114.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-dah-bul-0114.jpg",
     "name": "Camera HDCVI 2MP DAHUA DH-HAC-HFW1200TLMP-IL-T-VN",
     "code": "CAM-DAH-BUL-0114",
     "price": 500000,
@@ -1680,6 +1706,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DH-HAC-HFW1249XP-A-PRO": {
+    "image": "/img/catalog-recovered/cam-dah-bul-0115.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-dah-bul-0115.jpg",
     "name": "Camera HDCVI 2MP DAHUA DH-HAC-HFW1249XP-A-PRO",
     "code": "CAM-DAH-BUL-0115",
     "price": 910000,
@@ -1856,6 +1884,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DH-HAC-T1A21P-U-IL-A": {
+    "image": "/img/catalog-recovered/cam-dah-bul-0117.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-dah-bul-0117.jpg",
     "name": "Camera HDCVI 2MP DAHUA DH-HAC-T1A21P-U-IL-A",
     "code": "CAM-DAH-BUL-0117",
     "price": 350000,
@@ -1972,6 +2002,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DH-HAC-T1A21P-U-IL-A-VN": {
+    "image": "/img/catalog-recovered/cam-dah-bul-0118.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-dah-bul-0118.jpg",
     "name": "Camera HDCVI 2MP DAHUA DH-HAC-T1A21P-U-IL-A-VN",
     "code": "CAM-DAH-BUL-0118",
     "price": 350000,
@@ -2088,6 +2120,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DH-HAC-T1A21P-VN": {
+    "image": "/img/catalog-recovered/cam-dah-bul-0119.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-dah-bul-0119.jpg",
     "name": "Camera HDCVI 2MP DAHUA DH-HAC-T1A21P-VN",
     "code": "CAM-DAH-BUL-0119",
     "price": 350000,
@@ -2272,6 +2306,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DH-HAC-B1A51P-U-IL-A": {
+    "image": "/img/catalog-recovered/cam-dah-bul-0120.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-dah-bul-0120.jpg",
     "name": "Camera HDCVI 5MP DAHUA DH-HAC-B1A51P-U-IL-A",
     "code": "CAM-DAH-BUL-0120",
     "price": 590000,
@@ -2366,6 +2402,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DH-HAC-HFW1500THP-IL-A": {
+    "image": "/img/catalog-recovered/cam-dah-bul-0121.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-dah-bul-0121.jpg",
     "name": "Camera HDCVI 5MP DAHUA DH-HAC-HFW1500THP-IL-A",
     "code": "CAM-DAH-BUL-0121",
     "price": 890000,
@@ -2570,6 +2608,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DH-IPC-HDBW2241E-S": {
+    "image": "/img/catalog-recovered/cam-dah-bul-0123.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-dah-bul-0123.jpg",
     "name": "Camera IP 2MP DAHUA DH-IPC-HDBW2241E-S",
     "code": "CAM-DAH-BUL-0123",
     "price": 1330000,
@@ -2680,6 +2720,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DH-IPC-HDPW1230R1-S5": {
+    "image": "/img/catalog-recovered/cam-dah-bul-0124.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-dah-bul-0124.jpg",
     "name": "Camera IP 2MP DAHUA DH-IPC-HDPW1230R1-S5",
     "code": "CAM-DAH-BUL-0124",
     "price": 750000,
@@ -2705,6 +2747,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DH-IPC-HDW2241T-S": {
+    "image": "/img/catalog-recovered/cam-dah-dom-0116.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-dah-dom-0116.jpg",
     "name": "Camera IP 2MP DAHUA DH-IPC-HDW2241T-S",
     "code": "CAM-DAH-DOM-0116",
     "price": 1670000,
@@ -2817,6 +2861,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DH-IPC-HFW2249M-S-B-PRO": {
+    "image": "/img/catalog-recovered/cam-dah-bul-0125.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-dah-bul-0125.jpg",
     "name": "Camera IP 2MP DAHUA DH-IPC-HFW2249M-S-B-PRO",
     "code": "CAM-DAH-BUL-0125",
     "price": 1980000,
@@ -2919,6 +2965,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DH-IPC-PT1239H-PV": {
+    "image": "/img/catalog-recovered/cam-dah-bul-0126.png",
+    "thumbnail": "/img/catalog-recovered/cam-dah-bul-0126.png",
     "name": "Camera IP 2MP DAHUA DH-IPC-PT1239H-PV",
     "code": "CAM-DAH-BUL-0126",
     "price": 1150000,
@@ -3037,6 +3085,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "IPC-HDBW2231EP-S-S2": {
+    "image": "/img/catalog-recovered/cam-dah-bul-0127.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-dah-bul-0127.jpg",
     "name": "Camera IP 2MP DAHUA IPC-HDBW2231EP-S-S2",
     "code": "CAM-DAH-BUL-0127",
     "price": 1210000,
@@ -3062,6 +3112,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DH-P3F-PV": {
+    "image": "/img/catalog-recovered/cam-dah-bul-0128.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-dah-bul-0128.jpg",
     "name": "Camera IP 3MP DAHUA DH-P3F-PV",
     "code": "CAM-DAH-BUL-0128",
     "price": 1610000,
@@ -3286,6 +3338,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DH-IPC-HFW2441DG-4G-SP-B": {
+    "image": "/img/catalog-recovered/cam-dah-bul-0130.png",
+    "thumbnail": "/img/catalog-recovered/cam-dah-bul-0130.png",
     "name": "Camera IP 4G 4MP DAHUA DH-IPC-HFW2441DG-4G-SP-B",
     "code": "CAM-DAH-BUL-0130",
     "price": 4610000,
@@ -3408,6 +3462,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DH-IPC-HDBW3449E-AS-IL": {
+    "image": "/img/catalog-recovered/cam-dah-bul-0131.png",
+    "thumbnail": "/img/catalog-recovered/cam-dah-bul-0131.png",
     "name": "Camera IP 4MP DAHUA DH-IPC-HDBW3449E-AS-IL",
     "code": "CAM-DAH-BUL-0131",
     "price": 2300000,
@@ -3530,6 +3586,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DH-P5F-PV": {
+    "image": "/img/catalog-recovered/cam-dah-bul-0132.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-dah-bul-0132.jpg",
     "name": "Camera IP 5MP DAHUA DH-P5F-PV",
     "code": "CAM-DAH-BUL-0132",
     "price": 1670000,
@@ -3644,6 +3702,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DH-IPC-HDW2849T-S-PRO": {
+    "image": "/img/catalog-recovered/cam-dah-dom-0117.png",
+    "thumbnail": "/img/catalog-recovered/cam-dah-dom-0117.png",
     "name": "Camera IP 8MP DAHUA DH-IPC-HDW2849T-S-PRO",
     "code": "CAM-DAH-DOM-0117",
     "price": 2750000,
@@ -3848,6 +3908,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DH-P3D-3F-PV-4G": {
+    "image": "/img/catalog-recovered/cam-dah-ptz-0113.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-dah-ptz-0113.jpg",
     "name": "Camera IP PT 4G 3MP+3MP DAHUA DH-P3D-3F-PV-4G",
     "code": "CAM-DAH-PTZ-0113",
     "price": 1830000,
@@ -3956,6 +4018,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DH-H3B": {
+    "image": "/img/catalog-recovered/cam-dah-ptz-0114.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-dah-ptz-0114.jpg",
     "name": "Camera IP PT Wifi 3MP DAHUA DH-H3B",
     "code": "CAM-DAH-PTZ-0114",
     "price": 540000,
@@ -4200,6 +4264,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DH-F4C-LED": {
+    "image": "/img/catalog-recovered/cam-dah-bul-0134.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-dah-bul-0134.jpg",
     "name": "Camera IP WiFi 4MP DAHUA DH-F4C-LED",
     "code": "CAM-DAH-BUL-0134",
     "price": 720000,
@@ -4312,6 +4378,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DHI-VTO2211G-WP-S2": {
+    "image": "/img/catalog-recovered/cam-dah-bul-0135.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-dah-bul-0135.jpg",
     "name": "Camera chuông cửa IP không dây DAHUA DHI-VTO2211G-WP-S2",
     "code": "CAM-DAH-BUL-0135",
     "price": 2650000,
@@ -4414,6 +4482,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DHI-VTO2311R-WP": {
+    "image": "/img/catalog-recovered/cam-dah-bul-0136.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-dah-bul-0136.jpg",
     "name": "Camera chuông cửa IP không dây DAHUA DHI-VTO2311R-WP",
     "code": "CAM-DAH-BUL-0136",
     "price": 2150000,
@@ -4520,6 +4590,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DH-PFM922I-5EUN-C": {
+    "image": "/img/catalog-recovered/cam-dah-acc-0003.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-dah-acc-0003.jpg",
     "name": "Cáp mạng CAT5E UTP DAHUA DH-PFM922I-5EUN-C",
     "code": "CAM-DAH-ACC-0003",
     "price": 1040000,
@@ -4620,6 +4692,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DH-PFM920I-6UN-CN": {
+    "image": "/img/catalog-recovered/cam-dah-acc-0004.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-dah-acc-0004.jpg",
     "name": "Cáp mạng CAT6 UTP DAHUA DH-PFM920I-6UN-CN",
     "code": "CAM-DAH-ACC-0004",
     "price": 3220000,
@@ -4788,6 +4862,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DH-PFM922I-6UN-C": {
+    "image": "/img/catalog-recovered/cam-dah-acc-0006.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-dah-acc-0006.jpg",
     "name": "Cáp mạng CAT6 UTP DAHUA DH-PFM922I-6UN-C",
     "code": "CAM-DAH-ACC-0006",
     "price": 1260000,
@@ -5054,6 +5130,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DHI-HY-1200": {
+    "image": "/img/catalog-recovered/cam-dah-acc-0009.png",
+    "thumbnail": "/img/catalog-recovered/cam-dah-acc-0009.png",
     "name": "Công tắc báo cháy khẩn cấp địa chỉ DAHUA DHI-HY-1200",
     "code": "CAM-DAH-ACC-0009",
     "price": 390000,
@@ -5152,6 +5230,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DHI-LM19-A202F": {
+    "image": "/img/catalog-recovered/cam-dah-acc-0010.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-dah-acc-0010.jpg",
     "name": "Màn hình giám sát 18.5-inch DAHUA DHI-LM19-A202F",
     "code": "CAM-DAH-ACC-0010",
     "price": 1300000,
@@ -5268,6 +5348,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DHI-VTH2421FW-P": {
+    "image": "/img/catalog-recovered/cam-dah-acc-0011.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-dah-acc-0011.jpg",
     "name": "Màn hình màu chuông cửa DAHUA DHI-VTH2421FW-P",
     "code": "CAM-DAH-ACC-0011",
     "price": 2540000,
@@ -5376,6 +5458,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DHI-VTH2421FB-P": {
+    "image": "/img/catalog-recovered/cam-dah-acc-0012.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-dah-acc-0012.jpg",
     "name": "Màn hình màu chuông cửa IP DAHUA DHI-VTH2421FB-P",
     "code": "CAM-DAH-ACC-0012",
     "price": 2530000,
@@ -5500,6 +5584,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DHI-HY-1431": {
+    "image": "/img/catalog-recovered/cam-dah-acc-0013.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-dah-acc-0013.jpg",
     "name": "Mô đun cách ly DAHUA DHI-HY-1431",
     "code": "CAM-DAH-ACC-0013",
     "price": 410000,
@@ -5586,6 +5672,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DHI-HY-1410": {
+    "image": "/img/catalog-recovered/cam-dah-acc-0014.png",
+    "thumbnail": "/img/catalog-recovered/cam-dah-acc-0014.png",
     "name": "Mô đun vào/ra địa chỉ DAHUA DHI-HY-1410",
     "code": "CAM-DAH-ACC-0014",
     "price": 440000,
@@ -5680,6 +5768,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DHI-HY-1410C": {
+    "image": "/img/catalog-recovered/cam-dah-acc-0015.png",
+    "thumbnail": "/img/catalog-recovered/cam-dah-acc-0015.png",
     "name": "Mô đun vào/ra địa chỉ DAHUA DHI-HY-1410C",
     "code": "CAM-DAH-ACC-0015",
     "price": 500000,
@@ -5778,6 +5868,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DHI-HY-1410E": {
+    "image": "/img/catalog-recovered/cam-dah-acc-0016.png",
+    "thumbnail": "/img/catalog-recovered/cam-dah-acc-0016.png",
     "name": "Mô đun vào/ra địa chỉ DAHUA DHI-HY-1410E",
     "code": "CAM-DAH-ACC-0016",
     "price": 440000,
@@ -5876,6 +5968,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DHI-HY-1420": {
+    "image": "/img/catalog-recovered/cam-dah-acc-0017.png",
+    "thumbnail": "/img/catalog-recovered/cam-dah-acc-0017.png",
     "name": "Mô đun vào/ra địa chỉ DAHUA DHI-HY-1420",
     "code": "CAM-DAH-ACC-0017",
     "price": 400000,
@@ -5970,6 +6064,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DHI-HY-1400": {
+    "image": "/img/catalog-recovered/cam-dah-acc-0018.png",
+    "thumbnail": "/img/catalog-recovered/cam-dah-acc-0018.png",
     "name": "Mô-đun đầu vào địa chỉ DAHUA DHI-HY-1400",
     "code": "CAM-DAH-ACC-0018",
     "price": 370000,
@@ -6064,6 +6160,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DHI-ASI3203E-W": {
+    "image": "/img/catalog-recovered/cam-dah-acc-0019.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-dah-acc-0019.jpg",
     "name": "Thiết bị kiểm soát ra vào DAHUA DHI-ASI3203E-W",
     "code": "CAM-DAH-ACC-0019",
     "price": 1630000,
@@ -6166,6 +6264,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DHI-ASI3204E-W": {
+    "image": "/img/catalog-recovered/cam-dah-acc-0020.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-dah-acc-0020.jpg",
     "name": "Thiết bị kiểm soát ra vào DAHUA DHI-ASI3204E-W",
     "code": "CAM-DAH-ACC-0020",
     "price": 1850000,
@@ -6274,6 +6374,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DHI-ASI3213A-W": {
+    "image": "/img/catalog-recovered/cam-dah-acc-0021.png",
+    "thumbnail": "/img/catalog-recovered/cam-dah-acc-0021.png",
     "name": "Thiết bị kiểm soát ra vào DAHUA DHI-ASI3213A-W",
     "code": "CAM-DAH-ACC-0021",
     "price": 3400000,
@@ -6360,6 +6462,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DHI-HY-C102-6": {
+    "image": "/img/catalog-recovered/cam-dah-acc-0022.png",
+    "thumbnail": "/img/catalog-recovered/cam-dah-acc-0022.png",
     "name": "Tủ báo cháy thường 6 kênh DAHUA DHI-HY-C102-6",
     "code": "CAM-DAH-ACC-0022",
     "price": 5020000,
@@ -6458,6 +6562,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DHI-HY-C102-8": {
+    "image": "/img/catalog-recovered/cam-dah-acc-0023.png",
+    "thumbnail": "/img/catalog-recovered/cam-dah-acc-0023.png",
     "name": "Tủ báo cháy thường 8 kênh DAHUA DHI-HY-C102-8",
     "code": "CAM-DAH-ACC-0023",
     "price": 5510000,
@@ -6556,6 +6662,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DH-XVR1B08-I/T-VN": {
+    "image": "/img/catalog-recovered/cam-dah-dvr-0001.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-dah-dvr-0001.jpg",
     "name": "Đầu ghi hình Penta-brid 8 kênh DAHUA DH-XVR1B08-I/T-VN",
     "code": "CAM-DAH-DVR-0001",
     "price": 1280000,
@@ -6654,6 +6762,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DHI-HY-C155": {
+    "image": "/img/catalog-recovered/cam-dah-acc-0024.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-dah-acc-0024.jpg",
     "name": "Đèn báo cháy DAHUA DHI-HY-C155",
     "code": "CAM-DAH-ACC-0024",
     "price": 250000,
@@ -6700,6 +6810,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DHI-HY-C131": {
+    "image": "/img/catalog-recovered/cam-dah-acc-0025.png",
+    "thumbnail": "/img/catalog-recovered/cam-dah-acc-0025.png",
     "name": "Đầu báo khói 2 dây DAHUA DHI-HY-C131",
     "code": "CAM-DAH-ACC-0025",
     "price": 310000,
@@ -6786,6 +6898,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DHI-HY-1301": {
+    "image": "/img/catalog-recovered/cam-dah-acc-0026.png",
+    "thumbnail": "/img/catalog-recovered/cam-dah-acc-0026.png",
     "name": "Đầu báo khói địa chỉ DAHUA DHI-HY-1301",
     "code": "CAM-DAH-ACC-0026",
     "price": 350000,
@@ -6872,6 +6986,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DHI-HY-C132": {
+    "image": "/img/catalog-recovered/cam-dah-acc-0027.png",
+    "thumbnail": "/img/catalog-recovered/cam-dah-acc-0027.png",
     "name": "Đầu báo nhiệt 2 dây DAHUA DHI-HY-C132",
     "code": "CAM-DAH-ACC-0027",
     "price": 260000,
@@ -6958,6 +7074,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DHI-HY-1310": {
+    "image": "/img/catalog-recovered/cam-dah-acc-0028.png",
+    "thumbnail": "/img/catalog-recovered/cam-dah-acc-0028.png",
     "name": "Đầu báo nhiệt địa chỉ DAHUA DHI-HY-1310",
     "code": "CAM-DAH-ACC-0028",
     "price": 300000,
@@ -7168,6 +7286,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DH-XVR4116HS-I/T": {
+    "image": "/img/catalog-recovered/cam-dah-dvr-0003.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-dah-dvr-0003.jpg",
     "name": "Đầu ghi hình Penta-brid 16 kênh DAHUA DH-XVR4116HS-I/T",
     "code": "CAM-DAH-DVR-0003",
     "price": 2570000,
@@ -7294,6 +7414,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "HP5": {
+    "image": "/img/catalog-recovered/cam-ezv-acc-0001.png",
+    "thumbnail": "/img/catalog-recovered/cam-ezv-acc-0001.png",
     "name": "Bộ chuông cửa màn hình EZVIZ HP5",
     "code": "CAM-EZV-ACC-0001",
     "price": 3660000,
@@ -7384,6 +7506,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "CS-HP7": {
+    "image": "/img/catalog-recovered/cam-ezv-acc-0002.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-ezv-acc-0002.jpg",
     "name": "Bộ chuông cửa màn hình EZVIZ CS-HP7",
     "code": "CAM-EZV-ACC-0002",
     "price": 4480000,
@@ -7538,6 +7662,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DL04": {
+    "image": "/img/catalog-recovered/cam-ezv-acc-0003.png",
+    "thumbnail": "/img/catalog-recovered/cam-ezv-acc-0003.png",
     "name": "Khóa chốt Deadbolt thông minh EZVIZ DL04",
     "code": "CAM-EZV-ACC-0003",
     "price": 2320000,
@@ -7664,6 +7790,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DL04 Pro": {
+    "image": "/img/catalog-recovered/cam-ezv-acc-0004.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-ezv-acc-0004.jpg",
     "name": "Khóa chốt Deadbolt thông minh EZVIZ DL04 Pro",
     "code": "CAM-EZV-ACC-0004",
     "price": 3150000,
@@ -7798,6 +7926,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DL06 Pro": {
+    "image": "/img/catalog-recovered/cam-ezv-acc-0005.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-ezv-acc-0005.jpg",
     "name": "Khóa cửa điện tử vân tay EZVIZ DL06 Pro",
     "code": "CAM-EZV-ACC-0005",
     "price": 4270000,
@@ -7932,6 +8062,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "CS-DL03-R100-WP-GR": {
+    "image": "/img/catalog-recovered/cam-ezv-acc-0006.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-ezv-acc-0006.jpg",
     "name": "Khóa cửa EZVIZ RIM DL03 (CS-DL03-R100-WP-GR)",
     "code": "CAM-EZV-ACC-0006",
     "price": 1640000,
@@ -8022,6 +8154,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "CS-DL03-R100-WBCP-GR": {
+    "image": "/img/catalog-recovered/cam-ezv-acc-0007.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-ezv-acc-0007.jpg",
     "name": "Khóa cửa EZVIZ RIM DL03 PRO (CS-DL03-R100-WBCP-GR)",
     "code": "CAM-EZV-ACC-0007",
     "price": 1940000,
@@ -8120,6 +8254,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DL50FVS": {
+    "image": "/img/catalog-recovered/cam-ezv-acc-0008.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-ezv-acc-0008.jpg",
     "name": "Khóa cửa thông minh nhận diện khuôn mặt EZVIZ DL50FVS",
     "code": "CAM-EZV-ACC-0008",
     "price": 7910000,
@@ -8232,6 +8368,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DL05": {
+    "image": "/img/catalog-recovered/cam-ezv-acc-0009.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-ezv-acc-0009.jpg",
     "name": "Khóa cửa vân tay thông minh EZVIZ DL05",
     "code": "CAM-EZV-ACC-0009",
     "price": 2950000,
@@ -8374,6 +8512,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "CS-L2-11FCP": {
+    "image": "/img/catalog-recovered/cam-ezv-acc-0010.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-ezv-acc-0010.jpg",
     "name": "Khóa cửa điện tử vân tay EZVIZ L2 (CS-L2-11FCP (A0)(Black))",
     "code": "CAM-EZV-ACC-0010",
     "price": 2250000,
@@ -8604,6 +8744,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "CS-X5S-4W": {
+    "image": "/img/catalog-recovered/cam-ezv-nvr-0002.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-ezv-nvr-0002.jpg",
     "name": "Đầu ghi hình camera IP Wifi 4 kênh EZVIZ CS-X5S-4W",
     "code": "CAM-EZV-NVR-0002",
     "price": 1000000,
@@ -8698,6 +8840,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-3WR12GC": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0002.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0002.jpg",
     "name": "1200M Dual Band Wi-Fi Router HIKVISION DS-3WR12GC",
     "code": "CAM-HIK-ACC-0002",
     "price": 610000,
@@ -8792,6 +8936,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-PM2-S(AU)": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0003.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0003.jpg",
     "name": "3G/4G Communication Module HIKVISION DS-PM2-S(AU) (Gen2)",
     "code": "CAM-HIK-ACC-0003",
     "price": 2330000,
@@ -8858,6 +9004,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-PM1-RT-HWB": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0004.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0004.jpg",
     "name": "433MHz Tri-X Wireless Receiver HIKVISION DS-PM1-RT-HWB (Gen2)",
     "code": "CAM-HIK-ACC-0004",
     "price": 1330000,
@@ -8944,6 +9092,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-PMA-S2": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0005.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0005.jpg",
     "name": "4G Communication Module HIKVISION DS-PMA-S2",
     "code": "CAM-HIK-ACC-0005",
     "price": 2920000,
@@ -9000,6 +9150,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "SH-PHA6640-LP": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0006.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0006.jpg",
     "name": "AX Hybrid Pro Control Panel HIKVISION SH-PHA6640-LP (DS-PHA64-LP) (Gen2)",
     "code": "CAM-HIK-ACC-0006",
     "price": 3510000,
@@ -9098,6 +9250,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-PWA96-Kit-WB": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0007.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0007.jpg",
     "name": "Bộ KIT báo động không dây HIKVISION DS-PWA96-Kit-WB (Gen2)",
     "code": "CAM-HIK-ACC-0007",
     "price": 6320000,
@@ -9280,6 +9434,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-J142I/NKS422W03H": {
+    "image": "/img/catalog-recovered/cam-hik-bul-0093.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-bul-0093.jpg",
     "name": "Bộ Kit camera IP HIKVISION DS-J142I/NKS422W03H",
     "code": "CAM-HIK-BUL-0093",
     "price": 1870000,
@@ -9396,6 +9552,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-J142I/NKS422W0H": {
+    "image": "/img/catalog-recovered/cam-hik-bul-0094.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-bul-0094.jpg",
     "name": "Bộ Kit camera IP HIKVISION DS-J142I/NKS422W0H",
     "code": "CAM-HIK-BUL-0094",
     "price": 1530000,
@@ -9670,6 +9828,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "SH-KIS6601-WE": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0008.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0008.jpg",
     "name": "Bộ Kit chuông của có hình IP HIKVISION SH-KIS6601-WE",
     "code": "CAM-HIK-ACC-0008",
     "price": 2440000,
@@ -9748,6 +9908,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "SH-KIS9650-S": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0009.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0009.jpg",
     "name": "Bộ Kit chuông cửa có hình IP HIKVISION SH-KIS9650-S",
     "code": "CAM-HIK-ACC-0009",
     "price": 7650000,
@@ -9962,6 +10124,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-KIS604-P(D)": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0010.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0010.jpg",
     "name": "Bộ Kit chuông cửa có hình IP HIKVISION DS-KIS604-P(D)",
     "code": "CAM-HIK-ACC-0010",
     "price": 5560000,
@@ -10184,6 +10348,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "SH-KIS6603-LE": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0011.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0011.jpg",
     "name": "Bộ Kit chuông cửa có hình IP HIKVISION SH-KIS6603-LE",
     "code": "CAM-HIK-ACC-0011",
     "price": 3770000,
@@ -10268,6 +10434,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "SH-KIS6650-WTE": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0012.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0012.jpg",
     "name": "Bộ Kit chuông cửa có hình IP HIKVISION SH-KIS6650-WTE",
     "code": "CAM-HIK-ACC-0012",
     "price": 5560000,
@@ -10390,6 +10558,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "SH-KIS6613-WTE": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0013.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0013.jpg",
     "name": "Bộ Kit chuông cửa có hình IP không dây HIKVISION SH-KIS6613-WTE",
     "code": "CAM-HIK-ACC-0013",
     "price": 5110000,
@@ -10474,6 +10644,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "SH-KIS6813-WTE": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0014.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0014.jpg",
     "name": "Bộ Kit chuông cửa có hình IP không dây HIKVISION SH-KIS6813-WTE",
     "code": "CAM-HIK-ACC-0014",
     "price": 6150000,
@@ -10850,6 +11022,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-PR1-WB": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0017.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0017.jpg",
     "name": "Bộ khuếch đại tín hiệu không dây HIKVISION DS-PR1-WB (Gen2)",
     "code": "CAM-HIK-ACC-0017",
     "price": 1800000,
@@ -11068,6 +11242,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-2CD1023G0-IUF": {
+    "image": "/img/catalog-recovered/cam-hik-dom-0065.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-dom-0065.jpg",
     "name": "Camera IP 2MP HIKVISION DS-2CD1023G0-IUF",
     "code": "CAM-HIK-DOM-0065",
     "price": 1000000,
@@ -11190,6 +11366,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-2CD1127G2-LUF": {
+    "image": "/img/catalog-recovered/cam-hik-dom-0066.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-dom-0066.jpg",
     "name": "Camera IP 2MP HIKVISION DS-2CD1127G2-LUF",
     "code": "CAM-HIK-DOM-0066",
     "price": 1460000,
@@ -11304,6 +11482,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-2CD1323G0-IUF": {
+    "image": "/img/catalog-recovered/cam-hik-dom-0067.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-dom-0067.jpg",
     "name": "Camera IP 2MP HIKVISION DS-2CD1323G0-IUF",
     "code": "CAM-HIK-DOM-0067",
     "price": 990000,
@@ -11422,6 +11602,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-2CD1327G0-L": {
+    "image": "/img/catalog-recovered/cam-hik-dom-0068.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-dom-0068.jpg",
     "name": "Camera IP 2MP HIKVISION DS-2CD1327G0-L",
     "code": "CAM-HIK-DOM-0068",
     "price": 1170000,
@@ -11528,6 +11710,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-2CD1327G2-L": {
+    "image": "/img/catalog-recovered/cam-hik-dom-0069.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-dom-0069.jpg",
     "name": "Camera IP 2MP HIKVISION DS-2CD1327G2-L",
     "code": "CAM-HIK-DOM-0069",
     "price": 1270000,
@@ -11634,6 +11818,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-2CD1P27G2-LUF": {
+    "image": "/img/catalog-recovered/cam-hik-dom-0070.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-dom-0070.jpg",
     "name": "Camera IP 2MP HIKVISION DS-2CD1P27G2-LUF",
     "code": "CAM-HIK-DOM-0070",
     "price": 1920000,
@@ -11754,6 +11940,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-2CD2321G0-I/NF": {
+    "image": "/img/catalog-recovered/cam-hik-bul-0095.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-bul-0095.jpg",
     "name": "Camera IP 2MP HIKVISION DS-2CD2321G0-I/NF",
     "code": "CAM-HIK-BUL-0095",
     "price": 1480000,
@@ -11862,6 +12050,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-2CD2323G2-LI2U": {
+    "image": "/img/catalog-recovered/cam-hik-bul-0096.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-bul-0096.jpg",
     "name": "Camera IP 2MP HIKVISION DS-2CD2323G2-LI2U",
     "code": "CAM-HIK-BUL-0096",
     "price": 2460000,
@@ -11982,6 +12172,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-2CD2721G0-IZ": {
+    "image": "/img/catalog-recovered/cam-hik-bul-0097.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-bul-0097.jpg",
     "name": "Camera IP 2MP HIKVISION DS-2CD2721G0-IZ",
     "code": "CAM-HIK-BUL-0097",
     "price": 3930000,
@@ -12092,6 +12284,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-2CD2723G2-IZS": {
+    "image": "/img/catalog-recovered/cam-hik-bul-0098.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-bul-0098.jpg",
     "name": "Camera IP 2MP HIKVISION DS-2CD2723G2-IZS",
     "code": "CAM-HIK-BUL-0098",
     "price": 4510000,
@@ -12216,6 +12410,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-2CD2046G2-IU": {
+    "image": "/img/catalog-recovered/cam-hik-bul-0099.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-bul-0099.jpg",
     "name": "Camera IP 4MP HIKVISION DS-2CD2046G2-IU",
     "code": "CAM-HIK-BUL-0099",
     "price": 2860000,
@@ -12330,6 +12526,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-2CD2046G2-IU/SL": {
+    "image": "/img/catalog-recovered/cam-hik-bul-0100.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-bul-0100.jpg",
     "name": "Camera IP 4MP HIKVISION DS-2CD2046G2-IU/SL",
     "code": "CAM-HIK-BUL-0100",
     "price": 3690000,
@@ -12462,6 +12660,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-2CD2047G2H-LIU": {
+    "image": "/img/catalog-recovered/cam-hik-bul-0101.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-bul-0101.jpg",
     "name": "Camera IP 4MP HIKVISION DS-2CD2047G2H-LIU",
     "code": "CAM-HIK-BUL-0101",
     "price": 3480000,
@@ -12564,6 +12764,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-2CD2347G2H-LIU": {
+    "image": "/img/catalog-recovered/cam-hik-bul-0102.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-bul-0102.jpg",
     "name": "Camera IP 4MP HIKVISION DS-2CD2347G2H-LIU",
     "code": "CAM-HIK-BUL-0102",
     "price": 3150000,
@@ -12686,6 +12888,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-2CD1167G2H-LIUF": {
+    "image": "/img/catalog-recovered/cam-hik-dom-0071.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-dom-0071.jpg",
     "name": "Camera IP 6MP HIKVISION DS-2CD1167G2H-LIUF",
     "code": "CAM-HIK-DOM-0071",
     "price": 2140000,
@@ -12786,6 +12990,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-2CD1T67G2H-LIUF": {
+    "image": "/img/catalog-recovered/cam-hik-dom-0072.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-dom-0072.jpg",
     "name": "Camera IP 6MP HIKVISION DS-2CD1T67G2H-LIUF",
     "code": "CAM-HIK-DOM-0072",
     "price": 2310000,
@@ -12902,6 +13108,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-KV6113-PE1(C)": {
+    "image": "/img/catalog-recovered/cam-hik-bul-0103.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-bul-0103.jpg",
     "name": "Camera chuông cửa IP HIKVISION DS-KV6113-PE1(C)",
     "code": "CAM-HIK-BUL-0103",
     "price": 2350000,
@@ -13060,6 +13268,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "SH-KV6116-WPE1": {
+    "image": "/img/catalog-recovered/cam-hik-bul-0104.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-bul-0104.jpg",
     "name": "Camera chuông cửa IP HIKVISION SH-KV6116-WPE1",
     "code": "CAM-HIK-BUL-0104",
     "price": 2670000,
@@ -13476,6 +13686,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "SH-VDP603-PE": {
+    "image": "/img/catalog-recovered/cam-hik-bul-0107.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-bul-0107.jpg",
     "name": "Camera chuông cửa IP HIKVISION SH-VDP603-PE",
     "code": "CAM-HIK-BUL-0107",
     "price": 2200000,
@@ -13546,6 +13758,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-KV6113-WPE1(C)": {
+    "image": "/img/catalog-recovered/cam-hik-bul-0108.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-bul-0108.jpg",
     "name": "Camera chuông cửa IP không dây HIKVISION DS-KV6113-WPE1(C)",
     "code": "CAM-HIK-BUL-0108",
     "price": 2650000,
@@ -13646,6 +13860,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-KV8113-WME1(C)": {
+    "image": "/img/catalog-recovered/cam-hik-bul-0109.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-bul-0109.jpg",
     "name": "Camera chuông cửa IP không dây HIKVISION DS-KV8113-WME1(C)",
     "code": "CAM-HIK-BUL-0109",
     "price": 3360000,
@@ -13758,6 +13974,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "AE-DC2015-B1": {
+    "image": "/img/catalog-recovered/cam-hik-bul-0110.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-bul-0110.jpg",
     "name": "Camera hành trình HIKVISION AE-DC2015-B1",
     "code": "CAM-HIK-BUL-0110",
     "price": 810000,
@@ -13783,6 +14001,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "AE-DC5313-C6PRO": {
+    "image": "/img/catalog-recovered/cam-hik-bul-0111.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-bul-0111.jpg",
     "name": "Camera hành trình HIKVISION AE-DC5313-C6PRO",
     "code": "CAM-HIK-BUL-0111",
     "price": 1070000,
@@ -13919,6 +14139,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "AE-DC5322-G2": {
+    "image": "/img/catalog-recovered/cam-hik-bul-0112.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-bul-0112.jpg",
     "name": "Camera hành trình HIKVISION AE-DC5322-G2",
     "code": "CAM-HIK-BUL-0112",
     "price": 1460000,
@@ -13969,6 +14191,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "F6S": {
+    "image": "/img/catalog-recovered/cam-hik-bul-0114.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-bul-0114.jpg",
     "name": "Camera hành trình HIKVISION F6S",
     "code": "CAM-HIK-BUL-0114",
     "price": 1070000,
@@ -13994,6 +14218,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "SH-PS661-R": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0019.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0019.jpg",
     "name": "Còi kiêm đèn chớp HIKVISION SH-PS661-R (DS-PS1-R)",
     "code": "CAM-HIK-ACC-0019",
     "price": 560000,
@@ -14070,6 +14296,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-PDMC-EG2-WB": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0020.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0020.jpg",
     "name": "Công tắc từ không dây HIKVISION DS-PDMC-EG2-WB (Gen2)",
     "code": "CAM-HIK-ACC-0020",
     "price": 610000,
@@ -14170,6 +14398,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-PDMCS-EG2-WB": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0021.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0021.jpg",
     "name": "Công tắc từ không dây HIKVISION DS-PDMCS-EG2-WB (Gen2)",
     "code": "CAM-HIK-ACC-0021",
     "price": 550000,
@@ -14374,6 +14604,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-PDCL12-EG2-WB": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0023.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0023.jpg",
     "name": "Cảm biến chuyển động không dây HIKVISION DS-PDCL12-EG2-WB (Gen2)",
     "code": "CAM-HIK-ACC-0023",
     "price": 720000,
@@ -14472,6 +14704,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "SH-PDP618-EG2": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0024.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0024.jpg",
     "name": "Cảm biến hồng ngoại HIKVISION SH-PDP618-EG2 (DS-PDP18-EG2)",
     "code": "CAM-HIK-ACC-0024",
     "price": 360000,
@@ -14566,6 +14800,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-PDPG12PF-EG2-WB": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0025.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0025.jpg",
     "name": "Cảm biến hồng ngoại + báo vỡ kính HIKVISION DS-PDPG12PF-EG2-WB (Gen2)",
     "code": "CAM-HIK-ACC-0025",
     "price": 1590000,
@@ -14636,6 +14872,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-PDPG12P-EG2-WB": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0026.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0026.jpg",
     "name": "Cảm biến hồng ngoại báo vỡ kính không dây HIKVISION DS-PDPG12P-EG2-WB (Gen2)",
     "code": "CAM-HIK-ACC-0026",
     "price": 1350000,
@@ -14838,6 +15076,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-PDC15-EG2-WB": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0027.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0027.jpg",
     "name": "Cảm biến hồng ngoại không dây HIKVISION DS-PDC15-EG2-WB (Gen2)",
     "code": "CAM-HIK-ACC-0027",
     "price": 950000,
@@ -14998,6 +15238,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-PDD12P-EG2-WB": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0028.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0028.jpg",
     "name": "Cảm biến hồng ngoại không dây HIKVISION DS-PDD12P-EG2-WB (Gen2)",
     "code": "CAM-HIK-ACC-0028",
     "price": 1560000,
@@ -15096,6 +15338,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-PDP15P-EG2-WB": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0029.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0029.jpg",
     "name": "Cảm biến hồng ngoại không dây HIKVISION DS-PDP15P-EG2-WB (Gen2)",
     "code": "CAM-HIK-ACC-0029",
     "price": 770000,
@@ -15260,6 +15504,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-PDP18-HM-WB": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0030.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0030.jpg",
     "name": "Cảm biến hồng ngoại ngoài trời không dây HIKVISION DS-PDP18-HM-WB",
     "code": "CAM-HIK-ACC-0030",
     "price": 1670000,
@@ -15358,6 +15604,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-PDSMK-4": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0031.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0031.jpg",
     "name": "Cảm biến khói có dây HIKVISION DS-PDSMK-4",
     "code": "CAM-HIK-ACC-0031",
     "price": 610000,
@@ -15456,6 +15704,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-PDSMK-4BAR": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0032.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0032.jpg",
     "name": "Cảm biến khói có dây HIKVISION DS-PDSMK-4BAR",
     "code": "CAM-HIK-ACC-0032",
     "price": 690000,
@@ -15554,6 +15804,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-PD2-T12AME-EL": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0033.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0033.jpg",
     "name": "Cảm biến phát hiện chuyển động ngoài trời Dual Tech HIKVISION DS-PD2-T12AME-EL",
     "code": "CAM-HIK-ACC-0033",
     "price": 1880000,
@@ -15630,6 +15882,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "SH-PD200-WS": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0034.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0034.jpg",
     "name": "Cảm biến từ có dây HIKVISION SH-PD200-WS (DS-PD1-MC-WS)",
     "code": "CAM-HIK-ACC-0034",
     "price": 130000,
@@ -15690,6 +15944,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "SH-PD300-MS": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0035.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0035.jpg",
     "name": "Cảm biến từ có dây HIKVISION SH-PD300-MS (DS-PD1-MC-MS)",
     "code": "CAM-HIK-ACC-0035",
     "price": 170000,
@@ -15762,6 +16018,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "SH-PD400-RS": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0036.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0036.jpg",
     "name": "Cảm biến từ có dây HIKVISION SH-PD400-RS (DS-PD1-MC-RS)",
     "code": "CAM-HIK-ACC-0036",
     "price": 280000,
@@ -15838,6 +16096,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-PDB-IN-Wristband": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0037.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0037.jpg",
     "name": "Emergency Button Wristband HIKVISION DS-PDB-IN-Wristband (Gen2)",
     "code": "CAM-HIK-ACC-0037",
     "price": 290000,
@@ -15879,6 +16139,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-D5ABKY2-M": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0038.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0038.jpg",
     "name": "Giá treo màn hình HIKVISION DS-D5ABKY2-M",
     "code": "CAM-HIK-ACC-0038",
     "price": 4810000,
@@ -15963,6 +16225,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-DN5501W": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0039.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0039.jpg",
     "name": "Giá đỡ gắn tường cho màn hình LCD HIKVISION DS-DN5501W",
     "code": "CAM-HIK-ACC-0039",
     "price": 4140000,
@@ -16023,6 +16287,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-QAE0206G1-V": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0040.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0040.jpg",
     "name": "Loa Analog ốp trần 6W HIKVISION DS-QAE0206G1-V",
     "code": "CAM-HIK-ACC-0040",
     "price": 290000,
@@ -16111,6 +16377,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-PS1-E-WB": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0041.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0041.jpg",
     "name": "Loa báo động không dây trong nhà HIKVISION DS-PS1-E-WB (Gen2)",
     "code": "CAM-HIK-ACC-0041",
     "price": 1810000,
@@ -16167,6 +16435,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-PS1-I-WB": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0042.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0042.jpg",
     "name": "Loa báo động không dây trong nhà HIKVISION DS-PS1-I-WB (Gen2)",
     "code": "CAM-HIK-ACC-0042",
     "price": 1020000,
@@ -16253,6 +16523,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-D5022F2-1V2": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0043.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0043.jpg",
     "name": "Màn hình chuyên dụng giám sát 22-inch HIKVISION DS-D5022F2-1V2",
     "code": "CAM-HIK-ACC-0043",
     "price": 1500000,
@@ -16381,6 +16653,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-D5050UC-C": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0044.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0044.jpg",
     "name": "Màn hình chuyên dụng giám sát 50-inch HIKVISION DS-D5050UC-C",
     "code": "CAM-HIK-ACC-0044",
     "price": 13470000,
@@ -16497,6 +16771,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-D5055UC-C": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0045.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0045.jpg",
     "name": "Màn hình chuyên dụng giám sát 55-inch HIKVISION DS-D5055UC-C",
     "code": "CAM-HIK-ACC-0045",
     "price": 16040000,
@@ -16613,6 +16889,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "SH-KH620-LE": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0046.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0046.jpg",
     "name": "Màn hình chuông cửa HIKVISION SH-KH620-LE",
     "code": "CAM-HIK-ACC-0046",
     "price": 1980000,
@@ -16687,6 +16965,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-KH6320-TE1": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0047.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0047.jpg",
     "name": "Màn hình màu chuông cửa IP HIKVISION DS-KH6320-TE1",
     "code": "CAM-HIK-ACC-0047",
     "price": 2580000,
@@ -16785,6 +17065,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-KH6350-WTE1": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0048.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0048.jpg",
     "name": "Màn hình màu chuông cửa IP HIKVISION DS-KH6350-WTE1",
     "code": "CAM-HIK-ACC-0048",
     "price": 2760000,
@@ -16931,6 +17213,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "SH-KH6352-WTE1": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0049.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0049.jpg",
     "name": "Màn hình màu chuông cửa IP HIKVISION SH-KH6352-WTE1",
     "code": "CAM-HIK-ACC-0049",
     "price": 2850000,
@@ -17203,6 +17487,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-KH6320-WTE1": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0051.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0051.jpg",
     "name": "Màn hình màu chuông cửa IP không dây HIKVISION DS-KH6320-WTE1",
     "code": "CAM-HIK-ACC-0051",
     "price": 2670000,
@@ -17335,6 +17621,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-KH8520-WTE1": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0052.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0052.jpg",
     "name": "Màn hình màu chuông cửa IP không dây HIKVISION DS-KH8520-WTE1",
     "code": "CAM-HIK-ACC-0052",
     "price": 3670000,
@@ -17471,6 +17759,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-MDT401": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0053.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0053.jpg",
     "name": "Máy POS di động HIKVISION DS-MDT401",
     "code": "CAM-HIK-ACC-0053",
     "price": 25910000,
@@ -17587,6 +17877,8 @@
     "priceVatNote": "Nguồn chưa ghi rõ VAT"
   },
   "DS-K1T342MFX-E1": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0054.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0054.jpg",
     "name": "Máy chấm công, kiểm soát ra vào nhận diện khuôn mặt HIKVISION DS-K1T342MFX-E1",
     "code": "CAM-HIK-ACC-0054",
     "price": 3910000,
@@ -17711,6 +18003,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-MDT200": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0055.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0055.jpg",
     "name": "Máy quét mã vạch cầm tay không dây HIKVISION DS-MDT200 (DS-MDT200/4&64/GLE)",
     "code": "CAM-HIK-ACC-0055",
     "price": 9840000,
@@ -17819,6 +18113,8 @@
     "priceVatNote": "Nguồn chưa ghi rõ VAT"
   },
   "DS-MDT201": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0056.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0056.jpg",
     "name": "Máy quét mã vạch cầm tay không dây HIKVISION DS-MDT201 (DS-MDT201/4&64G/GLE/AI)",
     "code": "CAM-HIK-ACC-0056",
     "price": 11910000,
@@ -17931,6 +18227,8 @@
     "priceVatNote": "Nguồn chưa ghi rõ VAT"
   },
   "DS-PD1-EB": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0057.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0057.jpg",
     "name": "Nút ấn khấn cấp HIKVISION DS-PD1-EB",
     "code": "CAM-HIK-ACC-0057",
     "price": 120000,
@@ -17995,6 +18293,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-PD1-EB-PF": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0058.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0058.jpg",
     "name": "Nút ấn khấn cấp ngụy trang dạng ngăn bàn HIKVISION DS-PD1-EB-PF",
     "code": "CAM-HIK-ACC-0058",
     "price": 620000,
@@ -18051,6 +18351,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-D51S5/8S": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0059.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0059.jpg",
     "name": "OPS Modular HIKVISION DS-D51S5/8S",
     "code": "CAM-HIK-ACC-0059",
     "price": 17330000,
@@ -18159,6 +18461,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-D5AS5/8S1L": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0060.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0060.jpg",
     "name": "OPS Modular HIKVISION DS-D5AS5/8S1L",
     "code": "CAM-HIK-ACC-0060",
     "price": 21010000,
@@ -18287,6 +18591,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-D5AS5/8S2L": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0061.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0061.jpg",
     "name": "OPS Module HIKVISION DS-D5AS5/8S2L",
     "code": "CAM-HIK-ACC-0061",
     "price": 27050000,
@@ -18575,6 +18881,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-PM-RSWR-433": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0064.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0064.jpg",
     "name": "RS485 Wireless Input Expander HIKVISION DS-PM-RSWR-433",
     "code": "CAM-HIK-ACC-0064",
     "price": 1040000,
@@ -18661,6 +18969,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-PKF1-WB": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0065.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0065.jpg",
     "name": "Remote điều khiển từ xa HIKVISION DS-PKF1-WB (Gen2)",
     "code": "CAM-HIK-ACC-0065",
     "price": 590000,
@@ -18739,6 +19049,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-PWA96-M2H-WB": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0066.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0066.jpg",
     "name": "Tủ báo động AX Hybrid Panel 96 vùng HIKVISION DS-PWA96-M2H-WB (Gen2)",
     "code": "CAM-HIK-ACC-0066",
     "price": 6020000,
@@ -18827,6 +19139,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-KABV6113-RS": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0067.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0067.jpg",
     "name": "Vỏ che chuông cửa HIKVISION DS-KABV6113-RS",
     "code": "CAM-HIK-ACC-0067",
     "price": 210000,
@@ -18887,6 +19201,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-KABV8113-RS": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0068.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0068.jpg",
     "name": "Vỏ che chuông cửa HIKVISION DS-KABV8113-RS Surface",
     "code": "CAM-HIK-ACC-0068",
     "price": 300000,
@@ -18933,6 +19249,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-KABV8113-RS/Flush": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0069.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0069.jpg",
     "name": "Vỏ che chuông cửa HIKVISION DS-KABV8113-RS/Flush",
     "code": "CAM-HIK-ACC-0069",
     "price": 260000,
@@ -18989,6 +19307,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-KABV9503-RS": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0070.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0070.jpg",
     "name": "Vỏ che chuông cửa HIKVISION DS-KABV9503-RS",
     "code": "CAM-HIK-ACC-0070",
     "price": 350000,
@@ -19116,6 +19436,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-D5AW/Q": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0072.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0072.jpg",
     "name": "Wall-mounted Bracket HIKVISION DS-D5AW/Q",
     "code": "CAM-HIK-ACC-0072",
     "price": 1230000,
@@ -19171,6 +19493,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-U02P": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0073.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0073.jpg",
     "name": "Webcam HIKVISION DS-U02P",
     "code": "CAM-HIK-ACC-0073",
     "price": 880000,
@@ -19196,6 +19520,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-U04": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0074.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0074.jpg",
     "name": "Webcam HIKVISION DS-U04",
     "code": "CAM-HIK-ACC-0074",
     "price": 790000,
@@ -19221,6 +19547,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-U04P": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0075.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0075.jpg",
     "name": "Webcam HIKVISION DS-U04P",
     "code": "CAM-HIK-ACC-0075",
     "price": 1310000,
@@ -19246,6 +19574,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-U320": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0076.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0076.jpg",
     "name": "Webcam HIKVISION DS-U320",
     "code": "CAM-HIK-ACC-0076",
     "price": 520000,
@@ -19330,6 +19660,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-U525": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0077.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0077.jpg",
     "name": "Webcam HIKVISION DS-U525",
     "code": "CAM-HIK-ACC-0077",
     "price": 800000,
@@ -19355,6 +19687,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-UC2": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0078.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0078.jpg",
     "name": "Webcam HIKVISION DS-UC2",
     "code": "CAM-HIK-ACC-0078",
     "price": 1440000,
@@ -19380,6 +19714,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-UL2": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0079.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0079.jpg",
     "name": "Webcam Live Stream HIKVISION DS-UL2",
     "code": "CAM-HIK-ACC-0079",
     "price": 2100000,
@@ -19405,6 +19741,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-UL4": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0080.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0080.jpg",
     "name": "Webcam Live Stream HIKVISION DS-UL4",
     "code": "CAM-HIK-ACC-0080",
     "price": 2440000,
@@ -19430,6 +19768,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-UL8": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0081.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0081.jpg",
     "name": "Webcam Live Stream HIKVISION DS-UL8",
     "code": "CAM-HIK-ACC-0081",
     "price": 3300000,
@@ -19455,6 +19795,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-PTZ": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0082.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0082.jpg",
     "name": "Webcam PTZ cho phòng họp HIKVISION DS-PTZ Pro02",
     "code": "CAM-HIK-ACC-0082",
     "price": 8450000,
@@ -19559,6 +19901,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-UVC-P22": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0083.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0083.jpg",
     "name": "Webcam hội nghị HIKVISION DS-UVC-P22",
     "code": "CAM-HIK-ACC-0083",
     "price": 8810000,
@@ -19675,6 +20019,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-UVC-P28": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0084.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0084.jpg",
     "name": "Webcam hội nghị HIKVISION DS-UVC-P28",
     "code": "CAM-HIK-ACC-0084",
     "price": 13210000,
@@ -19791,6 +20137,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-UVC-X12": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0085.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0085.jpg",
     "name": "Webcam tích hợp loa HIKVISION DS-UVC-X12",
     "code": "CAM-HIK-ACC-0085",
     "price": 5510000,
@@ -19963,6 +20311,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-3WR12C": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0086.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0086.jpg",
     "name": "Wifi Router HIKVISION DS-3WR12C",
     "code": "CAM-HIK-ACC-0086",
     "price": 570000,
@@ -20049,6 +20399,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-PDD15AM-EG2": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0087.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0087.jpg",
     "name": "Wired Dual-Tech AM Detector HIKVISION DS-PDD15AM-EG2",
     "code": "CAM-HIK-ACC-0087",
     "price": 870000,
@@ -20147,6 +20499,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-PDBG8-EG2": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0088.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0088.jpg",
     "name": "Wired Glass Break Detector HIKVISION DS-PDBG8-EG2",
     "code": "CAM-HIK-ACC-0088",
     "price": 730000,
@@ -20245,6 +20599,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-PDSK-P": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0089.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0089.jpg",
     "name": "Wired Shock Detector HIKVISION DS-PDSK-P",
     "code": "CAM-HIK-ACC-0089",
     "price": 450000,
@@ -20335,6 +20691,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-PK1-E-WB": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0090.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0090.jpg",
     "name": "Wireless Keypad HIKVISION DS-PK1-E-WB (Gen2)",
     "code": "CAM-HIK-ACC-0090",
     "price": 1780000,
@@ -20433,6 +20791,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-PDSMK-S-WB": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0091.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0091.jpg",
     "name": "Đầu báo khói không dây HIKVISION DS-PDSMK-S-WB (Gen2)",
     "code": "CAM-HIK-ACC-0091",
     "price": 1330000,
@@ -20533,6 +20893,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-PD1-BG9": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0092.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0092.jpg",
     "name": "Đầu báo kính vỡ HIKVISION DS-PD1-BG9",
     "code": "CAM-HIK-ACC-0092",
     "price": 580000,
@@ -20603,6 +20965,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-PDBG8-EG2-WB": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0093.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0093.jpg",
     "name": "Đầu báo kính vỡ không dây HIKVISION DS-PDBG8-EG2-WB (Gen2)",
     "code": "CAM-HIK-ACC-0093",
     "price": 760000,
@@ -20701,6 +21065,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-PDB-EX-Wallbracket": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0094.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0094.jpg",
     "name": "Đế cho cảm biến hồng ngoại ngoài trời HIKVISION DS-PDB-EX-Wallbracket (Gen1)",
     "code": "CAM-HIK-ACC-0094",
     "price": 420000,
@@ -20757,6 +21123,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "MINI-GBIC-SX-MM850": {
+    "image": "/img/catalog-recovered/net-rui-sfp-0015.jpg",
+    "thumbnail": "/img/catalog-recovered/net-rui-sfp-0015.jpg",
     "name": "Module quang Multimode RUIJIE MINI-GBIC-SX-MM850",
     "code": "NET-RUI-SFP-0015",
     "price": 810000,
@@ -20782,6 +21150,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "XG-SFP-LR-SM1310": {
+    "image": "/img/catalog-recovered/net-rui-sfp-0016.jpg",
+    "thumbnail": "/img/catalog-recovered/net-rui-sfp-0016.jpg",
     "name": "Module quang Single mode SFP RUIJIE XG-SFP-LR-SM1310",
     "code": "NET-RUI-SFP-0016",
     "price": 2460000,
@@ -20909,6 +21279,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "MC110CS": {
+    "image": "/img/catalog-recovered/net-tpl-acc-0021.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-acc-0021.jpg",
     "name": "10/100Mbps Single-mode Media Converter TP-LINK MC110CS",
     "code": "NET-TPL-ACC-0021",
     "price": 470000,
@@ -21007,6 +21379,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "TL-FC111PB-20": {
+    "image": "/img/catalog-recovered/net-tpl-acc-0022.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-acc-0022.jpg",
     "name": "10/100Mbps WDM with 1-Port PoE Media Converter TP-LINK TL-FC111PB-20",
     "code": "NET-TPL-ACC-0022",
     "price": 570000,
@@ -21083,6 +21457,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "MC100CM": {
+    "image": "/img/catalog-recovered/net-tpl-acc-0023.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-acc-0023.jpg",
     "name": "100Mbps Multi-mode Media Converter TP-LINK MC100CM",
     "code": "NET-TPL-ACC-0023",
     "price": 470000,
@@ -21179,6 +21555,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "TL-FC1420": {
+    "image": "/img/catalog-recovered/net-tpl-acc-0024.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-acc-0024.jpg",
     "name": "14-Slot Rackmount Chassis TP-LINK TL-FC1420",
     "code": "NET-TPL-ACC-0024",
     "price": 3010000,
@@ -21253,6 +21631,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "TL-MC1400": {
+    "image": "/img/catalog-recovered/net-tpl-acc-0025.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-acc-0025.jpg",
     "name": "14-Slot Rackmount Chassis TP-LINK TL-MC1400",
     "code": "NET-TPL-ACC-0025",
     "price": 4500000,
@@ -21331,6 +21711,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "TL-WN725N": {
+    "image": "/img/catalog-recovered/net-tpl-acc-0026.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-acc-0026.jpg",
     "name": "150Mbps WiFi N Nano USB Adapter TP-Link TL-WN725N",
     "code": "NET-TPL-ACC-0026",
     "price": 150000,
@@ -21431,6 +21813,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "TL-WN781ND": {
+    "image": "/img/catalog-recovered/net-tpl-acc-0027.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-acc-0027.jpg",
     "name": "150Mbps Wireless N PCI Card TP-LINK TL-WN781ND",
     "code": "NET-TPL-ACC-0027",
     "price": 200000,
@@ -21517,6 +21901,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "TL-SL1218MP": {
+    "image": "/img/catalog-recovered/net-tpl-swt-0051.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-swt-0051.jpg",
     "name": "16-Port 10/100Mbps PoE+ Switch TP-LINK TL-SL1218MP",
     "code": "NET-TPL-SWT-0051",
     "price": 3940000,
@@ -21707,6 +22093,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "TL-SG1016DE": {
+    "image": "/img/catalog-recovered/net-tpl-swt-0053.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-swt-0053.jpg",
     "name": "16-Port Gigabit Easy Smart Switch TP-Link TL-SG1016DE",
     "code": "NET-TPL-SWT-0053",
     "price": 1850000,
@@ -21807,6 +22195,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "CPE210": {
+    "image": "/img/catalog-recovered/net-tpl-acc-0028.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-acc-0028.jpg",
     "name": "2.4GHz 300Mbps 9dBi Outdoor CPE TP-LINK CPE210",
     "code": "NET-TPL-ACC-0028",
     "price": 850000,
@@ -21899,6 +22289,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "TL-SG1024DE": {
+    "image": "/img/catalog-recovered/net-tpl-swt-0054.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-swt-0054.jpg",
     "name": "24-Port Gigabit Easy Smart Switch TP-LINK TL-SG1024DE",
     "code": "NET-TPL-SWT-0054",
     "price": 2250000,
@@ -22011,6 +22403,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "TL-MR100": {
+    "image": "/img/catalog-recovered/net-tpl-wrt-0020.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-wrt-0020.jpg",
     "name": "300Mbps Wi-Fi 4G LTE Router TP-LINK TL-MR100",
     "code": "NET-TPL-WRT-0020",
     "price": 960000,
@@ -22119,6 +22513,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "TL-WA855RE": {
+    "image": "/img/catalog-recovered/net-tpl-acc-0029.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-acc-0029.jpg",
     "name": "300Mbps Wi-Fi Range Extender TP-LINK TL-WA855RE",
     "code": "NET-TPL-ACC-0029",
     "price": 320000,
@@ -22219,6 +22615,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "TL-WR840N": {
+    "image": "/img/catalog-recovered/net-tpl-wrt-0021.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-wrt-0021.jpg",
     "name": "300Mbps Wireless N Router TP-LINK TL-WR840N",
     "code": "NET-TPL-WRT-0021",
     "price": 310000,
@@ -22325,6 +22723,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "TL-WR845N": {
+    "image": "/img/catalog-recovered/net-tpl-wrt-0022.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-wrt-0022.jpg",
     "name": "300Mbps Wireless N Router TP-LINK TL-WR845N",
     "code": "NET-TPL-WRT-0022",
     "price": 420000,
@@ -22405,6 +22805,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "TL-SG1048": {
+    "image": "/img/catalog-recovered/net-tpl-swt-0055.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-swt-0055.jpg",
     "name": "48-Port Gigabit Switch TP-LINK TL-SG1048",
     "code": "NET-TPL-SWT-0055",
     "price": 7210000,
@@ -22509,6 +22911,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "Archer MR202": {
+    "image": "/img/catalog-recovered/net-tpl-rtr-0008.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-rtr-0008.jpg",
     "name": "4G LTE Router TP-LINK Archer MR202",
     "code": "NET-TPL-RTR-0008",
     "price": 1780000,
@@ -22647,6 +23051,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "LS105G": {
+    "image": "/img/catalog-recovered/net-tpl-swt-0056.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-swt-0056.jpg",
     "name": "5-Port 10/100/1000Mbps Desktop Switch TP-LINK LS105G",
     "code": "NET-TPL-SWT-0056",
     "price": 350000,
@@ -22743,6 +23149,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "LS1005": {
+    "image": "/img/catalog-recovered/net-tpl-swt-0057.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-swt-0057.jpg",
     "name": "5-Port 10/100Mbps Desktop Switch TP-LINK LS1005",
     "code": "NET-TPL-SWT-0057",
     "price": 130000,
@@ -22825,6 +23233,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "TL-SF1005LP": {
+    "image": "/img/catalog-recovered/net-tpl-swt-0058.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-swt-0058.jpg",
     "name": "5-Port FE with 4-port PoE Switch TP-LINK TL-SF1005LP",
     "code": "NET-TPL-SWT-0058",
     "price": 590000,
@@ -22935,6 +23345,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "TL-SG1005P": {
+    "image": "/img/catalog-recovered/net-tpl-swt-0059.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-swt-0059.jpg",
     "name": "5-Port GE with 4-Port PoE Switch TP-LINK TL-SG1005P",
     "code": "NET-TPL-SWT-0059",
     "price": 840000,
@@ -23127,6 +23539,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "LS1005G": {
+    "image": "/img/catalog-recovered/net-tpl-swt-0061.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-swt-0061.jpg",
     "name": "5-Port Gigabit Desktop Switch TP-LINK LS1005G",
     "code": "NET-TPL-SWT-0061",
     "price": 260000,
@@ -23231,6 +23645,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "LS105GP": {
+    "image": "/img/catalog-recovered/net-tpl-swt-0062.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-swt-0062.jpg",
     "name": "5-Port Gigabit Desktop Switch TP-LINK LS105GP",
     "code": "NET-TPL-SWT-0062",
     "price": 640000,
@@ -23333,6 +23749,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "CPE510": {
+    "image": "/img/catalog-recovered/net-tpl-acc-0030.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-acc-0030.jpg",
     "name": "5GHz Wireless 13dBi Outdoor 300Mbps CPE TP-LINK CPE510",
     "code": "NET-TPL-ACC-0030",
     "price": 1330000,
@@ -23425,6 +23843,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "LS1008": {
+    "image": "/img/catalog-recovered/net-tpl-swt-0063.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-swt-0063.jpg",
     "name": "8-Port 10/100Mbps Desktop Switch TP-LINK LS1008",
     "code": "NET-TPL-SWT-0063",
     "price": 190000,
@@ -23595,6 +24015,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "LS1008G": {
+    "image": "/img/catalog-recovered/net-tpl-swt-0065.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-swt-0065.jpg",
     "name": "8-Port Gigabit Desktop Switch TP-LINK LS1008G",
     "code": "NET-TPL-SWT-0065",
     "price": 430000,
@@ -23691,6 +24113,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "LS110P": {
+    "image": "/img/catalog-recovered/net-tpl-swt-0066.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-swt-0066.jpg",
     "name": "8-Port PoE+ 10/100Mbps Switch TP-LINK LS110P",
     "code": "NET-TPL-SWT-0066",
     "price": 780000,
@@ -23823,6 +24247,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "TL-SF1008LP": {
+    "image": "/img/catalog-recovered/net-tpl-swt-0067.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-swt-0067.jpg",
     "name": "8-port FE with 4-port PoE Switch TP-LINK TL-SF1008LP",
     "code": "NET-TPL-SWT-0067",
     "price": 770000,
@@ -23933,6 +24359,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "TL-SF1009P": {
+    "image": "/img/catalog-recovered/net-tpl-swt-0068.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-swt-0068.jpg",
     "name": "9-Port FE with 8-Port PoE+ Switch TP-LINK TL-SF1009P",
     "code": "NET-TPL-SWT-0068",
     "price": 840000,
@@ -24033,6 +24461,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "Archer C54": {
+    "image": "/img/catalog-recovered/net-tpl-wrt-0023.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-wrt-0023.jpg",
     "name": "AC1200 Dual-Band Wi-Fi Router TP-LINK Archer C54",
     "code": "NET-TPL-WRT-0023",
     "price": 450000,
@@ -24113,6 +24543,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "RE315": {
+    "image": "/img/catalog-recovered/net-tpl-acc-0031.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-acc-0031.jpg",
     "name": "AC1200 Mesh Wi-Fi Range Extender TP-LINK RE315",
     "code": "NET-TPL-ACC-0031",
     "price": 570000,
@@ -24209,6 +24641,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "RE305": {
+    "image": "/img/catalog-recovered/net-tpl-acc-0032.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-acc-0032.jpg",
     "name": "AC1200 Wi-Fi Range Extender TP-LINK RE305",
     "code": "NET-TPL-ACC-0032",
     "price": 620000,
@@ -24303,6 +24737,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "EAP245": {
+    "image": "/img/catalog-recovered/net-tpl-ap-0018.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-ap-0018.jpg",
     "name": "AC1750 WiFi Access Point gắn trần TP-Link EAP245",
     "code": "NET-TPL-AP-0018",
     "price": 1750000,
@@ -24403,6 +24839,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "Archer C80": {
+    "image": "/img/catalog-recovered/net-tpl-wrt-0024.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-wrt-0024.jpg",
     "name": "AC1900 Wireless MU-MIMO Wi-Fi Router TP-Link Archer C80",
     "code": "NET-TPL-WRT-0024",
     "price": 860000,
@@ -24497,6 +24935,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "Archer C24": {
+    "image": "/img/catalog-recovered/net-tpl-wrt-0025.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-wrt-0025.jpg",
     "name": "AC750 Dual-Band Wi-Fi Router TP-LINK Archer C24",
     "code": "NET-TPL-WRT-0025",
     "price": 480000,
@@ -24589,6 +25029,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "RE205": {
+    "image": "/img/catalog-recovered/net-tpl-acc-0033.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-acc-0033.jpg",
     "name": "AC750 Wi-Fi Range Extender TP-Link RE205",
     "code": "NET-TPL-ACC-0033",
     "price": 520000,
@@ -24673,6 +25115,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "Archer C20": {
+    "image": "/img/catalog-recovered/net-tpl-wrt-0026.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-wrt-0026.jpg",
     "name": "AC750 Wireless Dual Band Router TP-LINK Archer C20",
     "code": "NET-TPL-WRT-0026",
     "price": 500000,
@@ -24775,6 +25219,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "Archer AX10": {
+    "image": "/img/catalog-recovered/net-tpl-wrt-0027.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-wrt-0027.jpg",
     "name": "AX1500 Next-Gen Wi-Fi 6 Router TP-Link Archer AX10",
     "code": "NET-TPL-WRT-0027",
     "price": 1170000,
@@ -24871,6 +25317,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "RE505X": {
+    "image": "/img/catalog-recovered/net-tpl-acc-0034.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-acc-0034.jpg",
     "name": "AX1500 Wi-Fi Range Extender TP-LINK RE505X",
     "code": "NET-TPL-ACC-0034",
     "price": 980000,
@@ -24969,6 +25417,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "RE705X EU": {
+    "image": "/img/catalog-recovered/net-tpl-acc-0035.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-acc-0035.jpg",
     "name": "AX3000 Mesh WiFi 6 Extender TP-LINK RE705X EU",
     "code": "NET-TPL-ACC-0035",
     "price": 1560000,
@@ -25065,6 +25515,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "Archer AX73": {
+    "image": "/img/catalog-recovered/net-tpl-wrt-0028.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-wrt-0028.jpg",
     "name": "AX5400 Dual-Band Gigabit Wi-Fi 6 Router TP-LINK Archer AX73",
     "code": "NET-TPL-WRT-0028",
     "price": 3010000,
@@ -25169,6 +25621,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "Archer TX35U Plus": {
+    "image": "/img/catalog-recovered/net-tpl-acc-0036.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-acc-0036.jpg",
     "name": "Adapter USB Wi-Fi AX1800 TP-LINK Archer TX35U Plus",
     "code": "NET-TPL-ACC-0036",
     "price": 570000,
@@ -25253,6 +25707,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "TL-WA850RE": {
+    "image": "/img/catalog-recovered/net-tpl-acc-0037.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-acc-0037.jpg",
     "name": "Bộ mở rộng sóng Wifi tốc độ 300Mbps TP-LINK TL-WA850RE",
     "code": "NET-TPL-ACC-0037",
     "price": 260000,
@@ -25455,6 +25911,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "M7350": {
+    "image": "/img/catalog-recovered/net-tpl-ap-0020.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-ap-0020.jpg",
     "name": "Bộ phát WiFi di động LTE 4G 2000mAh TP-Link M7350",
     "code": "NET-TPL-AP-0020",
     "price": 1540000,
@@ -26236,6 +26694,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "MC200CM": {
+    "image": "/img/catalog-recovered/net-tpl-acc-0057.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-acc-0057.jpg",
     "name": "Gigabit Multi-mode Media Converter TP-Link MC200CM",
     "code": "NET-TPL-ACC-0057",
     "price": 670000,
@@ -26328,6 +26788,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "MC220L": {
+    "image": "/img/catalog-recovered/net-tpl-sfp-0009.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-sfp-0009.jpg",
     "name": "Gigabit SFP Media Converter TP-LINK MC220L",
     "code": "NET-TPL-SFP-0009",
     "price": 340000,
@@ -26412,6 +26874,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "MC210CS": {
+    "image": "/img/catalog-recovered/net-tpl-acc-0058.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-acc-0058.jpg",
     "name": "Gigabit Single-mode Media Converter TP-LINK MC210CS",
     "code": "NET-TPL-ACC-0058",
     "price": 560000,
@@ -26676,6 +27140,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "Deco M4": {
+    "image": "/img/catalog-recovered/net-tpl-acc-0061.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-acc-0061.jpg",
     "name": "Hệ thống Mesh Wi-Fi AC1200 TP-LINK Deco M4 (1-Pack)",
     "code": "NET-TPL-ACC-0061",
     "price": 960000,
@@ -26792,6 +27258,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "Deco X20": {
+    "image": "/img/catalog-recovered/net-tpl-acc-0062.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-acc-0062.jpg",
     "name": "Hệ thống Wi-Fi 6 Mesh AX1800 TP-LINK Deco X20 (1-pack)",
     "code": "NET-TPL-ACC-0062",
     "price": 1580000,
@@ -26886,6 +27354,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "Deco E4": {
+    "image": "/img/catalog-recovered/net-tpl-acc-0063.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-acc-0063.jpg",
     "name": "Hệ thống Wi-Fi Mesh AC1200 TP-Link Deco E4 (1-Pack)",
     "code": "NET-TPL-ACC-0063",
     "price": 710000,
@@ -27088,6 +27558,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "ES228GMP": {
+    "image": "/img/catalog-recovered/net-tpl-swt-0070.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-swt-0070.jpg",
     "name": "Omada 24-Port PoE GE Switch TP-LINK ES228GMP",
     "code": "NET-TPL-SWT-0070",
     "price": 7560000,
@@ -27230,6 +27702,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "ES206GP": {
+    "image": "/img/catalog-recovered/net-tpl-swt-0071.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-swt-0071.jpg",
     "name": "Omada 4-Port PoE GE Switch TP-LINK ES206GP",
     "code": "NET-TPL-SWT-0071",
     "price": 1130000,
@@ -27354,6 +27828,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "MC211CS-2": {
+    "image": "/img/catalog-recovered/net-tpl-acc-0064.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-acc-0064.jpg",
     "name": "Omada Gigabit WDM Media Converter TP-LINK MC211CS-2",
     "code": "NET-TPL-ACC-0064",
     "price": 420000,
@@ -27422,6 +27898,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "MC211CS-20": {
+    "image": "/img/catalog-recovered/net-tpl-acc-0065.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-acc-0065.jpg",
     "name": "Omada Gigabit WDM Media Converter TP-LINK MC211CS-20",
     "code": "NET-TPL-ACC-0065",
     "price": 520000,
@@ -27490,6 +27968,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "MC212CS-2": {
+    "image": "/img/catalog-recovered/net-tpl-acc-0066.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-acc-0066.jpg",
     "name": "Omada Gigabit WDM Media Converter TP-LINK MC212CS-2",
     "code": "NET-TPL-ACC-0066",
     "price": 420000,
@@ -27558,6 +28038,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "MC212CS-20": {
+    "image": "/img/catalog-recovered/net-tpl-acc-0067.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-acc-0067.jpg",
     "name": "Omada Gigabit WDM Media Converter TP-LINK MC212CS-20",
     "code": "NET-TPL-ACC-0067",
     "price": 520000,
@@ -27626,6 +28108,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "TL-POE150S": {
+    "image": "/img/catalog-recovered/net-tpl-acc-0068.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-acc-0068.jpg",
     "name": "Omada PoE Injector TP-Link TL-POE150S",
     "code": "NET-TPL-ACC-0068",
     "price": 380000,
@@ -27702,6 +28186,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "NX200": {
+    "image": "/img/catalog-recovered/net-tpl-wrt-0029.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-wrt-0029.jpg",
     "name": "Router 5G AX1800 Wi-Fi TP-LINK NX200",
     "code": "NET-TPL-WRT-0029",
     "price": 6740000,
@@ -27836,6 +28322,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "Archer BE800": {
+    "image": "/img/catalog-recovered/net-tpl-wrt-0030.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-wrt-0030.jpg",
     "name": "Router Wi-Fi 7 BE19000 TP-LINK Archer BE800",
     "code": "NET-TPL-WRT-0030",
     "price": 11830000,
@@ -27974,6 +28462,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "TL-WR820N": {
+    "image": "/img/catalog-recovered/net-tpl-wrt-0031.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-wrt-0031.jpg",
     "name": "Router Wi-Fi Chuẩn N 300Mbps TP-LINK TL-WR820N",
     "code": "NET-TPL-WRT-0031",
     "price": 270000,
@@ -28070,6 +28560,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "TL-SM311LS": {
+    "image": "/img/catalog-recovered/net-tpl-sfp-0010.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-sfp-0010.jpg",
     "name": "Single-mode MiniGBIC SFP Module TP-LINK TL-SM311LS",
     "code": "NET-TPL-SFP-0010",
     "price": 300000,
@@ -28150,6 +28642,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "MC111CS": {
+    "image": "/img/catalog-recovered/net-tpl-acc-0069.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-acc-0069.jpg",
     "name": "Single-mode WDM Media Converter TP-LINK MC111CS",
     "code": "NET-TPL-ACC-0069",
     "price": 460000,
@@ -28250,6 +28744,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "MC112CS": {
+    "image": "/img/catalog-recovered/net-tpl-acc-0070.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-acc-0070.jpg",
     "name": "Single-mode WDM Media Converter TP-LINK MC112CS",
     "code": "NET-TPL-ACC-0070",
     "price": 460000,
@@ -28346,6 +28842,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "Tapo T315": {
+    "image": "/img/catalog-recovered/net-tpl-acc-0071.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-acc-0071.jpg",
     "name": "Thiết bị đo nhiệt độ và độ ẩm thông minh TP-LINK Tapo T315",
     "code": "NET-TPL-ACC-0071",
     "price": 590000,
@@ -28422,6 +28920,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "TL-WN821N": {
+    "image": "/img/catalog-recovered/net-tpl-acc-0072.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-acc-0072.jpg",
     "name": "USB Wi-Fi chuẩn N tốc độ 300Mbps TP-LINK TL-WN821N",
     "code": "NET-TPL-ACC-0072",
     "price": 200000,
@@ -28586,6 +29086,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "Archer T3U Plus": {
+    "image": "/img/catalog-recovered/net-tpl-acc-0074.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-acc-0074.jpg",
     "name": "USB WiFi băng tần kép AC1300 TP-Link Archer T3U Plus",
     "code": "NET-TPL-ACC-0074",
     "price": 400000,
@@ -28674,6 +29176,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "Archer BE220": {
+    "image": "/img/catalog-recovered/net-tpl-wrt-0032.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-wrt-0032.jpg",
     "name": "Wi-Fi 7 Router TP-LINK Archer BE220",
     "code": "NET-TPL-WRT-0032",
     "price": 1710000,
@@ -28808,6 +29312,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "Archer T3U": {
+    "image": "/img/catalog-recovered/net-tpl-acc-0075.jpg",
+    "thumbnail": "/img/catalog-recovered/net-tpl-acc-0075.jpg",
     "name": "Wireless USB Adapter TP-LINK Archer T3U",
     "code": "NET-TPL-ACC-0075",
     "price": 350000,
@@ -29031,6 +29537,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "U7 Pro": {
+    "image": "/img/catalog-recovered/net-ubi-ap-0006.png",
+    "thumbnail": "/img/catalog-recovered/net-ubi-ap-0006.png",
     "name": "Bộ phát WiFi Ubiquiti UniFi U7 Pro",
     "code": "NET-UBI-AP-0006",
     "price": 7810000,
@@ -29127,6 +29635,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "U7 Pro Max": {
+    "image": "/img/catalog-recovered/net-ubi-ap-0007.png",
+    "thumbnail": "/img/catalog-recovered/net-ubi-ap-0007.png",
     "name": "Bộ phát WiFi Ubiquiti UniFi U7 Pro Max (U7-Pro-Max)",
     "code": "NET-UBI-AP-0007",
     "price": 10760000,
@@ -29231,6 +29741,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "UACC-OM-SM-1G-S": {
+    "image": "/img/catalog-recovered/net-ubi-sfp-0002.jpg",
+    "thumbnail": "/img/catalog-recovered/net-ubi-sfp-0002.jpg",
     "name": "Module quang SFP UBIQUITI UniFi UACC-OM-SM-1G-S",
     "code": "NET-UBI-SFP-0002",
     "price": 1240000,
@@ -29315,6 +29827,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "U-POE-AF": {
+    "image": "/img/catalog-recovered/net-ubi-acc-0009.png",
+    "thumbnail": "/img/catalog-recovered/net-ubi-acc-0009.png",
     "name": "Nguồn PoE UBIQUITI UniFi U-POE-AF",
     "code": "NET-UBI-ACC-0009",
     "price": 490000,
@@ -29395,6 +29909,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "Next-Generation Gateway Lite": {
+    "image": "/img/catalog-recovered/net-ubi-rtr-0005.png",
+    "thumbnail": "/img/catalog-recovered/net-ubi-rtr-0005.png",
     "name": "UniFi Next-Generation Gateway Lite (UXG Lite)",
     "code": "NET-UBI-RTR-0005",
     "price": 5780000,

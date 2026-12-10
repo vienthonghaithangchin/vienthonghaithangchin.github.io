@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640">
+  <rect width="640" height="640" rx="24" fill="#f5f7fa"/>
+  <g fill="none" stroke="#65758b" stroke-width="10" stroke-linejoin="round">
+    <rect x="242" y="203" width="156" height="116" rx="12"/>
+    <circle cx="286" cy="241" r="13"/>
+    <path d="m244 298 44-37 30 24 30-34 47 47"/>
+  </g>
+  <text x="320" y="391" text-anchor="middle" fill="#344054" font-family="Arial,sans-serif" font-size="28">Đang cập nhật ảnh</text>
+</svg>

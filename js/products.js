@@ -1,4 +1,5 @@
 const PRODUCTS_PER_LOAD = 12;
+const PRODUCT_IMAGE_PLACEHOLDER = "/img/logo/product-placeholder.svg";
 
 const catalogState = {
   allProducts: [],
@@ -23,10 +24,10 @@ async function initializeProducts() {
     const [response, huaweiResponse, importedProductsResponse, manualProductsResponse, rackProductsResponse, newProductsResponse, priceOverridesResponse, nanoSpecsResponse] = await Promise.all([
       fetch("/data/products-index.json?v=20261109-2"),
       fetch("/data/huawei-products.json?v=20261109-2"),
-      fetch("/data/products-import-20261030.json?v=20261109-2"),
+      fetch("/data/products-import-20261030.json?v=20261210-images"),
       fetch("/data/products-manual-20261102.json?v=20261109-2"),
       fetch("/data/products-rack-20261119.json?v=20261119-3"),
-      fetch("/data/products-new-20261127.json?v=20261127-1").catch(() => null),
+      fetch("/data/products-new-20261127.json?v=20261210-g3").catch(() => null),
       fetch("/data/price-overrides-20261030.json?v=20261109-2"),
       fetch("/data/specifications-nano-20261127.json?v=20261127-1").catch(() => null),
     ]);
@@ -139,16 +140,10 @@ function hydrateStaticCards(productsById) {
 
     const image = card.querySelector(".product-image");
     if (image) {
-      const imageUrl = product.thumbnail || product.image;
-      if (imageUrl) {
-        image.src = imageUrl;
-        image.alt = product.name;
-        image.loading = "lazy";
-        image.decoding = "async";
-        linkProductImage(image, product);
-      } else {
-        image.remove();
-      }
+      setProductImage(image, product);
+      image.loading = "lazy";
+      image.decoding = "async";
+      linkProductImage(image, product);
     }
 
   });
@@ -198,14 +193,7 @@ function hydrateProductDetail(productsById) {
 
   const image = detail.querySelector(".product-image");
   if (image) {
-    const imageUrl = product.thumbnail || product.image;
-    if (imageUrl) {
-      image.src = imageUrl;
-      image.alt = product.name;
-      initializeProductImageLightbox(image);
-    } else {
-      image.closest(".product-detail-image")?.remove();
-    }
+    setProductImage(image, product, true);
   }
 
   renderProductDescription(detail, product.description);
@@ -375,7 +363,36 @@ function initializeProductImageLightbox(image) {
   });
 }
 
+function setProductImage(image, product, zoom = false) {
+  const ordered = zoom ? [product.image, product.thumbnail] : [product.thumbnail, product.image];
+  const candidates = [...new Set(ordered.filter((url) => typeof url === "string" && url.trim()))];
+  let position = 0;
+  const fallback = () => {
+    image.dataset.productPlaceholder = "true";
+    image.classList.remove("product-detail-zoomable");
+    image.removeAttribute("role");
+    image.removeAttribute("tabindex");
+    image.removeAttribute("aria-label");
+    image.removeAttribute("title");
+    image.alt = `Chưa có ảnh cho ${product.name}`;
+    image.src = PRODUCT_IMAGE_PLACEHOLDER;
+  };
+  const tryImage = () => {
+    if (position >= candidates.length) {
+      fallback();
+      return;
+    }
+    image.addEventListener("error", tryImage, { once: true });
+    delete image.dataset.productPlaceholder;
+    image.alt = product.name;
+    image.src = candidates[position++];
+    if (zoom) initializeProductImageLightbox(image);
+  };
+  tryImage();
+}
+
 function openProductImageLightbox(sourceImage) {
+  if (sourceImage.dataset.productPlaceholder === "true") return;
   const lightbox = getProductImageLightbox();
   const preview = lightbox.querySelector(".product-image-lightbox__image");
   const closeButton = lightbox.querySelector(".product-image-lightbox__close");
@@ -424,8 +441,7 @@ function createProductCard(product) {
 
   const image = document.createElement("img");
   image.className = "product-image";
-  image.src = product.thumbnail || product.image;
-  image.alt = product.name;
+  setProductImage(image, product);
   image.width = 640;
   image.height = 640;
   image.loading = "lazy";

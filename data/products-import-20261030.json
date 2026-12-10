@@ -1796,6 +1796,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DH-HAC-HFW1249XP-IL-A-PRO": {
+    "image": "/img/catalog-recovered/cam-dah-bul-0116.png",
+    "thumbnail": "/img/catalog-recovered/cam-dah-bul-0116.png",
     "name": "Camera HDCVI 2MP DAHUA DH-HAC-HFW1249XP-IL-A-PRO",
     "code": "CAM-DAH-BUL-0116",
     "price": 940000,
@@ -2212,6 +2214,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DH-HAC-HDW1249XP-IL-A-PRO": {
+    "image": "/img/catalog-recovered/cam-dah-dom-0115.png",
+    "thumbnail": "/img/catalog-recovered/cam-dah-dom-0115.png",
     "name": "Camera HDCVI 2MP Dahua DH-HAC-HDW1249XP-IL-A-PRO",
     "code": "CAM-DAH-DOM-0115",
     "price": 940000,
@@ -2488,6 +2492,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DH-HAC-T1A51P-U-IL-A": {
+    "image": "/img/catalog-recovered/cam-dah-bul-0122.png",
+    "thumbnail": "/img/catalog-recovered/cam-dah-bul-0122.png",
     "name": "Camera HDCVI 5MP DAHUA DH-HAC-T1A51P-U-IL-A",
     "code": "CAM-DAH-BUL-0122",
     "price": 560000,
@@ -8648,6 +8654,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "CS-X5S-8W": {
+    "image": "/img/catalog-recovered/cam-ezv-nvr-0001.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-ezv-nvr-0001.jpg",
     "name": "Đầu ghi hình camera IP WiFi 8 kênh EZVIZ CS-X5S-8W",
     "code": "CAM-EZV-NVR-0001",
     "price": 1120000,
@@ -14498,6 +14506,8 @@
     "priceVatNote": "Đã gồm VAT"
   },
   "DS-PDMCK-EG2-WB": {
+    "image": "/img/catalog-recovered/cam-hik-acc-0022.jpg",
+    "thumbnail": "/img/catalog-recovered/cam-hik-acc-0022.jpg",
     "name": "Công tắc từ kết hợp báo rung HIKVISION DS-PDMCK-EG2-WB (Gen2)",
     "code": "CAM-HIK-ACC-0022",
     "price": 700000,

@@ -24,7 +24,7 @@ async function initializeProducts() {
     const [response, huaweiResponse, importedProductsResponse, manualProductsResponse, rackProductsResponse, newProductsResponse, priceOverridesResponse, nanoSpecsResponse] = await Promise.all([
       fetch("/data/products-index.json?v=20261109-2"),
       fetch("/data/huawei-products.json?v=20261109-2"),
-      fetch("/data/products-import-20261030.json?v=20261210-images"),
+      fetch("/data/products-import-20261030.json?v=20261210-final-photos"),
       fetch("/data/products-manual-20261102.json?v=20261109-2"),
       fetch("/data/products-rack-20261119.json?v=20261119-3"),
       fetch("/data/products-new-20261127.json?v=20261210-sections").catch(() => null),

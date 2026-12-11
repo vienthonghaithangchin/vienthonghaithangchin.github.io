@@ -22686,5 +22686,1173 @@
     "link": "/San-pham/tong-dai/Panasonic/phone/kx-ts500/kx-ts500.html",
     "thumbnail": "/img/tong-dai/Panasonic/phone/kx-ts500/kx-ts500.jpg",
     "image": "/img/tong-dai/Panasonic/phone/kx-ts500/kx-ts500.jpg"
+  },
+  "BP2400NW": {
+    "name": "Máy in laser Pantum BP2400NW",
+    "model": "BP2400NW",
+    "code": "OTH-PTM-PRN-0002",
+    "brand": "Pantum",
+    "category": "Printer",
+    "productType": "Máy in laser đơn năng",
+    "industry": "Thiết bị khác",
+    "price": 4190000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại máy in",
+        "Máy in laser đen trắng"
+      ],
+      [
+        "Chức năng",
+        "In đơn năng"
+      ],
+      [
+        "Tốc độ in A4",
+        "21 trang/phút"
+      ],
+      [
+        "Tốc độ in Letter",
+        "22 trang/phút"
+      ],
+      [
+        "Thời gian in trang đầu tiên",
+        "Dưới 7 giây ở chế độ sẵn sàng"
+      ],
+      [
+        "Khối lượng in tối đa hàng tháng",
+        "10.000 trang"
+      ],
+      [
+        "Khối lượng in khuyến nghị hàng tháng",
+        "250–5.000 trang"
+      ],
+      [
+        "Khay giấy đầu vào",
+        "Khay tiêu chuẩn 150 tờ; khay đa năng 10 tờ"
+      ],
+      [
+        "Khay giấy đầu ra",
+        "100 tờ"
+      ],
+      [
+        "Khổ giấy hỗ trợ",
+        "A4, A5, A6, B5, Letter, Legal, Executive, Statement, Folio, Oficio và nhiều khổ khác"
+      ],
+      [
+        "Định lượng giấy",
+        "Khay tiêu chuẩn 60–163 g/m²; khay đa năng 70–120 g/m²"
+      ],
+      [
+        "Bộ nhớ",
+        "256 MB"
+      ],
+      [
+        "Tốc độ bộ xử lý",
+        "1,2 GHz"
+      ],
+      [
+        "Kết nối",
+        "USB 2.0, Ethernet 10/100 Mbps, Wi-Fi 2,4/5 GHz, Bluetooth"
+      ],
+      [
+        "In từ thiết bị di động",
+        "AirPrint, Mopria, Wi-Fi Direct"
+      ],
+      [
+        "Kích thước máy (R × S × C)",
+        "349 × 220 × 194 mm"
+      ],
+      [
+        "Trọng lượng",
+        "5,39 kg chưa có hộp mực; 5,95 kg có hộp mực"
+      ],
+      [
+        "Hộp mực tương thích",
+        "TO-2400 (1.600 trang), TO-2400H (2.000 trang)"
+      ],
+      [
+        "Nguồn điện",
+        "AC 220–240 V, 50/60 Hz"
+      ],
+      [
+        "Công suất tiêu thụ",
+        "370 W khi in; dưới 10 W ở chế độ sẵn sàng; dưới 1 W ở chế độ ngủ"
+      ]
+    ],
+    "description": [
+      "Chức năng: In đơn năng",
+      "Tốc độ in A4: 21 trang/phút",
+      "Tốc độ in Letter: 22 trang/phút",
+      "Khổ giấy hỗ trợ: A4, A5, A6, B5, Letter, Legal, Executive, Statement, Folio, Oficio và nhiều khổ khác",
+      "Kết nối: USB 2.0, Ethernet 10/100 Mbps, Wi-Fi 2,4/5 GHz, Bluetooth"
+    ],
+    "link": "/San-pham/thiet-bi-khac/may-in/pantum/bp2400nw/bp2400nw.html",
+    "thumbnail": "/img/thiet-bi-khac/may-in/pantum/bp2400nw/bp2400nw.jpg",
+    "image": "/img/thiet-bi-khac/may-in/pantum/bp2400nw/bp2400nw.jpg"
+  },
+  "BP2400": {
+    "name": "Máy in laser Pantum BP2400",
+    "model": "BP2400",
+    "code": "OTH-PTM-PRN-0001",
+    "brand": "Pantum",
+    "category": "Printer",
+    "productType": "Máy in laser đơn năng",
+    "industry": "Thiết bị khác",
+    "price": 3940000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Chức năng",
+        "In laser đen trắng"
+      ],
+      [
+        "Loại máy in",
+        "Máy in đơn năng"
+      ],
+      [
+        "Tốc độ in A4",
+        "21 trang/phút"
+      ],
+      [
+        "Tốc độ in Letter",
+        "22 trang/phút"
+      ],
+      [
+        "Thời gian in trang đầu tiên",
+        "Dưới 7 giây ở chế độ sẵn sàng"
+      ],
+      [
+        "Bộ nhớ",
+        "256MB"
+      ],
+      [
+        "Tốc độ bộ xử lý",
+        "1,2GHz"
+      ],
+      [
+        "Khối lượng in khuyến nghị",
+        "250–5.000 trang/tháng"
+      ],
+      [
+        "Khối lượng in tối đa",
+        "10.000 trang/tháng"
+      ],
+      [
+        "Khay nạp giấy tiêu chuẩn",
+        "150 trang"
+      ],
+      [
+        "Khay nạp đa năng",
+        "10 trang"
+      ],
+      [
+        "Khay đầu ra",
+        "100 trang"
+      ],
+      [
+        "Khổ giấy hỗ trợ",
+        "A4, A5, A6, B5, B6, Letter, Legal và nhiều khổ khác"
+      ],
+      [
+        "Định lượng giấy",
+        "60–163 g/m² (khay tiêu chuẩn); 70–120 g/m² (khay đa năng)"
+      ],
+      [
+        "Kết nối",
+        "USB 2.0 tốc độ cao"
+      ],
+      [
+        "Kích thước",
+        "349 × 220 × 194 mm"
+      ],
+      [
+        "Trọng lượng",
+        "5,39 kg (không có hộp mực); 5,95 kg (có hộp mực)"
+      ],
+      [
+        "Nguồn điện",
+        "AC 220–240V, 50/60Hz"
+      ],
+      [
+        "Công suất tiêu thụ khi in",
+        "370W"
+      ],
+      [
+        "Vật tư tiêu hao",
+        "Hộp mực TO-2400, năng suất 1.600 trang; TO-2400H, năng suất 2.000 trang"
+      ]
+    ],
+    "description": [
+      "Chức năng: In laser đen trắng",
+      "Tốc độ in A4: 21 trang/phút",
+      "Tốc độ in Letter: 22 trang/phút",
+      "Khổ giấy hỗ trợ: A4, A5, A6, B5, B6, Letter, Legal và nhiều khổ khác",
+      "Kết nối: USB 2.0 tốc độ cao"
+    ],
+    "link": "/San-pham/thiet-bi-khac/may-in/pantum/bp2400/bp2400.html",
+    "thumbnail": "/img/thiet-bi-khac/may-in/pantum/bp2400/bp2400.jpg",
+    "image": "/img/thiet-bi-khac/may-in/pantum/bp2400/bp2400.jpg"
+  },
+  "P3022D": {
+    "name": "Máy in laser Pantum P3022D",
+    "model": "P3022D",
+    "code": "OTH-PTM-PRN-0009",
+    "brand": "Pantum",
+    "category": "Printer",
+    "productType": "Máy in laser đơn năng",
+    "industry": "Thiết bị khác",
+    "price": 3510000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Chức năng",
+        "In đen trắng 2 mặt tự động"
+      ],
+      [
+        "Khổ giấy tiêu chuẩn",
+        "A4"
+      ],
+      [
+        "Tốc độ in",
+        "30 ppm (A4) / 32 ppm (Letter)"
+      ],
+      [
+        "Thời gian in trang đầu",
+        "≤ 7,8 giây"
+      ],
+      [
+        "Bộ nhớ",
+        "128 MB"
+      ],
+      [
+        "Bộ xử lý",
+        "500 MHz"
+      ],
+      [
+        "Bảng điều khiển",
+        "Màn hình LED"
+      ],
+      [
+        "Khay giấy vào",
+        "250 tờ"
+      ],
+      [
+        "Khay giấy tay/đa năng",
+        "1 tờ"
+      ],
+      [
+        "Khay giấy ra",
+        "150 tờ"
+      ],
+      [
+        "Loại giấy hỗ trợ",
+        "Giấy thường, giấy dày, giấy trong suốt, bìa cứng, giấy nhãn, phong bì, giấy mỏng"
+      ],
+      [
+        "Kích thước (D x R x C)",
+        "354 x 334 x 218 mm"
+      ],
+      [
+        "Trọng lượng (không hộp mực)",
+        "6,8 kg"
+      ],
+      [
+        "Kết nối",
+        "USB 2.0 tốc độ cao"
+      ],
+      [
+        "Công suất khuyến nghị",
+        "750–3.500 trang/tháng"
+      ],
+      [
+        "Công suất tối đa",
+        "60.000 trang/tháng"
+      ],
+      [
+        "Nguồn điện",
+        "AC 110–127V / 220–240V, 50/60Hz"
+      ],
+      [
+        "Điện năng khi in",
+        "~525W"
+      ],
+      [
+        "Hệ điều hành hỗ trợ",
+        "Windows XP–11, Windows Server 2003–2016, macOS 10.7–12, Linux Ubuntu 12.04–20.04"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "10–32°C, độ ẩm: 20%–80% RH"
+      ]
+    ],
+    "description": [
+      "Chức năng: In đen trắng 2 mặt tự động",
+      "Khổ giấy tiêu chuẩn: A4",
+      "Tốc độ in: 30 ppm (A4) / 32 ppm (Letter)",
+      "Kết nối: USB 2.0 tốc độ cao"
+    ],
+    "link": "/San-pham/thiet-bi-khac/may-in/pantum/p3022d/p3022d.html",
+    "thumbnail": "/img/thiet-bi-khac/may-in/pantum/p3022d/p3022d.jpg",
+    "image": "/img/thiet-bi-khac/may-in/pantum/p3022d/p3022d.jpg"
+  },
+  "P3010DW": {
+    "name": "Máy in laser không dây Pantum P3010DW",
+    "model": "P3010DW",
+    "code": "OTH-PTM-PRN-0008",
+    "brand": "Pantum",
+    "category": "Printer",
+    "productType": "Máy in laser đơn năng",
+    "industry": "Thiết bị khác",
+    "price": 3810000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Loại máy in",
+        "Máy in laser đơn năng, đen trắng"
+      ],
+      [
+        "Chức năng",
+        "In 2 mặt tự động (Auto Duplex Printing)"
+      ],
+      [
+        "Tốc độ in",
+        "30 trang/phút (A4) / 32 trang/phút (Letter)"
+      ],
+      [
+        "Thời gian in trang đầu tiên",
+        "≤ 7,8 giây"
+      ],
+      [
+        "Chu kỳ in tối đa hàng tháng",
+        "60.000 trang"
+      ],
+      [
+        "Khối lượng in khuyến nghị",
+        "750 – 3.500 trang/tháng"
+      ],
+      [
+        "Bộ xử lý / Bộ nhớ",
+        "350 MHz / 128 MB"
+      ],
+      [
+        "Khổ giấy hỗ trợ",
+        "A4, A5, A6, Letter, Legal, Executive, Envelope (DL, C5), kích thước tùy chỉnh"
+      ],
+      [
+        "Dung lượng khay giấy vào",
+        "250 tờ (khay chính dạng kín chống bụi)"
+      ],
+      [
+        "Dung lượng khay đa năng",
+        "1 tờ"
+      ],
+      [
+        "Kết nối",
+        "USB 2.0 tốc độ cao, Ethernet 10/100 Base-TX, Wi-Fi IEEE 802.11b/g/n"
+      ],
+      [
+        "Màn hình hiển thị",
+        "2-line LCD"
+      ],
+      [
+        "Chức năng bổ sung",
+        "In không dây qua Wi-Fi, in di động AirPrint/Mopria/Pantum App, cài đặt nhanh One-click, chế độ tiết kiệm mực Economy, tự động chuyển sang chế độ ngủ"
+      ],
+      [
+        "Hệ điều hành tương thích",
+        "Windows XP/7/8/10/11, macOS, Linux"
+      ],
+      [
+        "Tiêu thụ điện năng",
+        "In trung bình 525W, chờ 50W, chế độ ngủ <2W"
+      ],
+      [
+        "Kích thước (R × S × C)",
+        "354 × 334 × 232 mm"
+      ],
+      [
+        "Trọng lượng",
+        "6,8 kg"
+      ]
+    ],
+    "description": [
+      "Chức năng: In 2 mặt tự động (Auto Duplex Printing)",
+      "Tốc độ in: 30 trang/phút (A4) / 32 trang/phút (Letter)",
+      "Khổ giấy hỗ trợ: A4, A5, A6, Letter, Legal, Executive, Envelope (DL, C5), kích thước tùy chỉnh",
+      "Kết nối: USB 2.0 tốc độ cao, Ethernet 10/100 Base-TX, Wi-Fi IEEE 802.11b/g/n",
+      "Chức năng bổ sung: In không dây qua Wi-Fi, in di động AirPrint/Mopria/Pantum App, cài đặt nhanh One-click, chế độ tiết kiệm mực Economy, tự động chuyển sang chế độ ngủ"
+    ],
+    "link": "/San-pham/thiet-bi-khac/may-in/pantum/p3010dw/p3010dw.html",
+    "thumbnail": "/img/thiet-bi-khac/may-in/pantum/p3010dw/p3010dw.jpg",
+    "image": "/img/thiet-bi-khac/may-in/pantum/p3010dw/p3010dw.jpg"
+  },
+  "P3308DW": {
+    "name": "Máy in laser Pantum P3308DW",
+    "model": "P3308DW",
+    "code": "OTH-PTM-PRN-0010",
+    "brand": "Pantum",
+    "category": "Printer",
+    "productType": "Máy in laser đơn năng",
+    "industry": "Thiết bị khác",
+    "price": 4540000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Chức năng",
+        "In laser đen trắng, in hai mặt tự động"
+      ],
+      [
+        "Khổ giấy hỗ trợ",
+        "A4"
+      ],
+      [
+        "Tốc độ in",
+        "33 trang/phút (A4), 35 trang/phút (Letter)"
+      ],
+      [
+        "Thời gian in trang đầu tiên",
+        "≤ 8,2 giây"
+      ],
+      [
+        "Màu mực",
+        "Đen trắng"
+      ],
+      [
+        "Bộ nhớ",
+        "256 MB"
+      ],
+      [
+        "Bộ xử lý",
+        "350 MHz"
+      ],
+      [
+        "Màn hình",
+        "LCD 2 dòng"
+      ],
+      [
+        "Kết nối USB",
+        "High-Speed USB 2.0"
+      ],
+      [
+        "Kết nối mạng LAN",
+        "Ethernet IEEE 802.3 10/100Base-TX"
+      ],
+      [
+        "Kết nối không dây",
+        "Wi-Fi IEEE 802.11b/g/n"
+      ],
+      [
+        "Kết nối nhanh",
+        "NFC"
+      ],
+      [
+        "Khối lượng in khuyến nghị",
+        "750 – 3.500 trang/tháng"
+      ],
+      [
+        "Công suất in tối đa",
+        "60.000 trang/tháng"
+      ],
+      [
+        "Kích thước",
+        "354 × 334 × 232 mm"
+      ]
+    ],
+    "description": [
+      "Chức năng: In laser đen trắng, in hai mặt tự động",
+      "Khổ giấy hỗ trợ: A4",
+      "Tốc độ in: 33 trang/phút (A4), 35 trang/phút (Letter)",
+      "Kết nối USB: High-Speed USB 2.0",
+      "Kết nối mạng LAN: Ethernet IEEE 802.3 10/100Base-TX"
+    ],
+    "link": "/San-pham/thiet-bi-khac/may-in/pantum/p3308dw/p3308dw.html",
+    "thumbnail": "/img/thiet-bi-khac/may-in/pantum/p3308dw/p3308dw.jpg",
+    "image": "/img/thiet-bi-khac/may-in/pantum/p3308dw/p3308dw.jpg"
+  },
+  "M6558": {
+    "name": "Máy in laser đa chức năng Pantum M6558",
+    "model": "M6558",
+    "code": "OTH-PTM-PRN-0004",
+    "brand": "Pantum",
+    "category": "Printer",
+    "productType": "Máy in laser đa năng",
+    "industry": "Thiết bị khác",
+    "price": 4130000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Chức năng",
+        "In / Copy / Scan"
+      ],
+      [
+        "Công nghệ in",
+        "Laser trắng đen"
+      ],
+      [
+        "Tốc độ in",
+        "22 trang/phút (A4), 23 trang/phút (Letter)"
+      ],
+      [
+        "Thời gian in trang đầu tiên",
+        "< 7,8 giây"
+      ],
+      [
+        "Bộ xử lý",
+        "600 MHz"
+      ],
+      [
+        "Bộ nhớ",
+        "128 MB"
+      ],
+      [
+        "In đảo mặt",
+        "Thủ công"
+      ],
+      [
+        "Kết nối",
+        "USB 2.0 tốc độ cao"
+      ],
+      [
+        "Chu kỳ hoạt động tối đa",
+        "20.000 trang/tháng"
+      ],
+      [
+        "Sản lượng in khuyến nghị",
+        "2.000 trang/tháng"
+      ],
+      [
+        "Tốc độ copy",
+        "22 bản/phút (A4), 23 bản/phút (Letter)"
+      ],
+      [
+        "Thời gian copy đầu tiên",
+        "< 12 giây"
+      ],
+      [
+        "Thu phóng",
+        "25% - 400%"
+      ],
+      [
+        "Số lượng bản copy liên tục",
+        "1 - 99 bản"
+      ],
+      [
+        "Tính năng copy",
+        "ID Copy, Receipt Copy, N-up, Clone"
+      ],
+      [
+        "Loại máy scan",
+        "Mặt kính phẳng + ADF"
+      ],
+      [
+        "Kích thước scan tối đa",
+        "216 x 297 mm (Flatbed), 216 x 356 mm (ADF)"
+      ],
+      [
+        "Tốc độ scan",
+        "22 trang/phút (A4), 23 trang/phút (Letter)"
+      ],
+      [
+        "Scan màu",
+        "Có"
+      ],
+      [
+        "Đầu ra scan",
+        "E-mail, PC, FTP"
+      ],
+      [
+        "Dung lượng khay giấy vào",
+        "150 tờ"
+      ],
+      [
+        "Dung lượng khay giấy ra",
+        "100 tờ"
+      ],
+      [
+        "Định lượng giấy hỗ trợ",
+        "60 - 163 g/m²"
+      ],
+      [
+        "Hệ điều hành hỗ trợ",
+        "Windows / macOS / Linux"
+      ],
+      [
+        "Kích thước",
+        "417 x 305 x 301 mm"
+      ],
+      [
+        "Trọng lượng",
+        "8,5 kg"
+      ],
+      [
+        "Nguồn điện",
+        "AC 100-127V hoặc AC 220-240V, 50/60Hz"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "10°C - 32°C"
+      ],
+      [
+        "Độ ẩm hoạt động",
+        "20% - 80%"
+      ]
+    ],
+    "description": [
+      "Chức năng: In / Copy / Scan",
+      "Công nghệ in: Laser trắng đen",
+      "Tốc độ in: 22 trang/phút (A4), 23 trang/phút (Letter)",
+      "In đảo mặt: Thủ công",
+      "Kết nối: USB 2.0 tốc độ cao"
+    ],
+    "link": "/San-pham/thiet-bi-khac/may-in/pantum/m6558/m6558.html",
+    "thumbnail": "/img/thiet-bi-khac/may-in/pantum/m6558/m6558.jpg",
+    "image": "/img/thiet-bi-khac/may-in/pantum/m6558/m6558.jpg"
+  },
+  "P2505": {
+    "name": "Máy in laser Pantum P2505",
+    "model": "P2505",
+    "code": "OTH-PTM-PRN-0006",
+    "brand": "Pantum",
+    "category": "Printer",
+    "productType": "Máy in laser đơn năng",
+    "industry": "Thiết bị khác",
+    "price": 2540000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Tốc độ in",
+        "22 trang/phút (A4), 23 trang/phút (Letter)"
+      ],
+      [
+        "Thời gian in trang đầu tiên",
+        "Dưới 7,8 giây"
+      ],
+      [
+        "Chu kỳ hoạt động tối đa",
+        "15.000 trang/tháng"
+      ],
+      [
+        "Sản lượng in khuyến nghị",
+        "2.000 trang/tháng"
+      ],
+      [
+        "Ngôn ngữ máy in",
+        "GDI"
+      ],
+      [
+        "In đảo mặt",
+        "Thủ công"
+      ],
+      [
+        "Khay nạp giấy",
+        "150 tờ"
+      ],
+      [
+        "Khay chứa giấy ra",
+        "100 tờ"
+      ],
+      [
+        "Loại giấy hỗ trợ",
+        "Giấy thường, giấy dày, giấy trong suốt, bìa cứng, nhãn dán, phong bì, giấy mỏng"
+      ],
+      [
+        "Kết nối",
+        "Hi-Speed USB 2.0"
+      ],
+      [
+        "Tốc độ bộ xử lý",
+        "600 MHz"
+      ],
+      [
+        "Bộ nhớ",
+        "128 MB"
+      ],
+      [
+        "Độ ồn khi in",
+        "52 dB"
+      ],
+      [
+        "Độ ồn chế độ chờ",
+        "30 dB"
+      ],
+      [
+        "Điện năng tiêu thụ khi in",
+        "Trung bình 370W"
+      ],
+      [
+        "Hệ điều hành hỗ trợ",
+        "Windows, macOS, Linux"
+      ],
+      [
+        "Kích thước",
+        "337 × 220 × 178 mm"
+      ],
+      [
+        "Trọng lượng",
+        "4,75 kg (đã bao gồm hộp mực)"
+      ]
+    ],
+    "description": [
+      "Tốc độ in: 22 trang/phút (A4), 23 trang/phút (Letter)",
+      "In đảo mặt: Thủ công",
+      "Kết nối: Hi-Speed USB 2.0"
+    ],
+    "link": "/San-pham/thiet-bi-khac/may-in/pantum/p2505/p2505.html",
+    "thumbnail": "/img/thiet-bi-khac/may-in/pantum/p2505/p2505.jpg",
+    "image": "/img/thiet-bi-khac/may-in/pantum/p2505/p2505.jpg"
+  },
+  "M6702DW": {
+    "name": "Máy in laser đen trắng đa năng Pantum M6702DW",
+    "model": "M6702DW",
+    "code": "OTH-PTM-PRN-0005",
+    "brand": "Pantum",
+    "category": "Printer",
+    "productType": "Máy in laser đa năng",
+    "industry": "Thiết bị khác",
+    "price": 4680000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Chức năng",
+        "In / Sao chép / Quét"
+      ],
+      [
+        "Công nghệ in",
+        "Laser đơn sắc"
+      ],
+      [
+        "Khổ giấy hỗ trợ",
+        "A4"
+      ],
+      [
+        "Tốc độ in",
+        "30 trang/phút (A4), 32 trang/phút (Letter)"
+      ],
+      [
+        "Thời gian in trang đầu",
+        "≤ 7,8 giây"
+      ],
+      [
+        "Độ phân giải in",
+        "1200 x 1200 dpi"
+      ],
+      [
+        "In đảo mặt",
+        "Tự động"
+      ],
+      [
+        "Bộ xử lý",
+        "525 MHz"
+      ],
+      [
+        "Bộ nhớ",
+        "128 MB"
+      ],
+      [
+        "Màn hình điều khiển",
+        "LCD"
+      ],
+      [
+        "Kết nối mạng",
+        "Ethernet 10/100Base-TX"
+      ],
+      [
+        "Kết nối Wi-Fi",
+        "IEEE 802.11b/g/n"
+      ],
+      [
+        "NFC",
+        "Có"
+      ],
+      [
+        "Giao tiếp",
+        "Hi-Speed USB 2.0"
+      ],
+      [
+        "Tốc độ sao chép",
+        "30 trang/phút (A4)"
+      ],
+      [
+        "Thời gian sao chép đầu tiên",
+        "≤ 10 giây"
+      ],
+      [
+        "Thu phóng sao chép",
+        "25% - 400%"
+      ],
+      [
+        "Số bản sao liên tục",
+        "1 - 99 bản"
+      ],
+      [
+        "Tính năng sao chép",
+        "ID Copy, Receipt Copy, N-up Copy, Clone Copy, Poster Copy, Manual Duplex Copy"
+      ],
+      [
+        "Độ phân giải sao chép",
+        "600 x 600 dpi"
+      ],
+      [
+        "Kích thước quét tối đa",
+        "216 x 297 mm"
+      ],
+      [
+        "Độ phân giải quét",
+        "1200 x 1200 dpi"
+      ],
+      [
+        "Quét màu",
+        "Có"
+      ],
+      [
+        "Chức năng quét",
+        "Scan to E-mail, PC, FTP, iOS/Android"
+      ],
+      [
+        "Khay giấy vào",
+        "250 tờ"
+      ],
+      [
+        "Khay tay đa năng",
+        "1 tờ"
+      ],
+      [
+        "Khay giấy ra",
+        "150 tờ"
+      ],
+      [
+        "Loại giấy hỗ trợ",
+        "Giấy thường, giấy dày, giấy mỏng, film trong suốt, cardstock, nhãn dán"
+      ],
+      [
+        "Định lượng giấy",
+        "60 - 105 g/m² (khay chính), 60 - 200 g/m² (khay tay)"
+      ],
+      [
+        "Công suất in tối đa",
+        "60.000 trang/tháng"
+      ],
+      [
+        "Khuyến nghị sử dụng",
+        "750 - 3.500 trang/tháng"
+      ],
+      [
+        "Kích thước",
+        "415 x 365 x 310 mm"
+      ],
+      [
+        "Trọng lượng",
+        "10,26 kg"
+      ],
+      [
+        "Điện năng tiêu thụ khi in",
+        "550W"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "10°C - 32°C"
+      ],
+      [
+        "Độ ẩm hoạt động",
+        "20% - 80% RH"
+      ]
+    ],
+    "description": [
+      "In laser đen trắng, sao chép và quét; hỗ trợ khổ A4.",
+      "Tốc độ in tối đa 30 trang/phút với giấy A4.",
+      "In hai mặt tự động.",
+      "Kết nối USB, LAN và Wi-Fi."
+    ],
+    "link": "/San-pham/thiet-bi-khac/may-in/pantum/m6702dw/m6702dw.html",
+    "thumbnail": "/img/thiet-bi-khac/may-in/pantum/m6702dw/m6702dw.jpg",
+    "image": "/img/thiet-bi-khac/may-in/pantum/m6702dw/m6702dw.jpg"
+  },
+  "M6505": {
+    "name": "Máy in laser đa chức năng Pantum M6505",
+    "model": "M6505",
+    "code": "OTH-PTM-PRN-0003",
+    "brand": "Pantum",
+    "category": "Printer",
+    "productType": "Máy in laser đa năng",
+    "industry": "Thiết bị khác",
+    "price": 3410000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Chức năng",
+        "In / Sao chép / Quét"
+      ],
+      [
+        "Công nghệ in",
+        "Laser đen trắng"
+      ],
+      [
+        "Khổ giấy hỗ trợ",
+        "A4"
+      ],
+      [
+        "Tốc độ in",
+        "22 trang/phút (A4)"
+      ],
+      [
+        "Tốc độ sao chép",
+        "22 bản/phút (A4)"
+      ],
+      [
+        "Thời gian in trang đầu",
+        "≤ 7,8 giây"
+      ],
+      [
+        "Thời gian sao chép đầu tiên",
+        "< 10 giây"
+      ],
+      [
+        "Độ phân giải in",
+        "1200 x 1200 dpi"
+      ],
+      [
+        "Độ phân giải sao chép",
+        "1200 x 1200 dpi"
+      ],
+      [
+        "Độ phân giải quét",
+        "1200 x 1200 dpi"
+      ],
+      [
+        "Bộ xử lý",
+        "600 MHz"
+      ],
+      [
+        "Bộ nhớ",
+        "128 MB"
+      ],
+      [
+        "Màn hình điều khiển",
+        "LCD"
+      ],
+      [
+        "Chế độ in hai mặt",
+        "Thủ công (Manual Duplex)"
+      ],
+      [
+        "Kết nối",
+        "High-Speed USB 2.0"
+      ],
+      [
+        "Loại máy quét",
+        "Flatbed"
+      ],
+      [
+        "Kích thước quét tối đa",
+        "216 x 297 mm"
+      ],
+      [
+        "Quét màu",
+        "Có"
+      ],
+      [
+        "Chức năng quét",
+        "Scan to PC"
+      ],
+      [
+        "Thu phóng sao chép",
+        "25% - 400%"
+      ],
+      [
+        "Số bản sao liên tục",
+        "1 - 99 trang"
+      ],
+      [
+        "Tính năng sao chép",
+        "ID Copy, Receipt Copy, N-up Copy, Clone Copy"
+      ],
+      [
+        "Khay giấy vào",
+        "150 tờ"
+      ],
+      [
+        "Khay giấy ra",
+        "100 tờ"
+      ],
+      [
+        "Định lượng giấy hỗ trợ",
+        "60 - 163 g/m²"
+      ],
+      [
+        "Loại giấy hỗ trợ",
+        "Giấy thường, giấy dày, giấy trong suốt, bìa cứng, nhãn, phong bì và giấy mỏng"
+      ],
+      [
+        "Hộp mực đi kèm",
+        "700 trang"
+      ],
+      [
+        "Hệ điều hành hỗ trợ",
+        "Windows Server 2003/2008/2012, Windows XP/Vista/7/8/8.1/10 (32/64-bit)"
+      ],
+      [
+        "Hệ điều hành hỗ trợ khác",
+        "Mac OS 10.7 - 10.15, Ubuntu 12.04/14.04/16.04/18.04/20.04"
+      ],
+      [
+        "Kích thước (R x S x C)",
+        "417 x 305 x 244 mm"
+      ],
+      [
+        "Trọng lượng",
+        "7,5 kg"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "10 - 32°C"
+      ],
+      [
+        "Độ ẩm hoạt động",
+        "20 - 80%"
+      ]
+    ],
+    "description": [
+      "Chức năng: In / Sao chép / Quét",
+      "Công nghệ in: Laser đen trắng",
+      "Khổ giấy hỗ trợ: A4",
+      "Tốc độ in: 22 trang/phút (A4)",
+      "Kết nối: High-Speed USB 2.0"
+    ],
+    "link": "/San-pham/thiet-bi-khac/may-in/pantum/m6505/m6505.html",
+    "thumbnail": "/img/thiet-bi-khac/may-in/pantum/m6505/m6505.jpg",
+    "image": "/img/thiet-bi-khac/may-in/pantum/m6505/m6505.jpg"
+  },
+  "P2505W": {
+    "name": "Máy in laser không dây Pantum P2505W",
+    "model": "P2505W",
+    "code": "OTH-PTM-PRN-0007",
+    "brand": "Pantum",
+    "category": "Printer",
+    "productType": "Máy in laser đơn năng",
+    "industry": "Thiết bị khác",
+    "price": 2870000,
+    "vatIncluded": true,
+    "priceVatNote": "Đã gồm VAT",
+    "warranty": "12 tháng",
+    "hidden": false,
+    "specifications": [
+      [
+        "Công nghệ in",
+        "Laser đơn sắc (Electrophotographic Monochrome Laser)"
+      ],
+      [
+        "Chức năng",
+        "In trắng đen 1 mặt"
+      ],
+      [
+        "Khổ giấy hỗ trợ",
+        "A4, A5, A6, Letter, Legal và nhiều khổ giấy khác"
+      ],
+      [
+        "Tốc độ in",
+        "22 trang/phút (A4)"
+      ],
+      [
+        "Thời gian in trang đầu",
+        "≤ 7,8 giây"
+      ],
+      [
+        "Độ phân giải",
+        "1200 x 1200 dpi"
+      ],
+      [
+        "In đảo mặt",
+        "Thủ công (Manual Duplex)"
+      ],
+      [
+        "Bộ nhớ",
+        "128 MB"
+      ],
+      [
+        "Bộ xử lý",
+        "600 MHz"
+      ],
+      [
+        "Khay nạp giấy",
+        "150 tờ"
+      ],
+      [
+        "Khay giấy ra",
+        "100 tờ"
+      ],
+      [
+        "Định lượng giấy hỗ trợ",
+        "60 - 163 g/m²"
+      ],
+      [
+        "Loại giấy hỗ trợ",
+        "Giấy thường, giấy dày, giấy trong, bìa cứng, nhãn, phong bì, giấy mỏng"
+      ],
+      [
+        "Chu kỳ in tối đa",
+        "15.000 trang/tháng"
+      ],
+      [
+        "Kết nối",
+        "Hi-Speed USB 2.0, WiFi 802.11b/g/n"
+      ],
+      [
+        "Điện năng tiêu thụ khi in",
+        "370 W"
+      ],
+      [
+        "Kích thước",
+        "337 x 220 x 178 mm"
+      ],
+      [
+        "Trọng lượng",
+        "4,75 kg"
+      ],
+      [
+        "Nhiệt độ hoạt động",
+        "10°C - 32°C"
+      ],
+      [
+        "Độ ẩm hoạt động",
+        "20% - 80%"
+      ]
+    ],
+    "description": [
+      "Công nghệ in: Laser đơn sắc (Electrophotographic Monochrome Laser)",
+      "Chức năng: In trắng đen 1 mặt",
+      "Khổ giấy hỗ trợ: A4, A5, A6, Letter, Legal và nhiều khổ giấy khác",
+      "Tốc độ in: 22 trang/phút (A4)",
+      "In đảo mặt: Thủ công (Manual Duplex)"
+    ],
+    "link": "/San-pham/thiet-bi-khac/may-in/pantum/p2505w/p2505w.html",
+    "thumbnail": "/img/thiet-bi-khac/may-in/pantum/p2505w/p2505w.jpg",
+    "image": "/img/thiet-bi-khac/may-in/pantum/p2505w/p2505w.jpg"
   }
 }

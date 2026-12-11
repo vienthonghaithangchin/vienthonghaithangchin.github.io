@@ -27,7 +27,7 @@ async function initializeProducts() {
       fetch("/data/products-import-20261030.json?v=20261210-final-photos"),
       fetch("/data/products-manual-20261102.json?v=20261109-2"),
       fetch("/data/products-rack-20261119.json?v=20261119-3"),
-      fetch("/data/products-new-20261127.json?v=20261210-sections").catch(() => null),
+      fetch("/data/products-new-20261127.json?v=20261211-pantum").catch(() => null),
       fetch("/data/price-overrides-20261030.json?v=20261109-2"),
       fetch("/data/specifications-nano-20261127.json?v=20261127-1").catch(() => null),
     ]);

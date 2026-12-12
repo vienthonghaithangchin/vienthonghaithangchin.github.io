@@ -7,7 +7,7 @@
 
   const style = document.createElement("link");
   style.rel = "stylesheet";
-  style.href = "/CSS/christmas-2026.css?v=3";
+  style.href = "/CSS/christmas-2026.css?v=4";
   style.dataset.v29Christmas = "true";
   style.addEventListener("load", () => Date.now() < end && topBar.isConnected ? mount() : style.remove(), { once: true });
   style.addEventListener("error", () => style.remove(), { once: true });
@@ -37,6 +37,7 @@
       </div>
       <div class="vt29-christmas-controls">
         <button type="button" class="vt29-christmas-toggle" data-music aria-pressed="false"><span aria-hidden="true">♪</span> Nhạc Noel</button>
+        <p class="vt29-christmas-credit"><a href="https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100187" target="_blank" rel="noopener noreferrer">Jingle Bells — Kevin MacLeod</a> · <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener noreferrer">CC BY 3.0</a></p>
       </div>
       <span class="sr-only" role="status" data-music-status></span>`;
     const music = ribbon.querySelector("[data-music]");
@@ -163,67 +164,46 @@
       return element;
     }
 
-    // A soft bell arrangement made in the browser. The browser decides whether it may autoplay.
-    const Audio = window.AudioContext || window.webkitAudioContext;
-    const tune = [[64,1],[64,1],[64,2],[64,1],[64,1],[64,2],[64,1],[67,1],[60,1.5],[62,.5],[64,3],[0,1],
-      [65,1],[65,1],[65,1.5],[65,.5],[65,1],[64,1],[64,1],[64,.5],[64,.5],[64,1],[62,1],[62,1],[64,1],[62,2],[67,2],[0,1]];
-    const audio = { context: null, master: null, timer: 0, on: false };
-    music.hidden = !Audio;
+    const track = "/img/seasonal/jingle-bells-kevin-macleod.mp3";
+    let audio;
+    let audioFailed = false;
     const gestureEvents = ["click", "pointerup", "keydown"];
 
-    function soundNote(midi, start, length) {
-      const context = audio.context, voice = context.createGain(), bell = context.createOscillator();
-      bell.type = "sine";
-      bell.frequency.value = 440 * Math.pow(2, (midi - 69) / 12);
-      voice.gain.setValueAtTime(0.001, start);
-      voice.gain.exponentialRampToValueAtTime(0.28, start + 0.035);
-      voice.gain.exponentialRampToValueAtTime(0.001, start + length);
-      bell.connect(voice).connect(audio.master);
-      bell.start(start);
-      bell.stop(start + length + 0.01);
-    }
-
-    function scheduleMusic() {
-      if (!audio.on || !audio.context || document.hidden) return;
-      const beat = .38;
-      let start = audio.context.currentTime + 0.06;
-      for (const [note, beats] of tune) {
-        if (note) soundNote(note, start, Math.min(.95, beats * beat));
-        start += beats * beat;
-      }
-      audio.timer = setTimeout(scheduleMusic, (start - audio.context.currentTime + .45) * 1000);
+    function buildAudio() {
+      const element = document.createElement("audio");
+      element.dataset.noelAudio = "true";
+      element.hidden = true;
+      element.preload = "none";
+      element.loop = true;
+      element.volume = 0.20;
+      element.src = track;
+      element.addEventListener("pause", () => music.setAttribute("aria-pressed", "false"));
+      element.addEventListener("error", () => {
+        audioFailed = true;
+        stopMusic();
+        listenForGesture(false);
+        musicStatus.textContent = "Không tải được nhạc Noel.";
+      });
+      ribbon.appendChild(element);
+      return element;
     }
 
     function stopMusic() {
-      audio.on = false;
-      clearTimeout(audio.timer);
-      const context = audio.context;
-      if (audio.master) audio.master.disconnect();
-      if (context && context.state !== "closed") context.close().catch(() => {});
-      audio.context = audio.master = null;
+      if (audio && !audio.paused) audio.pause();
       music.setAttribute("aria-pressed", "false");
     }
 
     async function startMusic() {
-      if (!Audio || quietPage || muted || audio.on || document.hidden || Date.now() >= end) return;
-      let context = audio.context;
+      if (quietPage || muted || audioFailed || document.hidden || Date.now() >= end || (audio && !audio.paused)) return;
+      audio ??= buildAudio();
       try {
-        if (!context) {
-          context = new Audio();
-          audio.context = context;
-          audio.master = context.createGain();
-          audio.master.gain.value = 0.23;
-          audio.master.connect(context.destination);
-        }
-        if (context.state !== "running") await context.resume();
-        if (audio.context !== context || audio.on || context.state !== "running") return;
-        audio.on = true;
+        await audio.play();
+        if (muted || document.hidden || Date.now() >= end) { stopMusic(); return; }
+        if (audio.paused) return;
         music.setAttribute("aria-pressed", "true");
-        scheduleMusic();
         listenForGesture(false);
       } catch (_) {
-        // Some browsers reject an unprompted resume instead of leaving it pending.
-        // An ordinary click or key activation can still restart it under their policy.
+        // If autoplay is blocked, wait for an ordinary user interaction.
       }
     }
 
@@ -239,7 +219,7 @@
       }
     }
     function toggleMusic() {
-      muted = audio.on || (!muted && audio.context?.state === "running");
+      muted = Boolean(audio && !audio.paused);
       try { localStorage.setItem(quietAudioPreference, muted ? "yes" : "no"); } catch (_) { /* optional preference */ }
       if (muted) {
         listenForGesture(false);
@@ -283,7 +263,7 @@
       if (Date.now() >= end) { tidy(); return; }
       body.classList.toggle("vt29-christmas-paused", document.hidden);
       if (document.hidden) { listenForGesture(false); stopMusic(); clearCursor(); }
-      else if (!quietPage && !muted && Audio && !audio.on) { listenForGesture(true); startMusic(); }
+      else if (!quietPage && !muted && !audioFailed && (!audio || audio.paused)) { listenForGesture(true); startMusic(); }
       expiry = setTimeout(update, Math.min(end - Date.now(), 2147483647));
     }
     document.addEventListener("visibilitychange", update);

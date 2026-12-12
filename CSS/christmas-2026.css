@@ -54,7 +54,9 @@ body.vt29-christmas-active {
 
 .vt29-christmas-copy div > span { font-size: 13px; line-height: 1.5; }
 .vt29-christmas-star { color: #ffc875; font-size: 27px; text-shadow: 0 0 16px #eeac54; }
-.vt29-christmas-controls { display: flex; justify-content: flex-end; gap: 8px; }
+.vt29-christmas-controls { display: grid; justify-items: center; gap: 4px; }
+.vt29-christmas-credit { color: #fff7e2; font-size: 10px; line-height: 1.45; text-align: center; }
+.vt29-christmas-credit a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 
 .vt29-christmas-toggle {
   cursor: pointer;

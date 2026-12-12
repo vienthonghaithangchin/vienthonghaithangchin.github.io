@@ -65,7 +65,7 @@ function loadChristmasTheme() {
       document.querySelector("script[data-v29-christmas]")) return;
 
   const script = document.createElement("script");
-  script.src = "/js/christmas-2026.js?v=3";
+  script.src = "/js/christmas-2026.js?v=4";
   script.dataset.v29Christmas = "true";
   script.addEventListener("error", () => script.remove(), { once: true });
   document.head.appendChild(script);

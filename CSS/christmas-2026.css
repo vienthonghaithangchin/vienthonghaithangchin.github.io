@@ -1,0 +1,204 @@
+/* Seasonal decorations. Product cards, prices and checkout retain their regular styles. */
+body.vt29-christmas-active {
+  background: radial-gradient(ellipse at 50% 0, #dcebe6 0%, #edf4f1 51%, #f5f5f5 96%);
+}
+
+.vt29-christmas-active #header .top-bar {
+  background: radial-gradient(ellipse at 90% 0, #e8f3ee 0%, transparent 56%), linear-gradient(100deg, #fffaf2, #fff 62%);
+}
+
+.vt29-christmas-ribbon {
+  position: relative;
+  min-height: 78px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(12px, 4vw, 56px);
+  padding: 18px 22px 15px;
+  color: #fff7e2;
+  background-color: #0a332b;
+  background-image: linear-gradient(100deg, #10251f 0%, #124138 50%, #2d1d26 100%);
+  border-bottom: 2px solid #dab57c;
+}
+
+.vt29-christmas-lights {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 22px;
+  background: url("/img/seasonal/christmas-lights-2026.svg") repeat-x center top / 280px 21px;
+}
+
+.vt29-christmas-footer-lights { position: relative; margin-bottom: 10px; }
+
+.vt29-christmas-motion .vt29-christmas-in-view > .vt29-christmas-lights,
+.vt29-christmas-motion .vt29-christmas-footer-lights.vt29-christmas-in-view {
+  animation: vt29-christmas-twinkle 3.2s ease-in-out infinite alternate;
+}
+.vt29-christmas-motion .vt29-christmas-footer-lights.vt29-christmas-in-view { animation-delay: -1.25s; }
+@keyframes vt29-christmas-twinkle { 0%, 20% { opacity: .45; } 75%, 100% { opacity: 1; } }
+
+.vt29-christmas-copy {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.vt29-christmas-copy strong {
+  display: block;
+  color: #ffdda6;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(22px, 2.4vw, 32px);
+  line-height: 1.2;
+}
+
+.vt29-christmas-copy div > span { font-size: 13px; line-height: 1.5; }
+.vt29-christmas-star { color: #ffc875; font-size: 27px; text-shadow: 0 0 16px #eeac54; }
+.vt29-christmas-controls { display: flex; justify-content: flex-end; gap: 8px; }
+
+.vt29-christmas-toggle {
+  cursor: pointer;
+  flex: 0 0 auto;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  color: #fff7e2;
+  background: #123128;
+  border: 1px solid #cfa776;
+  border-radius: 24px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.vt29-christmas-toggle:hover { background: #254d3c; }
+.vt29-christmas-toggle:focus-visible { outline: 3px solid #ffda98; outline-offset: 3px; }
+.vt29-christmas-toggle span { color: #d8f2ff; font-size: 15px; }
+.vt29-christmas-toggle[aria-pressed="true"] { background: #f7d69a; color: #261b13; border-color: #f7d69a; }
+.vt29-christmas-toggle[aria-pressed="true"] span { color: #564023; }
+.vt29-christmas-toggle[hidden], .vt29-christmas-snow[hidden], .vt29-christmas-trail[hidden] { display: none; }
+
+.vt29-christmas-logo { display: inline-flex; position: relative; flex: 0 0 auto; }
+.vt29-christmas-logo::before {
+  content: "";
+  position: absolute;
+  width: 62%;
+  height: 61%;
+  left: -8%;
+  top: -15%;
+  background: url("/img/seasonal/christmas-hat-2026.svg") no-repeat center / contain;
+}
+
+.vt29-christmas-hero { position: relative; }
+.vt29-christmas-hero .slides a:not(:has(img.active)) { pointer-events: none; }
+.vt29-christmas-hero-art,
+.vt29-christmas-snow,
+.vt29-christmas-trail { position: absolute; inset: 0; z-index: 2; overflow: hidden; }
+.vt29-christmas-hero-art::before {
+  content: "";
+  position: absolute;
+  display: block;
+  top: 6%;
+  right: 1.4%;
+  width: clamp(68px, 9vw, 125px);
+  aspect-ratio: 150 / 106;
+  background: url("/img/seasonal/christmas-corner-2026.svg") no-repeat center / contain;
+  transform: translate(var(--move-x, 0px), var(--move-y, 0px));
+  transition: transform 220ms ease-out;
+}
+.vt29-christmas-snow {
+  overflow: hidden;
+  mask-image: linear-gradient(90deg, transparent 12%, rgba(0,0,0,.18) 46%, #000 75%);
+}
+.vt29-christmas-snow i {
+  position: absolute;
+  top: -9px;
+  left: var(--x);
+  width: var(--size);
+  aspect-ratio: 1;
+  opacity: var(--alpha);
+  border-radius: 50%;
+  background: #f4fbff;
+  box-shadow: 0 0 2px #394f61;
+}
+.vt29-christmas-motion .vt29-christmas-hero.vt29-christmas-in-view .vt29-christmas-snow i {
+  animation: vt29-christmas-fall var(--time) linear var(--delay) infinite;
+}
+@keyframes vt29-christmas-fall {
+  from { transform: translate3d(0, 0, 0); }
+  to { transform: translate3d(var(--drift), min(56vw, 535px), 0); }
+}
+.vt29-christmas-trail i {
+  position: absolute;
+  width: 9px;
+  height: 9px;
+  color: #fff3b5;
+  background-color: currentColor;
+  clip-path: polygon(50% 0, 61% 38%, 100% 50%, 61% 62%, 50% 100%, 39% 62%, 0 50%, 39% 38%);
+  opacity: 0;
+}
+.vt29-christmas-trail i:nth-child(3n) { color: #d9fff1; }
+
+.vt29-christmas-active :is(.product-detail-info .add-to-cart-button, .product-detail-info .quote-request-button, .local-service__primary, .local-service__quote, .vt29-christmas-cta) {
+  position: relative;
+  color: #fffaf0;
+  background: #135242;
+  border-color: #135242;
+}
+.vt29-christmas-active :is(.product-detail-info .quote-request-button, .local-service__quote) { background: #811f36; border-color: #811f36; }
+.vt29-christmas-active :is(.product-detail-info .add-to-cart-button, .product-detail-info .quote-request-button, .local-service__primary, .local-service__quote, .vt29-christmas-cta):is(:hover, .is-added) {
+  background: #173a31;
+  color: #fffaf0;
+}
+.vt29-christmas-active :is(.product-detail-info .add-to-cart-button, .product-detail-info .quote-request-button, .local-service__primary, .local-service__quote, .vt29-christmas-cta)::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  inset-inline: 7px;
+  height: 5px;
+  background: #f7fffb;
+  opacity: .93;
+  border-radius: 4px 4px 65% 38%;
+  clip-path: polygon(0 0,100% 0,100% 34%,94% 60%,83% 32%,73% 70%,66% 40%,53% 87%,45% 46%,34% 66%,23% 38%,14% 83%,0 41%);
+}
+
+.vt29-christmas-lights, .vt29-christmas-logo::before, .vt29-christmas-hero-art,
+.vt29-christmas-snow, .vt29-christmas-trail,
+.vt29-christmas-active :is(.add-to-cart-button, .quote-request-button, .local-service__primary, .local-service__quote, .vt29-christmas-cta)::before { pointer-events: none; }
+.vt29-christmas-paused :is(.vt29-christmas-lights, .vt29-christmas-snow i) { animation-play-state: paused !important; }
+.vt29-christmas-mobile-hero { display: none; }
+
+@media (max-width: 640px) {
+  .vt29-christmas-ribbon { flex-wrap: wrap; justify-content: center; gap: 4px 12px; padding: 20px 10px 8px; min-height: 73px; }
+  .vt29-christmas-copy { gap: 7px; }
+  .vt29-christmas-copy strong { font-size: clamp(18px, 4.6vw, 24px); }
+  .vt29-christmas-copy div > span { display: none; }
+  .vt29-christmas-star { font-size: 17px; }
+  .vt29-christmas-toggle { min-width: 74px; padding-inline: 8px; }
+  .vt29-christmas-trail { display: none; }
+  .vt29-christmas-active .main-layout:has(.vt29-christmas-home-hero) { flex-direction: column; }
+  .vt29-christmas-active .main-layout .vt29-christmas-home-hero { display: block; width: auto; margin: 10px 12px; order: -1; flex: none; }
+  .vt29-christmas-home-hero .slides { display: none; }
+  .vt29-christmas-mobile-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-content: center;
+    justify-items: start;
+    gap: 10px;
+    min-height: 113px;
+    padding: 14px 88px 13px 15px;
+    color: #fff0d1;
+    background: linear-gradient(120deg,#102922,#135242 63%,#2f232a);
+  }
+  .vt29-christmas-mobile-hero strong { max-width: 100%; font-size: clamp(14px,4vw,19px); }
+  .vt29-christmas-mobile-hero .vt29-christmas-cta { z-index: 3; color: #2b2019; background: #f0ce91; border: 1px solid #f0ce91; text-decoration: none; font-size: 12px; font-weight: 700; padding: 10px 12px; border-radius: 7px; }
+  .vt29-christmas-hero-art::before { top: 3%; right: 2%; width: 72px; }
+  .vt29-christmas-snow { mask-image: linear-gradient(90deg, transparent 48%, #000 86%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vt29-christmas-snow, .vt29-christmas-trail { display: none; }
+  .vt29-christmas-lights, .vt29-christmas-snow i { animation: none !important; }
+  .vt29-christmas-hero-art::before { transition: none; }
+}

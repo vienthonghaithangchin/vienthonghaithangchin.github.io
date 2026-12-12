@@ -21,6 +21,7 @@ function loadHTML(id, file) {
       if (id === "header") {
         initializeGlobalProductSearch(target);
         window.initializeCartHeader?.();
+        loadChristmasTheme();
       }
 
       if (id === "float") {
@@ -49,8 +50,26 @@ function loadHTML(id, file) {
           });
         }
       }
+      if (id === "menu" || id === "footer") {
+        document.dispatchEvent(new Event("vt29:seasonal-layout"));
+      }
     })
     .catch((error) => console.error(error));
+}
+
+function loadChristmasTheme() {
+  const enabled = true; // Set to false to switch off the whole theme before the scheduled end.
+  const starts = Date.parse("2026-12-12T00:00:00+07:00");
+  const ends = Date.parse("2026-12-27T00:00:00+07:00");
+  if (!enabled || Date.now() < starts || Date.now() >= ends ||
+      /\/(?:gio-hang|bao-gia-du-an-boq)\.html\/?$/i.test(location.pathname) ||
+      document.querySelector("script[data-v29-christmas]")) return;
+
+  const script = document.createElement("script");
+  script.src = "/js/christmas-2026.js?v=2";
+  script.dataset.v29Christmas = "true";
+  script.addEventListener("error", () => script.remove(), { once: true });
+  document.head.appendChild(script);
 }
 
 loadHTML("header", "/includes/header.html");

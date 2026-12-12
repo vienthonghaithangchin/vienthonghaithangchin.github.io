@@ -808,8 +808,8 @@
       ]
     ],
     "hidden": false,
-    "image": "/img/may-cham-cong/zkteco/fingerprint/sensefp-m2/sensefp-m2.jpg",
-    "thumbnail": "/img/may-cham-cong/zkteco/fingerprint/sensefp-m2/sensefp-m2.jpg"
+    "image": "/img/may-cham-cong/ZKTeco/fingerprint/sensefp-m2/sensefp-m2.jpg",
+    "thumbnail": "/img/may-cham-cong/ZKTeco/fingerprint/sensefp-m2/sensefp-m2.jpg"
   },
   "DS-2CD1T43G3-LIU": {
     "name": "Camera IP 4MP HIKVISION DS-2CD1T43G3-LIU",
@@ -2919,8 +2919,8 @@
       ]
     ],
     "hidden": false,
-    "image": "/img/may-cham-cong/zkteco/face/senseface-m2f-lr/senseface-m2f-lr.jpg",
-    "thumbnail": "/img/may-cham-cong/zkteco/face/senseface-m2f-lr/senseface-m2f-lr.jpg"
+    "image": "/img/may-cham-cong/ZKTeco/face/senseface-m2f-lr/senseface-m2f-lr.jpg",
+    "thumbnail": "/img/may-cham-cong/ZKTeco/face/senseface-m2f-lr/senseface-m2f-lr.jpg"
   },
   "RG-ES220GS-P-V2": {
     "name": "16-Port GE PoE Switch RUIJIE RG-ES220GS-P-V2",
@@ -7717,8 +7717,8 @@
       ]
     ],
     "hidden": false,
-    "image": "/img/bao-trom/Karassn/accessory/ks-71be/ks-71be.jpg",
-    "thumbnail": "/img/bao-trom/Karassn/accessory/ks-71be/ks-71be.jpg"
+    "image": "/img/bao-trom/karassn/accessory/ks-71be/ks-71be.jpg",
+    "thumbnail": "/img/bao-trom/karassn/accessory/ks-71be/ks-71be.jpg"
   },
   "DS-2CD1023G3-LIU": {
     "name": "Camera IP 2MP Hikvision DS-2CD1023G3-LIU",

@@ -22,12 +22,12 @@ document.addEventListener("DOMContentLoaded", initializeProducts);
 async function initializeProducts() {
   try {
     const [response, huaweiResponse, importedProductsResponse, manualProductsResponse, rackProductsResponse, newProductsResponse, priceOverridesResponse, nanoSpecsResponse] = await Promise.all([
-      fetch("/data/products-index.json?v=20261109-2"),
-      fetch("/data/huawei-products.json?v=20261109-2"),
+      fetch("/data/products-index.json?v=20261212-audit"),
+      fetch("/data/huawei-products.json?v=20261212-audit"),
       fetch("/data/products-import-20261030.json?v=20261210-final-photos"),
       fetch("/data/products-manual-20261102.json?v=20261109-2"),
       fetch("/data/products-rack-20261119.json?v=20261119-3"),
-      fetch("/data/products-new-20261127.json?v=20261211-pantum").catch(() => null),
+      fetch("/data/products-new-20261127.json?v=20261212-audit").catch(() => null),
       fetch("/data/price-overrides-20261030.json?v=20261109-2"),
       fetch("/data/specifications-nano-20261127.json?v=20261127-1").catch(() => null),
     ]);
@@ -156,7 +156,17 @@ function hydrateProductDetail(productsById) {
   const requestedProductId = new URLSearchParams(window.location.search).get("id");
   const productId = detail.dataset.product || requestedProductId;
   const product = productsById[productId];
-  if (!product) return;
+  if (!product) {
+    if (detail.dataset.detailAlias === "huawei") {
+      const notice = document.createElement("p");
+      notice.textContent = "Không tìm thấy sản phẩm Huawei theo đường dẫn này.";
+      const browse = document.createElement("a");
+      browse.href = "/San-pham/thiet-bi-mang/Huawei/Huawei.html";
+      browse.textContent = "Xem danh mục Huawei";
+      detail.replaceChildren(notice, browse);
+    }
+    return;
+  }
 
   if (product.hidden === true) {
     ensureNoIndexMeta();
@@ -176,6 +186,15 @@ function hydrateProductDetail(productsById) {
       } catch (_) {}
     });
     return;
+  }
+
+  if (requestedProductId && detail.dataset.detailAlias === "huawei" && /^HUAWEI-\d+$/.test(requestedProductId) && typeof product.link === "string" && product.link.startsWith("/San-pham/thiet-bi-mang/Huawei/")) {
+    const target = new URL(product.link, window.location.origin);
+    if (target.origin === window.location.origin && target.pathname !== window.location.pathname && !target.search && target.pathname.endsWith(".html")) {
+      target.hash = window.location.hash;
+      window.location.replace(target.href);
+      return;
+    }
   }
 
   if (requestedProductId) {
@@ -277,7 +296,11 @@ function initializeDynamicCatalog() {
   applySort();
   container.innerHTML = "";
   catalogState.renderedCount = 0;
-  renderNextProducts();
+  if (catalogState.visibleProducts.length === 0) {
+    showEmptyCatalog(container);
+  } else {
+    renderNextProducts();
+  }
   updateCatalogCount();
 
   window.addEventListener("scroll", handleInfiniteScroll, { passive: true });
@@ -716,6 +739,17 @@ function updateCatalogCount() {
     catalogState.renderedCount,
     catalogState.visibleProducts.length,
   )}/${catalogState.visibleProducts.length} sản phẩm`;
+}
+
+function showEmptyCatalog(container) {
+  const message = document.createElement("p");
+  message.className = "catalog-message";
+  message.textContent = "Danh mục này hiện chưa có sản phẩm đang mở bán. ";
+  const browse = document.createElement("a");
+  browse.href = "/tim-kiem.html";
+  browse.textContent = "Tìm sản phẩm khác";
+  message.append(browse);
+  container.replaceChildren(message);
 }
 
 function showCatalogMessage(message) {

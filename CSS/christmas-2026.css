@@ -93,7 +93,6 @@ body.vt29-christmas-active {
 .vt29-christmas-hero { position: relative; }
 .vt29-christmas-hero .slides a:not(:has(img.active)) { pointer-events: none; }
 .vt29-christmas-hero-art,
-.vt29-christmas-snow,
 .vt29-christmas-trail { position: absolute; inset: 0; z-index: 2; overflow: hidden; }
 .vt29-christmas-hero-art::before {
   content: "";
@@ -108,26 +107,26 @@ body.vt29-christmas-active {
   transition: transform 220ms ease-out;
 }
 .vt29-christmas-snow {
+  position: fixed;
+  inset: 0;
+  z-index: 4;
   overflow: hidden;
-  mask-image: linear-gradient(90deg, transparent 12%, rgba(0,0,0,.18) 46%, #000 75%);
+  pointer-events: none;
 }
 .vt29-christmas-snow i {
   position: absolute;
-  top: -9px;
+  top: -30px;
   left: var(--x);
-  width: var(--size);
-  aspect-ratio: 1;
+  z-index: 0;
   opacity: var(--alpha);
-  border-radius: 50%;
-  background: #f4fbff;
-  box-shadow: 0 0 2px #394f61;
-}
-.vt29-christmas-motion .vt29-christmas-hero.vt29-christmas-in-view .vt29-christmas-snow i {
+  color: #fff;
+  font: 600 var(--size)/1 "Segoe UI Symbol", sans-serif;
+  text-shadow: 0 0 1px #173f64, 0 0 2px #183957, 0 0 5px #659ac1;
   animation: vt29-christmas-fall var(--time) linear var(--delay) infinite;
 }
 @keyframes vt29-christmas-fall {
   from { transform: translate3d(0, 0, 0); }
-  to { transform: translate3d(var(--drift), min(56vw, 535px), 0); }
+  to { transform: translate3d(var(--drift), calc(100vh + 35px), 0) rotate(65deg); }
 }
 .vt29-christmas-trail i {
   position: absolute;
@@ -194,7 +193,6 @@ body.vt29-christmas-active {
   .vt29-christmas-mobile-hero strong { max-width: 100%; font-size: clamp(14px,4vw,19px); }
   .vt29-christmas-mobile-hero .vt29-christmas-cta { z-index: 3; color: #2b2019; background: #f0ce91; border: 1px solid #f0ce91; text-decoration: none; font-size: 12px; font-weight: 700; padding: 10px 12px; border-radius: 7px; }
   .vt29-christmas-hero-art::before { top: 3%; right: 2%; width: 72px; }
-  .vt29-christmas-snow { mask-image: linear-gradient(90deg, transparent 48%, #000 86%); }
 }
 
 @media (prefers-reduced-motion: reduce) {
